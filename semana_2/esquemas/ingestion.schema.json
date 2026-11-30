@@ -109,6 +109,36 @@
             },
             "functional_evidence": {
               "type": "object"
+            },
+            "diagnostic_clues": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "labels",
+                  "event_id",
+                  "file_id",
+                  "original_severity",
+                  "context_before",
+                  "context_after",
+                  "possible_relations",
+                  "automatic_fail"
+                ],
+                "properties": {
+                  "labels": {
+                    "type": "array",
+                    "items": {
+                      "enum": [
+                        "UVM_WARNING",
+                        "UVM_WATCHDOG"
+                      ]
+                    }
+                  },
+                  "automatic_fail": {
+                    "const": false
+                  }
+                }
+              }
             }
           },
           "required": [
@@ -118,7 +148,8 @@
             "format_hint",
             "verbosity",
             "finish",
-            "functional_evidence"
+            "functional_evidence",
+            "diagnostic_clues"
           ],
           "additionalProperties": false
         },

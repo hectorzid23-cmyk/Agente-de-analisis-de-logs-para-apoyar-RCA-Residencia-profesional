@@ -3,10 +3,12 @@ import codecs
 import hashlib
 import json
 import re
+import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from uuid import uuid4
 from semana_2.patrones_ingestion import scan, verbosity
+from semana_2.pistas_ingestion import collect_clues
 
 SCHEMA_VERSION = "1.1"
 INVALID_UTF8 = re.compile(r"[\udc80-\udcff]+")
@@ -16,6 +18,18 @@ ENCODINGS = {"utf-8", "utf-8-sig", "utf-16-le", "utf-16-be", "cp1252"}
 
 def write_json(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def publish_capture(stage, destination):
+    """Publica mediante rename y tolera bloqueos transitorios de Windows."""
+    for attempt in range(6):
+        try:
+            stage.rename(destination)
+            return
+        except PermissionError as exc:
+            if getattr(exc, "winerror", None) not in {5, 32, 33} or attempt == 5:
+                raise
+            time.sleep(0.05 * 2 ** attempt)
 
 
 def ingest_log(paths, *, allowed_root, storage, metadata=None):
@@ -52,7 +66,8 @@ def ingest_log(paths, *, allowed_root, storage, metadata=None):
     run = "R-" + uuid4().hex
     base = Path(storage).resolve()
     base.mkdir(parents=True, exist_ok=True)
-    observations, levels, finishes, successes, failures = [], [], [], [], []
+    observations, levels, finishes, successes, failures, assertions, error_counts = [], [], [], [], [], [], []
+    diagnostic_clues = []
     with TemporaryDirectory(dir=base) as temp:
         stage = Path(temp) / run
         stage.mkdir()
@@ -138,8 +153,9 @@ def ingest_log(paths, *, allowed_root, storage, metadata=None):
                     warn("empty_content", "No hay texto significativo; se conservan las líneas físicas.")
                 if final is False:
                     warn("no_final_newline", "Última línea sin terminador; no prueba truncamiento.")
+                diagnostic_clues.extend(collect_clues(stage / records))
                 spans = f"{file_id}.multiline.jsonl"
-                for dst, found in zip((observations, levels, finishes, successes, failures),
+                for dst, found in zip((observations, levels, finishes, successes, failures, assertions, error_counts),
                                       scan(stage / records, stage / spans)):
                     dst.extend(found)
             result["provenance"].append(dict(file_id=file_id, log_file=rel, snapshot=snapshot,
@@ -152,8 +168,18 @@ def ingest_log(paths, *, allowed_root, storage, metadata=None):
                                            message="Se conservan todos los nombres discrepantes."))
         incomplete = any(w["code"] in {"decode_error", "decode_replacement", "known_truncated", "test_name_conflict", "empty_content"}
                          for w in result["warnings"])
+        assertion_files = {ref["file_id"] for ref in assertions}
+        failures.extend(ref for ref in error_counts if ref["file_id"] not in assertion_files)
+        if assertions:
+            result["warnings"].append(dict(code="assertion_requires_review",
+                message="Assertions fallidas observadas; RCA debe evaluar el testbench y la infraestructura."))
         # Sin un único archivo no se presupone que las evidencias correspondan al mismo test.
-        functional = "FAIL" if failures else "PASS" if len(sources)==1 and any(a['line'] < b['line'] for a in successes for b in finishes) and not incomplete else "INDETERMINADO"
+        functional = "INDETERMINADO"
+        if failures:
+            functional = "FAIL"
+        elif not assertions and len(sources) == 1 and not incomplete and any(
+                success["line"] < finish["line"] for success in successes for finish in finishes):
+            functional = "PASS"
         result.update(run_id=run, test_name=next(iter(values)) if len(values)==1 else None,
                       status="partial" if any(w["code"] in {"decode_error", "decode_replacement", "known_truncated", "test_name_conflict"}
                                               for w in result["warnings"]) else "ok",
@@ -161,9 +187,11 @@ def ingest_log(paths, *, allowed_root, storage, metadata=None):
                                 lines=sum(x["line_count"] for x in result["provenance"]),
                                 test_name_observations=observations,
                                 verbosity=verbosity(levels),
+                                diagnostic_clues=diagnostic_clues,
                                 finish=dict(count=len(finishes), evidence=finishes),
-                                functional_evidence=dict(result=functional, success=successes, failures=failures),
+                                functional_evidence=dict(result=functional, success=successes, failures=failures,
+                                                         assertions=assertions, error_counts=error_counts),
                                 format_hint="uvm" if observations else "unknown"))
         write_json(stage / "manifest.json", result)
-        stage.rename(base / run)
+        publish_capture(stage, base / run)
     return result

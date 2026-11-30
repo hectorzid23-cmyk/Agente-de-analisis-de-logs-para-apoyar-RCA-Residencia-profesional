@@ -12,14 +12,16 @@ La respuesta cumple [ingestion.schema.json](esquemas/ingestion.schema.json). Cad
 
 | Campo | Regla |
 |---|---|
-| `schema_version` | Versión del contrato producido, actualmente `1.0`. Es independiente de la versión de fichas manuales. |
+| `schema_version` | Versión del contrato producido, actualmente `1.1`. Es independiente de la versión de fichas manuales. |
 | `run_id` | UUID aleatorio con prefijo `R-`. Una llamada aceptada registra una instantánea nueva, aunque el contenido sea idéntico; no se deduplica por hash. |
 | `event_id` | Identidad provisional de captura: `run_id:file_id:número_de_línea`. Identifica una línea, no un evento semántico UVM ni un ID de la ficha manual. El parser futuro podrá referenciar intervalos de estas líneas. |
-| `test_name` | Valor único observado de `+UVM_TESTNAME` en texto decodificado. Se registra valor, línea, archivo e ID de captura por aparición. Ausente o en conflicto: `null`; conflicto produce advertencia. No autentica comandos ni ejecuta texto del log. RNTST se conserva en la línea original; su interpretación no forma parte de este extractor. |
+| `test_name` | Nombre anunciado por `UVM_INFO [RNTST] Running test ...`, con `UVM_TESTNAME` como respaldo. Se conservan todas las observaciones y sus referencias. Nombres discrepantes producen advertencia y captura parcial. Varios nombres RNTST distintos dejan el nombre en `null`. |
 | `status` | `ok`: captura aceptada sin errores de decodificación, recorte conocido ni conflicto de test. `partial`: alguna de esas condiciones, con evidencia disponible. `invalid_input`: no se crea corrida. No representa PASS/FAIL de simulación. |
 | `data`, `warnings`, `provenance` | Totales de captura, observaciones del nombre y pista de formato UVM si aparece el argumento; advertencias de ingestión; ruta original relativa, archivos de salida, SHA-256, tamaño, codificación y líneas por archivo. La pista no certifica el formato y las advertencias de captura no son UVM_WARNING. |
 
 Una entrada vacía, sólo BOM o sólo espacios produce `empty_content` sin inventar eventos. Se conservan líneas en blanco cuando existen. La ausencia de terminador final se reporta aparte y **no demuestra truncamiento**. Los recortes controlados usan el metadato del manifiesto; para un archivo desconocido no se infiere el estado de la simulación a partir del fin del archivo. Los fallos de E/S al copiar o guardar se propagan al llamador; no se publica una corrida a medio escribir.
+
+La publicación final mediante cambio de nombre reintenta hasta seis veces los errores de Windows 5, 32 y 33. Las cinco esperas son de 0,05, 0,1, 0,2, 0,4 y 0,8 segundos. Un bloqueo persistente se propaga después de los reintentos. Los demás errores de publicación se propagan directamente. Las capturas se preparan completas antes de este paso y el directorio temporal se limpia al salir.
 
 ## Construcción y ejecución
 
@@ -60,4 +62,39 @@ Las cinco fichas de semana 1 siguen siendo anotaciones independientes. La prueba
 
 ## Organización final
 
-La estructura existente ya separa anotaciones, fuentes y conjuntos de pruebas. No se movieron carpetas ni se duplicaron los conjuntos. Se añadió únicamente `semana_2/`, con implementación, pruebas, contrato, esquemas y un ejemplo reproducible de captura. Quedan fuera el parser UVM, las consultas, la clasificación funcional y el correlacionador.
+La estructura existente separa anotaciones, fuentes y conjuntos de pruebas. El módulo incluye captura, extracción acotada de metadatos y evidencia funcional, y bloques multilínea candidatos. El parser semántico completo, las consultas y el correlacionador corresponden a etapas posteriores.
+
+## Pruebas con los lotes externos de Vivado
+
+`VivadoCorpusTests` en `test_ingestion.py` busca los conjuntos `uvm_projects_vivado` y `uvm_projects_vivado_variants` en la carpeta hermana `Archivos-adicionales-residencia`. Se puede configurar otra ubicación mediante `RCA_DATOS_EXTERNOS`. Si falta un conjunto, la prueba informa explícitamente que fue omitida. Un índice presente pero inválido produce un fallo.
+
+Las pruebas recorren todos los logs de `cases`, `historical_candidates` y `auxiliary_result_logs` de sus índices, procesando una sola vez cada ruta compartida dentro de cada conjunto. Cada archivo se captura mediante la entrada pública `ingest_log`. Se comprueban hash y tamaño recibidos, copia binaria, manifiesto, reconstrucción de todas las líneas y terminadores, referencias de evidencia y bloques multilínea. Se valida el esquema de todas las respuestas y de registros representativos. La comparación del diccionario completo de cada registro comprueba los campos de todas las líneas. Las variantes también comprueban su nombre y verbosidad contra los metadatos de referencia.
+
+Además se descubren archivos `.log`, `.out`, `.rpt`, `.lst`, `.jou` y `transcript` presentes en los lotes que quedaron fuera de los índices, incluidos archivos vacíos y salidas binarias de herramientas. Su hash inicial se calcula al descubrirlos. El informe distingue cuántos logs proceden del índice y cuántos se descubrieron durante las pruebas. Para las líneas recuperadas de UTF-8 inválido se verifican también los offsets y longitudes de todas las secuencias sustituidas.
+
+Todos los archivos temporales de las pruebas se crean dentro de `semana_2` y se eliminan después de cada captura. Los conjuntos externos se abren para lectura. Se vuelve a comprobar el hash de cada fuente al finalizar su verificación. Los recortes conocidos se transmiten mediante `known_truncated`.
+
+Para ejecutar únicamente las pruebas locales rápidas se puede usar lo siguiente.
+
+```powershell
+python -B -m unittest semana_2.test_ingestion.IngestionTests -v
+```
+
+Para ejecutar también los lotes completos y guardar un informe detallado se puede usar lo siguiente desde la raíz del proyecto.
+
+```powershell
+$env:RCA_INFORME_INGESTION = 'semana_2/resultados_pruebas_vivado.json'
+python -B -m unittest semana_2.test_ingestion -v
+```
+
+La ruta del informe debe pertenecer al proyecto principal. El informe registra resultados por archivo y errores de prueba. La etiqueta del ejecutor del asesor y `data.functional_evidence.result` se presentan por separado. El ejecutor usa el resumen UVM como criterio de éxito. El lector requiere marcador positivo y cierre, además de captura completa y evidencia consistente. Los errores explícitos de herramienta o UVM prevalecen. Las assertions externas a UVM requieren evaluación de RCA según la regla siguiente.
+
+## Assertions pendientes de RCA
+
+La regla acordada conserva las assertions fallidas en `data.functional_evidence.assertions`, con `file_id`, `event_id` y línea. Incluye mensajes `ASSERT FAIL`, `Assertion failed`, `Assertion violation` y assertions con nombre. Una assertion externa a UVM produce `INDETERMINADO`, incluso si hay `TEST PASSED`, resumen UVM sin errores o `$finish`. La advertencia `assertion_requires_review` indica que RCA debe evaluar el testbench y la infraestructura. El diagnóstico causal queda pendiente.
+
+Los mensajes `UVM_ERROR`, `UVM_FATAL`, los conteos UVM positivos y `TEST FAILED` conservan su precedencia de `FAIL`, incluso si mencionan una assertion. Otros errores explícitos también conservan esa precedencia. Por ejemplo, `ERROR: $cast failed` se clasifica como error de conversión y produce `FAIL`.
+
+`data.functional_evidence.error_counts` conserva los conteos agregados `Errors: n` con su referencia. Si el mismo archivo contiene assertions, ese agregado requiere evaluación junto a las assertions y permite `INDETERMINADO`. Un conteo positivo en otro archivo o un error explícito independiente siguen aportando evidencia de `FAIL`.
+
+El estado de captura `status` conserva su significado de integridad. Una assertion íntegra puede producir una captura `ok` con resultado funcional `INDETERMINADO`. Las líneas con pérdida de decodificación permanecen excluidas de la extracción automática de evidencia. Los nuevos campos son adiciones a la versión 1.1. Las capturas históricas pueden carecer de estas listas.

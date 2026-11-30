@@ -12,12 +12,16 @@ BOUNDARY = re.compile(r"^(?:#\s*)?(?:UVM_|---|\[|End time:|Errors:|\*\* |%Error|
 FINISH = re.compile(r"^(?:#\s*)?(?:(?:\*\*\s*Note:\s*)?(?:\$finish\b|Finish\s*(?::|$))|-\s*[^$]*\b(?:Verilog\s+)?\$finish\b)", re.I)
 SUCCESS = re.compile(r"(?:^|:\s*|\]\s*)TEST PASSED\s*$|\[RESULT\]\s+SUCCESS\b", re.I)
 FAILURE = re.compile(r"\bTEST FAILED\b|^(?:#\s*)?UVM_(?:ERROR|FATAL)\s+(?!\s*:)|^(?:#\s*)?UVM_(?:ERROR|FATAL)\s*:\s*[1-9]\d*\b|^(?:#\s*)?(?:\*\*\s*)?(?:Error|Fatal):|^(?:#\s*)?%Error\b|^(?:#\s*)?Errors:\s*[1-9]\d*\b|\bAssertion failed\b", re.I)
+ASSERTION_FAILURE = re.compile(r"\bASSERT(?:ION)?[_\s]+(?:FAIL(?:ED|URE)?|VIOLAT(?:ED|ION))\b|\bAssertion\b[^\r\n]*\bfailed\b", re.I)
+UVM_FAILURE = re.compile(r"^(?:#\s*)?UVM_(?:ERROR|FATAL)\b(?!\s*:\s*0\s*$)", re.I)
+TEST_FAILURE = re.compile(r"\bTEST FAILED\b", re.I)
+ERROR_COUNT = re.compile(r"^(?:#\s*)?Errors:\s*([1-9]\d*)\b", re.I)
 LEVELS = dict(zip(("UVM_NONE","UVM_LOW","UVM_MEDIUM","UVM_HIGH","UVM_FULL","UVM_DEBUG"),range(0,600,100)))
 REQUIRED = {"monitor":300,"scoreboard":100}
 
 
 def scan(records, spans):
-    names, levels, finishes, successes, failures = [], [], [], [], []
+    names, levels, finishes, successes, failures, assertions, error_counts = [], [], [], [], [], [], []
     pending = None
     with records.open(encoding="utf-8") as src, spans.open("x",encoding="utf-8",newline="\n") as out:
         def flush():
@@ -45,7 +49,12 @@ def scan(records, spans):
                 finishes.append(ref)
             if SUCCESS.search(body):
                 successes.append(ref)
-            if FAILURE.search(body):
+            assertion = ASSERTION_FAILURE.search(body)
+            if assertion:
+                assertions.append(ref)
+            if count := ERROR_COUNT.match(body):
+                error_counts.append(dict(ref, count=int(count[1])))
+            elif FAILURE.search(body) and (not assertion or UVM_FAILURE.match(body) or TEST_FAILURE.search(body)):
                 failures.append(ref)
             header=HEADER.match(body)
             if pending and not header and not BOUNDARY.match(body) and not FINISH.match(body) and CONT.match(body):
@@ -56,7 +65,7 @@ def scan(records, spans):
             pending=dict(ref,kind="uvm_info" if header[1].upper()=="UVM_INFO" else "display",
                          log_line_start=ref["line"],log_line_end=ref["line"],lines=[body]) if header else None
         flush()
-    return names,levels,finishes,successes,failures
+    return names,levels,finishes,successes,failures,assertions,error_counts
 
 
 def number(level):
@@ -77,3 +86,10 @@ def verbosity(observations):
     return dict(global_declared=level,observations=observations,roles=roles,adjustment_applied=False,
                 recommendation="Solicitar una nueva corrida con monitor UVM_HIGH y scoreboard al menos UVM_LOW; comprobar filtros, fase e ID." if need else None)
 
+
+# Etiquetas locales: no redefinen las cuatro severidades UVM.
+CLUE_HEADER = re.compile(
+    r"^(?:#\s*)?(?P<severity>UVM_INFO|UVM_WARNING|UVM_ERROR|UVM_FATAL|UVM_WATCHDOG)\s+"
+    r"(?:(?P<source>[^\s]+)\((?P<source_line>\d+)\)\s+)?@\s*(?P<time>[^:]+):\s*"
+    r"(?P<component>\S+)\s+\[(?P<id>[^\]]+)\]")
+WATCHDOG_LABEL = re.compile(r"^(?:#\s*)?(?:UVM_WATCHDOG\b(?!\s*:?[ \t]*\d+[ \t]*$)|\[UVM_WATCHDOG\](?!\s*\d+\s*$))")
