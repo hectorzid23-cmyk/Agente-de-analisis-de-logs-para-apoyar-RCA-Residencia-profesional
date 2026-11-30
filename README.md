@@ -4,12 +4,13 @@ Proyecto de residencia profesional orientado a facilitar el análisis de causa r
 
 ## Estado del proyecto
 
-El prototipo ya incluye un módulo de ingestión en Python que conserva una copia del log y genera registros JSONL con referencias a las líneas originales. La hoja de ruta contempla incorporar consultas sobre los eventos y correlacionar transacciones del monitor con su recepción en el scoreboard.
+El prototipo incluye ingestión en Python, un parser de eventos de simulación y consultas factuales. `count_events` cuenta mensajes individuales, contrasta el resumen UVM y devuelve el resultado funcional. `search_events` recupera eventos paginados con referencias a las líneas originales.
 
 ## Estructura
 
 - `semana_1/` contiene la guía de etiquetado y los materiales de preparación de casos.
 - `semana_2/` contiene el módulo de ingestión, los esquemas JSON, ejemplos y pruebas.
+- [`semana_3/`](semana_3/README.md) contiene el parser, el contrato de consulta, la política funcional y las pruebas.
 - `pruebas_funcionales_logs/` contiene casos de prueba y sus resultados de referencia.
 - `pruebas_robustez_logs/` contiene casos para evaluar la ingestión con entradas variadas.
 

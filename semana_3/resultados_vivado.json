@@ -1,0 +1,950 @@
+{
+  "uvm_projects_vivado": {
+    "files": 1479,
+    "indexed": 1281,
+    "discovered": 198,
+    "verified": 1479,
+    "lines": 498566,
+    "events": 189806,
+    "comparison_with_runner": {
+      "PASS": {
+        "INDETERMINADO": 79,
+        "FAIL": 1
+      },
+      "UVM_ERROR": {
+        "FAIL": 26
+      },
+      "NO_SUMMARY": {
+        "INDETERMINADO": 1,
+        "FAIL": 2
+      },
+      "TIMEOUT": {
+        "INDETERMINADO": 3
+      }
+    },
+    "examples": {
+      "explicit_tool_error": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__tb_demo_top/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "cc6b58211aebdcbfb3ed8fe33011e45a42c0883e243385827311ee57ff2b72cb",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 6,
+              "end": 6
+            },
+            {
+              "file_id": "F0001",
+              "start": 7,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__tb_demo_top_2/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "b4ac508d7fe6d0b75d82ea9a2448735d8e0122ae3948cd2314a4db2f8d7fa962",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 5,
+              "end": 5
+            },
+            {
+              "file_id": "F0001",
+              "start": 6,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__tb_top/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "3e92a7ea75e0047eab860c7c341f27ba299ccaf7908676f8dd6a92f3d626131c",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 5,
+              "end": 5
+            },
+            {
+              "file_id": "F0001",
+              "start": 6,
+              "end": 6
+            },
+            {
+              "file_id": "F0001",
+              "start": 7,
+              "end": 7
+            },
+            {
+              "file_id": "F0001",
+              "start": 8,
+              "end": 8
+            },
+            {
+              "file_id": "F0001",
+              "start": 9,
+              "end": 9
+            }
+          ]
+        }
+      ],
+      "missing_success_marker": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__testMaster_test/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "2aafd1b67c360fc363e76da1d114c6c46172b15559040d3f3ed7eff8788d9ca1",
+          "references": []
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__testMaster_test/xelab.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "235fbe3c51628ca21091443cab87c9c9d0f2c3a73ee97fda983c7e01f4e9f343",
+          "references": []
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__test_install_test/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "8abd1224fe30d5e389974ca4ab9e76115a9e895610b1f966ec4df922383c275a",
+          "references": []
+        }
+      ],
+      "incomplete_capture": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__testMaster_test/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "bf1d3e6949a7a97a0dad31d0eb39fd45086ce12eb4f0caddb3213b75a6e98631",
+          "references": []
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AbhishekTaur__YAPP-UVM-Verification__test_install_test/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "87ad923ccde942ea96ccd83f8bfb5178be98bb6cef055d4b36a760bee0745179",
+          "references": []
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/Artityagi123456789__15DaysofUVM__M_Construction_phase/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "467eeabe0b0919007bea39e220d85b557f87edea2bb33ecd6295ad302d5f79da",
+          "references": []
+        }
+      ],
+      "explicit_uvm_or_scoreboard_failure": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AkarshSri34__Adder-Verification-using-UVM/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "5900926175c0b0a57f525a3b9accf2cf143c1dbd5fbb86206fda980bbba75286",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 51,
+              "end": 51
+            },
+            {
+              "file_id": "F0001",
+              "start": 54,
+              "end": 54
+            },
+            {
+              "file_id": "F0001",
+              "start": 57,
+              "end": 57
+            },
+            {
+              "file_id": "F0001",
+              "start": 60,
+              "end": 60
+            },
+            {
+              "file_id": "F0001",
+              "start": 63,
+              "end": 63
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AlphaLyrae0__Easy_UVM_Examples__TB10_test_bench/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "f76cdf89f95981d38e9ee723ea6954675742037456f306857f82f807553db5ff",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 104,
+              "end": 104
+            },
+            {
+              "file_id": "F0001",
+              "start": 111,
+              "end": 111
+            },
+            {
+              "file_id": "F0001",
+              "start": 118,
+              "end": 118
+            },
+            {
+              "file_id": "F0001",
+              "start": 125,
+              "end": 125
+            },
+            {
+              "file_id": "F0001",
+              "start": 132,
+              "end": 132
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/AlphaLyrae0__Easy_UVM_Examples__TB1_test_bench/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "2e5a22bfd895cd7295fe8d74ae156e759e6e929529f9d3b5a85977f334b10ee1",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 65,
+              "end": 65
+            },
+            {
+              "file_id": "F0001",
+              "start": 66,
+              "end": 66
+            }
+          ]
+        }
+      ],
+      "positive_uvm_summary": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/Artityagi123456789__15DaysofUVM__Code_22_set_Timeout/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "2f0a107f7331893cf839e879fc9980e13033818f20e94c7f9e0acfeaf29d03a3",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 61,
+              "end": 61
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/tudortimi__verification-gentleman-blog-code__sv_top_2_3/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "38c0f196077c8c49861ad3281ebcf242fcefb4177f83312ffe26a7207b297980",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 60,
+              "end": 60
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/suite/repos/mbits-mirafra__UVMCourse/reporting/uvm_actions/example2/top.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "11be604d0ec5e95bf104df37a136a0c17e406a2b63d2c2f39988d24517fc8a92",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 59,
+              "end": 59
+            }
+          ]
+        }
+      ],
+      "assertion_requires_review": [
+        {
+          "path": "uvm_projects/results/2026-11-12_17-29-05/bvsnithin__SRAM-Func-Verification-UVM/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "cdbf3b235e6117368da747c9578232696048b682118df53fd3eead7a95f270e9",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 78,
+              "end": 79
+            },
+            {
+              "file_id": "F0001",
+              "start": 82,
+              "end": 83
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/suite/repos/mbits-mirafra__uart_avip/src/hvlTop/tb/uartLocalAssertionTest/UartTxAssertionTb/UartTxAssertionTb.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "e8e1b6f094399607a3729ee43c8d6a2f7d5f28932a46d6364679bd2b62a7e001",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 62,
+              "end": 63
+            }
+          ]
+        }
+      ],
+      "success_then_finish": [
+        {
+          "path": "uvm_projects/suite/repos/arthurtcl__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/phase_callbacks/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "28c9b672e336daf72e51fc4bab2ab06c8e73b4f790f7084063dff154c0a7bf73",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 594,
+              "end": 594
+            },
+            {
+              "file_id": "F0001",
+              "start": 658,
+              "end": 658
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/suite/repos/arthurtcl__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/uvm_reactive_seq_slave/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "03e4100b3d2e17c924066dbff71f9a3685696704526f0d60b9d1479c38d75112",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 180,
+              "end": 180
+            },
+            {
+              "file_id": "F0001",
+              "start": 202,
+              "end": 202
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects/suite/repos/Practical-UVM-Step-By-Step__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/phase_callbacks/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "28c9b672e336daf72e51fc4bab2ab06c8e73b4f790f7084063dff154c0a7bf73",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 594,
+              "end": 594
+            },
+            {
+              "file_id": "F0001",
+              "start": 658,
+              "end": 658
+            }
+          ]
+        }
+      ],
+      "positive_tool_error_count": [
+        {
+          "path": "uvm_projects/suite/repos/jacobpanov__Yapp_Router/yapp/sv/xrun.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "4d4ddfb0c0c7e06ab79e0d227174130c1ea9cf8c63b4e127dae4cce18bdc84d0",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 88,
+              "end": 88
+            },
+            {
+              "file_id": "F0001",
+              "start": 149,
+              "end": 149
+            }
+          ]
+        }
+      ]
+    },
+    "errors": [],
+    "elapsed_seconds": 95.6,
+    "capture_status": {
+      "ok": 1363,
+      "partial": 116
+    },
+    "functional_result": {
+      "FAIL": 382,
+      "INDETERMINADO": 1093,
+      "PASS": 4
+    },
+    "reasons": {
+      "explicit_tool_error": 336,
+      "missing_success_marker": 975,
+      "incomplete_capture": 116,
+      "explicit_uvm_or_scoreboard_failure": 42,
+      "positive_uvm_summary": 3,
+      "assertion_requires_review": 2,
+      "success_then_finish": 4,
+      "positive_tool_error_count": 1
+    },
+    "summary_comparison": {
+      "discrepancy": 113,
+      "matched": 157,
+      "ambiguous": 26
+    },
+    "uvm_severity": {
+      "UVM_INFO": 163013,
+      "UVM_WARNING": 467,
+      "UVM_ERROR": 11025,
+      "UVM_FATAL": 17
+    },
+    "event_types": {
+      "tool_error": 6915,
+      "tool_warning": 7851,
+      "uvm_message": 174522,
+      "test_start": 296,
+      "finish": 512,
+      "scoreboard_message": 21751,
+      "monitor_message": 85238,
+      "test_pass": 6,
+      "assertion": 6,
+      "warning": 467,
+      "scoreboard_summary": 3
+    }
+  },
+  "uvm_projects_vivado_variants": {
+    "files": 2817,
+    "indexed": 2053,
+    "discovered": 764,
+    "verified": 2817,
+    "lines": 2607926,
+    "events": 1434397,
+    "comparison_with_runner": {
+      "PASS": {
+        "INDETERMINADO": 898,
+        "FAIL": 10
+      },
+      "UVM_ERROR": {
+        "FAIL": 298
+      },
+      "NO_SUMMARY": {
+        "INDETERMINADO": 26,
+        "FAIL": 10
+      },
+      "TIMEOUT": {
+        "INDETERMINADO": 51
+      }
+    },
+    "examples": {
+      "incomplete_capture": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__testMaster_test/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "e0f03d7684ab0f7540daee0fa1bdcd34964fd4c5722444f598f081dea5c650a4",
+          "references": []
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__testMaster_test__mytest__dbg/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "765a0b066edc3ba928ce1c769e8dd563b2c5728ce443d0a212d09e3399f840c9",
+          "references": []
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__testMaster_test__mytest__full/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "743a4a1f3a93bfa8caac79e32885775375ff76ccf418e210d9afbd2030328ab4",
+          "references": []
+        }
+      ],
+      "missing_success_marker": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__testMaster_test/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "61a57d304d6aa170be703b016650d34b8876d0ae15bfc24505b3f3787b4f3d30",
+          "references": []
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__testMaster_test/xelab.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "235fbe3c51628ca21091443cab87c9c9d0f2c3a73ee97fda983c7e01f4e9f343",
+          "references": []
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AbhishekTaur__YAPP-UVM-Verificatio__test_install_test/xvlog.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "18dc66a563f92dd1ae0fb4fd3091a7d22a1fc6762f7c3aaf09dd66187cd09554",
+          "references": []
+        }
+      ],
+      "explicit_uvm_or_scoreboard_failure": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AkarshSri34__Adder-Verification-using-UVM/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "16c9722d888707f98747c447ad24bcb7326b0e409bc46c1eff7f6e3c87b7e1ab",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 52,
+              "end": 52
+            },
+            {
+              "file_id": "F0001",
+              "start": 55,
+              "end": 55
+            },
+            {
+              "file_id": "F0001",
+              "start": 58,
+              "end": 58
+            },
+            {
+              "file_id": "F0001",
+              "start": 61,
+              "end": 61
+            },
+            {
+              "file_id": "F0001",
+              "start": 64,
+              "end": 64
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AkarshSri34__Adder-Verification-using-UVM__test__dbg/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "27e6c800aa6765d39a8c8e6cc12d9142c0d47bbb9864f82480cfe3f5b698580b",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 88,
+              "end": 88
+            },
+            {
+              "file_id": "F0001",
+              "start": 92,
+              "end": 92
+            },
+            {
+              "file_id": "F0001",
+              "start": 96,
+              "end": 96
+            },
+            {
+              "file_id": "F0001",
+              "start": 100,
+              "end": 100
+            },
+            {
+              "file_id": "F0001",
+              "start": 104,
+              "end": 104
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AkarshSri34__Adder-Verification-using-UVM__test__full/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "c04a1db339ee6dc87798d4357c1b15bc0bd097b1a98efd022ae9be7842e1c145",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 77,
+              "end": 77
+            },
+            {
+              "file_id": "F0001",
+              "start": 81,
+              "end": 81
+            },
+            {
+              "file_id": "F0001",
+              "start": 85,
+              "end": 85
+            },
+            {
+              "file_id": "F0001",
+              "start": 89,
+              "end": 89
+            },
+            {
+              "file_id": "F0001",
+              "start": 93,
+              "end": 93
+            }
+          ]
+        }
+      ],
+      "positive_uvm_summary": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/Artityagi123456789__15DaysofUVM__Code_22_set_Timeout/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "b13e58c2b32d64f0f729918b8b2e713cffe6e9f31c9f27453179837ca0445dc1",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 62,
+              "end": 62
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/Artityagi123456789__15DaysofUVM__Code_22_set_Timeout__comp__dbg/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "43b8bf8e4b31e8d2a1cb123bf0153727b608e7618cefc00484aebe07f1cedb91",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 70,
+              "end": 70
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/Artityagi123456789__15DaysofUVM__Code_22_set_Timeout__comp__full/xsim.log",
+          "reference_labels": [
+            "UVM_ERROR"
+          ],
+          "capture_status": "partial",
+          "sha256": "7e30f936668e204d68f91e04fd697a15991d7539516f448a540bf501dd6a0145",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 62,
+              "end": 62
+            }
+          ]
+        }
+      ],
+      "explicit_tool_error": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/abdo-ehab-euv__sram-controller-uvm-verification/xsim.log",
+          "reference_labels": [
+            "NO_SUMMARY"
+          ],
+          "capture_status": "partial",
+          "sha256": "8f22329ad5626aab7a93ae0d80ba5d7bfa78e9e114f8eb066b64be8a4be42a66",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 50,
+              "end": 50
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/abdo-ehab-euv__sram-controller-uvm-verification__mem_base_test__dbg/xsim.log",
+          "reference_labels": [
+            "NO_SUMMARY"
+          ],
+          "capture_status": "partial",
+          "sha256": "c962e236658ac78407e3c55eb515d1b28b1a069e695e9a099af11da151d88623",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 50,
+              "end": 50
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/abdo-ehab-euv__sram-controller-uvm-verification__mem_base_test__full/xsim.log",
+          "reference_labels": [
+            "NO_SUMMARY"
+          ],
+          "capture_status": "partial",
+          "sha256": "017c83bdd2e8dc4c0562c9972a67033108434a5ab9bebe5e06dc34c8a1f09037",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 50,
+              "end": 50
+            }
+          ]
+        }
+      ],
+      "assertion_requires_review": [
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top__neg_test__dbg/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "e25d35e42681a76731a5ed303318a9431b69480683e54729d2776b42811ff491",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 125,
+              "end": 126
+            },
+            {
+              "file_id": "F0001",
+              "start": 129,
+              "end": 130
+            },
+            {
+              "file_id": "F0001",
+              "start": 133,
+              "end": 134
+            },
+            {
+              "file_id": "F0001",
+              "start": 137,
+              "end": 138
+            },
+            {
+              "file_id": "F0001",
+              "start": 141,
+              "end": 142
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top__neg_test__full/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "00e38be0f1718b05fa1ce958e33c0d6cd63529fbf4d815600cc7e1d9158b5f12",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 114,
+              "end": 115
+            },
+            {
+              "file_id": "F0001",
+              "start": 118,
+              "end": 119
+            },
+            {
+              "file_id": "F0001",
+              "start": 122,
+              "end": 123
+            },
+            {
+              "file_id": "F0001",
+              "start": 126,
+              "end": 127
+            },
+            {
+              "file_id": "F0001",
+              "start": 130,
+              "end": 131
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top__neg_test__high/xsim.log",
+          "reference_labels": [
+            "PASS"
+          ],
+          "capture_status": "partial",
+          "sha256": "d84997240087ab60bac27d16b31653a346541bff78012f5753ae687877910a06",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 90,
+              "end": 91
+            },
+            {
+              "file_id": "F0001",
+              "start": 94,
+              "end": 95
+            },
+            {
+              "file_id": "F0001",
+              "start": 98,
+              "end": 99
+            },
+            {
+              "file_id": "F0001",
+              "start": 102,
+              "end": 103
+            },
+            {
+              "file_id": "F0001",
+              "start": 106,
+              "end": 107
+            }
+          ]
+        }
+      ],
+      "success_then_finish": [
+        {
+          "path": "uvm_projects_2/suite/repos/arthurtcl__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/phase_callbacks/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "28c9b672e336daf72e51fc4bab2ab06c8e73b4f790f7084063dff154c0a7bf73",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 594,
+              "end": 594
+            },
+            {
+              "file_id": "F0001",
+              "start": 658,
+              "end": 658
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/suite/repos/arthurtcl__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/uvm_reactive_seq_slave/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "03e4100b3d2e17c924066dbff71f9a3685696704526f0d60b9d1479c38d75112",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 180,
+              "end": 180
+            },
+            {
+              "file_id": "F0001",
+              "start": 202,
+              "end": 202
+            }
+          ]
+        },
+        {
+          "path": "uvm_projects_2/suite/repos/Practical-UVM-Step-By-Step__Practical-UVM-Step-By-Step/Part_5_Advanced_Topics/phase_callbacks/run/simv.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "28c9b672e336daf72e51fc4bab2ab06c8e73b4f790f7084063dff154c0a7bf73",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 594,
+              "end": 594
+            },
+            {
+              "file_id": "F0001",
+              "start": 658,
+              "end": 658
+            }
+          ]
+        }
+      ],
+      "positive_tool_error_count": [
+        {
+          "path": "uvm_projects_2/suite/repos/jacobpanov__Yapp_Router/yapp/sv/xrun.log",
+          "reference_labels": [],
+          "capture_status": "ok",
+          "sha256": "4d4ddfb0c0c7e06ab79e0d227174130c1ea9cf8c63b4e127dae4cce18bdc84d0",
+          "references": [
+            {
+              "file_id": "F0001",
+              "start": 88,
+              "end": 88
+            },
+            {
+              "file_id": "F0001",
+              "start": 149,
+              "end": 149
+            }
+          ]
+        }
+      ]
+    },
+    "errors": [],
+    "elapsed_seconds": 436.85,
+    "capture_status": {
+      "partial": 1294,
+      "ok": 1523
+    },
+    "functional_result": {
+      "INDETERMINADO": 2473,
+      "FAIL": 340,
+      "PASS": 4
+    },
+    "reasons": {
+      "incomplete_capture": 982,
+      "missing_success_marker": 1471,
+      "explicit_uvm_or_scoreboard_failure": 302,
+      "positive_uvm_summary": 11,
+      "explicit_tool_error": 26,
+      "assertion_requires_review": 20,
+      "success_then_finish": 4,
+      "positive_tool_error_count": 1
+    },
+    "summary_comparison": {
+      "discrepancy": 1200,
+      "matched": 153
+    },
+    "uvm_severity": {
+      "UVM_INFO": 1350187,
+      "UVM_WARNING": 1178,
+      "UVM_ERROR": 55411,
+      "UVM_FATAL": 245
+    },
+    "event_types": {
+      "uvm_message": 1407021,
+      "test_start": 1340,
+      "finish": 1572,
+      "tool_warning": 19802,
+      "scoreboard_message": 105268,
+      "monitor_message": 667614,
+      "warning": 1178,
+      "tool_error": 5047,
+      "assertion": 955,
+      "test_pass": 39,
+      "scoreboard_summary": 7
+    }
+  }
+}
