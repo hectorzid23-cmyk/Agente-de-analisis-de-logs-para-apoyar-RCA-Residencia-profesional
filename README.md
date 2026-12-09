@@ -1,31 +1,57 @@
 # Agente de análisis de logs de simulación para apoyar RCA
 
-Proyecto de residencia profesional orientado a facilitar el análisis de causa raíz (RCA) en verificación digital. El agente busca recuperar evidencia trazable de logs de simulación y regresión, como mensajes UVM, fallos de assertions y marcadores de prueba, para que una persona u otra herramienta pueda investigar un fallo.
+Proyecto de residencia profesional para recuperar evidencia trazable de simulaciones y regresiones de verificación digital. El prototipo ingiere logs, organiza los eventos y responde consultas con referencias al archivo y a las líneas originales. La evidencia sirve de punto de partida para que una persona u otra herramienta investigue la causa raíz (RCA).
 
 ## Estado del proyecto
 
-El prototipo incluye ingestión en Python, un parser de eventos de simulación y consultas factuales. `count_events` cuenta mensajes individuales, contrasta el resumen UVM y devuelve el resultado funcional. `search_events` recupera eventos paginados con referencias a las líneas originales.
+El repositorio incluye la implementación hasta la **semana 5**:
+
+- **Ingestión y consultas:** captura de logs, análisis de mensajes UVM, assertions y marcadores de prueba, conteo y búsqueda paginada.
+- **Resumen y contexto:** resultado funcional, advertencias, errores relevantes, ventanas de tiempo, líneas vecinas y referencias explícitas a señales.
+- **Correlación y agrupación:** contraste de publicaciones del monitor con recepciones del scoreboard, y grupos candidatos de eventos con evidencia compartida. Una captura incompleta o un identificador reutilizado sin evidencia para distinguir sus ocurrencias puede dejar la correlación sin resolver.
+
+El éxito de una consulta, el resultado funcional de la simulación y el estado del transporte se interpretan por separado. Una consulta exitosa puede devolver `FAIL` o `INDETERMINADO`. Los grupos candidatos orientan la investigación; no determinan por sí solos la causa raíz.
+
+## Inicio rápido
+
+Requiere **Python 3.10 o superior**. La API y la CLI usan la biblioteca estándar. Desde la raíz del repositorio, ejecuta en PowerShell:
+
+```powershell
+$capturas = Join-Path ([System.IO.Path]::GetTempPath()) ('rca-demo-' + [guid]::NewGuid().ToString('N'))
+$captura = python -B -m semana_4.logs ingest pruebas_funcionales_logs/casos/F04_transporte_dato_alterado.log --storage $capturas --json | ConvertFrom-Json
+python -B -m semana_4.logs summary $captura.run_id --storage $capturas
+python -B -m semana_4.logs correlate $captura.run_id --storage $capturas
+python -B -m semana_4.logs group $captura.run_id --storage $capturas --json
+```
+
+El caso sintético está incluido en el repositorio. `summary` resume la corrida, `correlate` muestra la divergencia en el campo `data` y `group` devuelve los grupos candidatos con su justificación. Conserva el mismo `run_id` y directorio de captura para consultar la corrida. Usa `python -m semana_4.logs --help` para ver los subcomandos disponibles.
+
+Para reproducir las demostraciones de contexto de un error de scoreboard y de resultado indeterminado, ejecuta:
+
+```powershell
+./semana_4/demostracion.ps1 -Caso Principal
+./semana_4/demostracion.ps1 -Caso Indeterminado
+```
 
 ## Estructura
 
-- `semana_1/` contiene la guía de etiquetado y los materiales de preparación de casos.
-- `semana_2/` contiene el módulo de ingestión, los esquemas JSON, ejemplos y pruebas.
-- [`semana_3/`](semana_3/README.md) contiene el parser, el contrato de consulta, la política funcional y las pruebas.
-- `pruebas_funcionales_logs/` contiene casos de prueba y sus resultados de referencia.
-- `pruebas_robustez_logs/` contiene casos para evaluar la ingestión con entradas variadas.
+| Ruta | Contenido |
+| --- | --- |
+| [`semana_1/`](semana_1/) | Guía de etiquetado, fichas de referencia y logs fuente. |
+| [`semana_2/`](semana_2/) | Ingestión, esquemas JSON, ejemplos y pruebas. |
+| [`semana_3/`](semana_3/README.md) | Parser, índice, consultas de conteo y búsqueda, y política de resultado funcional. |
+| [`semana_4/`](semana_4/README.md) | Resumen, contexto, referencias de señales y CLI compartida. |
+| [`semana_5/`](semana_5/README.md) | Correlación monitor–scoreboard, agrupación, anotaciones y evaluación. |
+| [`pruebas_funcionales_logs/`](pruebas_funcionales_logs/), [`pruebas_robustez_logs/`](pruebas_robustez_logs/), [`pruebas_archivos_reales_logs/`](pruebas_archivos_reales_logs/) | Casos funcionales, entradas de robustez y muestras de registros reales. |
 
-## Ejecutar la demostración
-
-Desde la raíz del proyecto, con Python 3 disponible, ejecuta uno de los siguientes comandos:
+## Pruebas y evaluación
 
 ```powershell
-python -m semana_2.demo_manual PASS
-python -m semana_2.demo_manual FAIL
-python -m semana_2.demo_manual INDETERMINADO
+python -B -m unittest semana_5.test_consultas semana_4.test_consultas semana_3.test_consultas semana_2.test_watchdog semana_2.test_ingestion.IngestionTests -v
 ```
 
-Cada ejecución muestra la evidencia encontrada en el log y el resultado funcional de referencia del caso. Las etiquetas provienen del manifiesto de pruebas.
+La [validación de la semana 3](semana_3/informe_validacion.md) documenta las comprobaciones sobre 4 296 archivos Vivado y las diferencias respecto a los resultados del ejecutor. En los casos anotados de la [evaluación de la semana 5](semana_5/informe_evaluacion.json), coincidieron 11 de 11 estados globales de transporte y 20 de 20 clasificaciones. En cuatro ventanas acotadas se recuperaron 8 de 8 grupos exactos. Estos resultados corresponden a los casos evaluados; las omisiones y las coincidencias parciales de las fichas históricas se documentan por separado.
 
-## Conjuntos de datos externos
+### Datos externos de Vivado
 
-Las colecciones `uvm_projects_vivado` y `uvm_projects_vivado_variants` se conservan en la carpeta local hermana `../Archivos-adicionales-residencia/`. Cada colección incluye su índice de logs, documentación y procedencia. Para utilizarlas en otro equipo se necesita obtener una copia y proporcionar su ubicación al lector de logs. Esta referencia describe la organización local del proyecto.
+Las colecciones `uvm_projects_vivado` y `uvm_projects_vivado_variants` no están incluidas en el repositorio. El evaluador de la semana 5 las busca en la carpeta hermana `../Archivos-adicionales-residencia/`. Si están en otra ubicación, configura `RCA_DATOS_EXTERNOS` con la ruta a la carpeta que contiene esos dos lotes. El inicio rápido funciona sin esas colecciones.
