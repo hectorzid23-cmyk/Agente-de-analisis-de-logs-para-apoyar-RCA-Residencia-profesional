@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "method": {
+    "origin": "Lectura de los logs originales, las fichas y los controles sintéticos, previa a ejecutar las consultas de semana 5.",
+    "correlation_universe": "Cada corrida se evalúa por estado global y por el conjunto exacto de clasificaciones con sus líneas de monitor y scoreboard. Las diferencias de payload conocidas se anotan también.",
+    "group_universe": "Por ventana se adjudican los eventos enumerados. Un candidato positivo necesita una regla con evidencia directa y se mide por coincidencia exacta del tipo y los miembros físicos. Los conjuntos restantes dentro del universo evaluado son negativos. Los candidatos que incluyen líneas fuera de la ventana se informan aparte.",
+    "references": "Números de línea físicos inclusivos, desde 1. Los controles embebidos cuentan desde su primera entrada. En el recorte FPU se conservan aquí los números absolutos del original y se traducen al ingerir las cuatro líneas.",
+    "week_1": "Las fichas originales presentan una selección de evidencias. Sus cinco resultados de observabilidad se contrastan aparte y no se toman como anotación exhaustiva de grupos."
+  },
+  "fixtures": {
+    "loss": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 2 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 3 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=2 occurrence=1 segment=0 data=0x20",
+      "UVM_INFO @ 9 ns: top [TRANSPORT_CLOSED] All publication and reception records emitted; no reset, flush or reordering"
+    ],
+    "open": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 2 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 3 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=2 occurrence=1 segment=0 data=0x20",
+      "TEST PASSED",
+      "$finish"
+    ],
+    "unexpected": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 2 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=1 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 3 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=2 occurrence=1 segment=0 data=0x20",
+      "UVM_INFO @ 9 ns: top [TRANSPORT_CLOSED] All publication and reception records emitted; no reset, flush or reordering"
+    ],
+    "duplicate": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=3 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 2 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=3 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 3 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=3 occurrence=1 segment=0 data=0x10",
+      "UVM_INFO @ 9 ns: top [TRANSPORT_CLOSED] All publication and reception records emitted; no reset, flush or reordering"
+    ],
+    "ambiguous": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=4 segment=0 data=0x10",
+      "UVM_INFO @ 2 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=4 segment=0 data=0x10",
+      "UVM_INFO @ 3 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=4 segment=0 data=0x20",
+      "UVM_INFO @ 4 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=4 segment=0 data=0x20",
+      "UVM_INFO @ 5 ns: top.sb [SCB_RECEIVE] channel=req direction=write tid=5 occurrence=1 segment=0 data=0x40",
+      "UVM_INFO @ 6 ns: top.monitor [MON_PUBLISH] channel=req direction=write tid=5 occurrence=1 segment=0 data=0x40",
+      "UVM_INFO @ 8 ns: top.monitor [MON_PUBLISH] channel=req direction=write data=0x80",
+      "UVM_INFO @ 9 ns: top [TRANSPORT_CLOSED] All publication and reception records emitted; no reset, flush or reordering"
+    ],
+    "qualifiers": [
+      "UVM_INFO @ 1 ns: top.monitor [MON_PUBLISH] interface=bus channel=req direction=write tid=7 occurrence=1 segment=0 beat=0 data=0xaa",
+      "UVM_INFO @ 2 ns: top.monitor [MON_PUBLISH] interface=bus channel=req direction=write tid=7 occurrence=1 segment=0 beat=1 data=0xbb",
+      "UVM_INFO @ 3 ns: top.sb [SCB_RECEIVE] interface=bus channel=req direction=write tid=7 occurrence=1 segment=0 beat=1 data=0xbb",
+      "UVM_INFO @ 4 ns: top.sb [SCB_RECEIVE] interface=bus channel=req direction=write tid=7 occurrence=1 segment=0 beat=0 data=0xaa",
+      "UVM_INFO @ 6 ns: top.monitor [MON_PUBLISH] interface=bus channel=req direction=write tid=7 occurrence=1 segment=1 beat=0 data=0xcc",
+      "UVM_INFO @ 7 ns: top.sb [SCB_RECEIVE] interface=bus channel=req direction=write tid=7 occurrence=1 segment=1 beat=0 data=0xcc",
+      "UVM_INFO @ 9 ns: top [TRANSPORT_CLOSED] All publication and reception records emitted"
+    ],
+    "relations": [
+      "UVM_WARNING first.sv(101) @ 100 ns: top.watch [WARN] signal=tb.dut.ready",
+      "UVM_ERROR first.sv(102) @ 190 ns: top.check [ERR] signal=tb.dut.ready",
+      "UVM_FATAL first.sv(103) @ 191 ns: top.other [UNRELATED] close in time only",
+      "UVM_WARNING @ 1 us: top.res [RETRY] first attempt",
+      "UVM_ERROR @ 1007 ns: top.res [RETRY] second attempt",
+      "UVM_ERROR @ 1020 ns: top.res [RETRY] beyond the threshold",
+      "UVM_WARNING @ 600: top.first [SA] signal=tb.dut.valid",
+      "UVM_ERROR @ 601: top.second [SB] signal=tb.dut.valid signal=tb.dut.accepted",
+      "UVM_WARNING @ 602: top.third [SC] signal_path: tb.dut.accepted",
+      "UVM_WARNING @ 700: top.clock [EDGE] raw first",
+      "UVM_ERROR @ 700: top.clock [EDGE] raw same",
+      "UVM_ERROR @ 701: top.clock [EDGE] raw different"
+    ]
+  },
+  "correlation": [
+    {"id": "N03", "source": "pruebas_funcionales_logs/casos/N03_pass_transporte_match.log", "global": "MATCH", "records": [["matched", [5], [6]], ["matched", [7], [8]]]},
+    {"id": "F04", "source": "pruebas_funcionales_logs/casos/F04_transporte_dato_alterado.log", "global": "DIVERGENCE", "records": [["field_mismatch", [5], [6]]], "differences": [["data", "0x2a", "0x2b"]]},
+    {"id": "AXI4", "source": "semana_1/fuentes/burst_read_test_seed1_questa_FAIL.log", "global": "NOT_OBSERVABLE", "records": []},
+    {"id": "FPU-74-77", "source": "pruebas_archivos_reales_logs/fpu_random_test_seed1.log.txt", "excerpt": [74, 77], "global": "NOT_OBSERVABLE", "records": [["matched", [74], [75]], ["matched", [76], [77]]]},
+    {"id": "loss", "fixture": "loss", "global": "LOSS", "records": [["matched", [1], [2]], ["missing_at_scoreboard", [3], []]]},
+    {"id": "open", "fixture": "open", "global": "NOT_OBSERVABLE", "records": [["matched", [1], [2]], ["ambiguous", [3], []]]},
+    {"id": "truncated", "fixture": "loss", "known_truncated": true, "global": "NOT_OBSERVABLE", "records": [["matched", [1], [2]], ["ambiguous", [3], []]]},
+    {"id": "unexpected", "fixture": "unexpected", "global": "DIVERGENCE", "records": [["matched", [1], [2]], ["unexpected_at_scoreboard", [], [3]]]},
+    {"id": "duplicate", "fixture": "duplicate", "global": "DIVERGENCE", "records": [["duplicate", [1, 2], [3]]]},
+    {"id": "ambiguous", "fixture": "ambiguous", "global": "NOT_OBSERVABLE", "records": [["ambiguous", [1, 3], [2, 4]], ["ambiguous", [6], [5]], ["ambiguous", [7], []]]},
+    {"id": "qualifiers", "fixture": "qualifiers", "global": "MATCH", "records": [["matched", [1], [4]], ["matched", [2], [3]], ["matched", [5], [6]]]}
+  ],
+  "groups": [
+    {
+      "id": "controlled-relations", "fixture": "relations", "universe": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "positive": [["signal", [1, 2]], ["message_component_time", [4, 5]], ["signal", [7, 8]], ["signal", [8, 9]], ["message_component_time", [10, 11]]],
+      "explicit_negatives": [[2, 3], [4, 6], [5, 6], [7, 9], [7, 8, 9], [10, 12], [11, 12]],
+      "unrelated": [3, 6, 12]
+    },
+    {
+      "id": "F03-assertion", "source": "pruebas_funcionales_logs/casos/F03_assertion_fallida.log", "universe": [5, 6],
+      "positive": [["assertion", [5, 6]]], "explicit_negatives": []
+    },
+    {
+      "id": "F04-transport", "source": "pruebas_funcionales_logs/casos/F04_transporte_dato_alterado.log", "universe": [5, 6, 7],
+      "positive": [["transport", [5, 6, 7]]], "explicit_negatives": [], "propagation": [[5, 6]]
+    },
+    {
+      "id": "AXI4-repeated-id", "source": "semana_1/fuentes/burst_read_test_seed1_questa_FAIL.log", "universe": [147, 148, 149, 150, 169],
+      "positive": [["message_component_time", [147, 148, 149, 150]]], "explicit_negatives": [[147, 169], [148, 169], [149, 169], [150, 169]], "unrelated": [169]
+    }
+  ]
+}

@@ -34,13 +34,15 @@ def _parser():
         "search": "Busca eventos paginados.",
         "context": "Muestra las líneas cercanas a un evento.",
         "signals": "Busca referencias de señal por evento o ruta.",
+        "correlate": "Contrasta publicaciones del monitor con recepciones del scoreboard.",
+        "group": "Agrupa eventos con evidencia compartida.",
     }
     for name, description in queries.items():
         command = commands.add_parser(name, parents=[common], help=description)
         command.add_argument("run_id")
-        if name in {"summary", "count", "search"}:
+        if name in {"summary", "count", "search", "correlate", "group"}:
             _add_filters(command)
-        if name in {"search", "signals"}:
+        if name in {"search", "signals", "correlate", "group"}:
             command.add_argument("--limit", type=int, default=20)
             command.add_argument("--cursor")
         if name == "context":
@@ -66,8 +68,14 @@ def _execute(args):
                         query={"operation": "ingest_log"}, data=None, provenance=[],
                         warnings=[dict(code="io_error", message=f"No se pudo guardar la captura. {exc}")])
 
-    index = RunIndex(args.run_id, storage=args.storage)
     filters = {key: value for key, value in vars(args).items() if key in FILTERS and value is not None}
+    if args.command in {"correlate", "group"}:
+        from semana_5.consultas import correlate_monitor_scoreboard, group_related_events
+
+        query = correlate_monitor_scoreboard if args.command == "correlate" else group_related_events
+        return query(args.run_id, filters, storage=args.storage, limit=args.limit, cursor=args.cursor)
+
+    index = RunIndex(args.run_id, storage=args.storage)
     if args.command == "summary":
         return index.get_log_summary(filters)
     if args.command == "count":
@@ -161,6 +169,45 @@ def _show_context(data):
         _show_signals(data["references"]["signal_refs"])
 
 
+def _show_correlation(data):
+    print(f"Correlación {data['status']} ({data['reason_code']}). {data['reason']}")
+    print("Registros de la corrida " + ", ".join(f"{key} {value}" for key, value in data["counts"].items()))
+    for ref in data["closure"]["evidence"]:
+        print(_visible(f"  Cierre de transporte · {_location(ref)}"))
+    print(f"Registros seleccionados {data['total_matches']}")
+    for record in data["records"]:
+        print(_visible(f"  {record['status']} · {record['reason']}"))
+        for side, label in (("monitor", "Monitor"), ("scoreboard", "Scoreboard")):
+            for ref in record[side]:
+                print(_visible(f"    {label} · {_location(ref)}"))
+        for difference in record["differences"]:
+            print(_visible(f"    {difference['field']} · monitor {difference['monitor']}"
+                           f" · scoreboard {difference['scoreboard']}"))
+
+
+def _show_groups(data):
+    print(f"Grupos candidatos {data['total_matches']}")
+    for group in data["groups"]:
+        confidence = group["confidence"]
+        print(_visible(f"  {group['relation_type']} · {group['rule']}"))
+        print(_visible(f"    Confianza {confidence['level']} · {confidence['reason']}"))
+        evidence = group["evidence"]
+        if group["relation_type"] == "signal":
+            print(_visible(f"    Ruta {evidence['signal_path']}"))
+        elif group["relation_type"] == "assertion":
+            print(_visible(f"    Assertion {evidence['assertion_name']}"
+                           f" · {evidence['source_file']}:{evidence['source_line']}"))
+        elif group["relation_type"] == "message_component_time":
+            print(_visible(f"    ID {evidence['message_id']} · Componente {evidence['component']}"))
+        for member in group["members"]:
+            print(_visible(f"    {_location(member)}"))
+        if propagation := group["propagation"]:
+            print(_visible(f"    Orden observado {propagation['from_event_id']} → {propagation['to_event_id']}"))
+    print(f"Eventos sin relación demostrable {data['unrelated']['total']}")
+    for ref in data["unrelated"]["items"]:
+        print(_visible(f"  {_location(ref)}"))
+
+
 def _human(response, command):
     print(f"Estado {response['status']}")
     if response["run_id"]:
@@ -186,9 +233,13 @@ def _human(response, command):
         _show_events(data["events"])
     elif command == "context":
         _show_context(data)
-    else:
+    elif command == "signals":
         print(f"Referencias de señal {data['total_matches']} ({data['status']})")
         _show_signals(data["occurrences"])
+    elif command == "correlate":
+        _show_correlation(data)
+    else:
+        _show_groups(data)
     if data.get("next_cursor"):
         print(f"Cursor siguiente {data['next_cursor']}")
 

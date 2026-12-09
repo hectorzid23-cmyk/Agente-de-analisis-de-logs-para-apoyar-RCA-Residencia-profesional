@@ -1,0 +1,932 @@
+{
+  "annotation_sha256": "37435384e0f65672864222a455c7c4b7fe63a0f763967cc480946fb139074b45",
+  "method": {
+    "origin": "Lectura de los logs originales, las fichas y los controles sintéticos, previa a ejecutar las consultas de semana 5.",
+    "correlation_universe": "Cada corrida se evalúa por estado global y por el conjunto exacto de clasificaciones con sus líneas de monitor y scoreboard. Las diferencias de payload conocidas se anotan también.",
+    "group_universe": "Por ventana se adjudican los eventos enumerados. Un candidato positivo necesita una regla con evidencia directa y se mide por coincidencia exacta del tipo y los miembros físicos. Los conjuntos restantes dentro del universo evaluado son negativos. Los candidatos que incluyen líneas fuera de la ventana se informan aparte.",
+    "references": "Números de línea físicos inclusivos, desde 1. Los controles embebidos cuentan desde su primera entrada. En el recorte FPU se conservan aquí los números absolutos del original y se traducen al ingerir las cuatro líneas.",
+    "week_1": "Las fichas originales presentan una selección de evidencias. Sus cinco resultados de observabilidad se contrastan aparte y no se toman como anotación exhaustiva de grupos."
+  },
+  "correlation": {
+    "global_accuracy": {
+      "numerator": 11,
+      "denominator": 11,
+      "value": 1.0
+    },
+    "classification_accuracy": {
+      "numerator": 20,
+      "denominator": 20,
+      "value": 1.0
+    },
+    "classification_precision": {
+      "numerator": 20,
+      "denominator": 20,
+      "value": 1.0
+    },
+    "references_checked": 38,
+    "cases": [
+      {
+        "id": "N03",
+        "source": "pruebas_funcionales_logs/casos/N03_pass_transporte_match.log",
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "MATCH",
+        "global_observed": "MATCH",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 4
+      },
+      {
+        "id": "F04",
+        "source": "pruebas_funcionales_logs/casos/F04_transporte_dato_alterado.log",
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "DIVERGENCE",
+        "global_observed": "DIVERGENCE",
+        "global_correct": true,
+        "classifications_exact": 1,
+        "classifications_expected": 1,
+        "classifications_observed": 1,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [
+          [
+            "data",
+            "0x2a",
+            "0x2b"
+          ]
+        ],
+        "differences_observed": [
+          [
+            "data",
+            "0x2a",
+            "0x2b"
+          ]
+        ],
+        "references_checked": 2
+      },
+      {
+        "id": "AXI4",
+        "source": "semana_1/fuentes/burst_read_test_seed1_questa_FAIL.log",
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "NOT_OBSERVABLE",
+        "global_observed": "NOT_OBSERVABLE",
+        "global_correct": true,
+        "classifications_exact": 0,
+        "classifications_expected": 0,
+        "classifications_observed": 0,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 0
+      },
+      {
+        "id": "FPU-74-77",
+        "source": "pruebas_archivos_reales_logs/fpu_random_test_seed1.log.txt",
+        "excerpt": [
+          74,
+          77
+        ],
+        "capture_status": "partial",
+        "global_expected": "NOT_OBSERVABLE",
+        "global_observed": "NOT_OBSERVABLE",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 4
+      },
+      {
+        "id": "loss",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "LOSS",
+        "global_observed": "LOSS",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 3
+      },
+      {
+        "id": "open",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "NOT_OBSERVABLE",
+        "global_observed": "NOT_OBSERVABLE",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 3
+      },
+      {
+        "id": "truncated",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "partial",
+        "global_expected": "NOT_OBSERVABLE",
+        "global_observed": "NOT_OBSERVABLE",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 3
+      },
+      {
+        "id": "unexpected",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "DIVERGENCE",
+        "global_observed": "DIVERGENCE",
+        "global_correct": true,
+        "classifications_exact": 2,
+        "classifications_expected": 2,
+        "classifications_observed": 2,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 3
+      },
+      {
+        "id": "duplicate",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "DIVERGENCE",
+        "global_observed": "DIVERGENCE",
+        "global_correct": true,
+        "classifications_exact": 1,
+        "classifications_expected": 1,
+        "classifications_observed": 1,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 3
+      },
+      {
+        "id": "ambiguous",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "NOT_OBSERVABLE",
+        "global_observed": "NOT_OBSERVABLE",
+        "global_correct": true,
+        "classifications_exact": 3,
+        "classifications_expected": 3,
+        "classifications_observed": 3,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 7
+      },
+      {
+        "id": "qualifiers",
+        "source": null,
+        "excerpt": null,
+        "capture_status": "ok",
+        "global_expected": "MATCH",
+        "global_observed": "MATCH",
+        "global_correct": true,
+        "classifications_exact": 3,
+        "classifications_expected": 3,
+        "classifications_observed": 3,
+        "classifications_omitted": [],
+        "classifications_unexpected": [],
+        "differences_expected": [],
+        "differences_observed": [],
+        "references_checked": 6
+      }
+    ]
+  },
+  "grouping": {
+    "precision": {
+      "numerator": 8,
+      "denominator": 8,
+      "value": 1.0
+    },
+    "recall": {
+      "numerator": 8,
+      "denominator": 8,
+      "value": 1.0
+    },
+    "windows": [
+      {
+        "id": "controlled-relations",
+        "source": null,
+        "universe": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "predicted_exact": 5,
+        "predicted_adjudicated": 5,
+        "expected_positives": 5,
+        "false_positives": [],
+        "partial_matches": [],
+        "omissions": [],
+        "outside_universe": [],
+        "truncated": [],
+        "explicit_negatives": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            8,
+            9
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "unrelated_expected_in_window": [
+          3,
+          6,
+          12
+        ],
+        "unrelated_observed_in_window": [
+          3,
+          6,
+          12
+        ],
+        "unrelated_observed_in_run": [
+          3,
+          6,
+          12
+        ],
+        "only_related_across_window": [],
+        "propagation_expected": [],
+        "propagation_observed": []
+      },
+      {
+        "id": "F03-assertion",
+        "source": "pruebas_funcionales_logs/casos/F03_assertion_fallida.log",
+        "universe": [
+          5,
+          6
+        ],
+        "predicted_exact": 1,
+        "predicted_adjudicated": 1,
+        "expected_positives": 1,
+        "false_positives": [],
+        "partial_matches": [],
+        "omissions": [],
+        "outside_universe": [],
+        "truncated": [],
+        "explicit_negatives": [],
+        "unrelated_expected_in_window": [],
+        "unrelated_observed_in_window": [],
+        "unrelated_observed_in_run": [],
+        "only_related_across_window": [],
+        "propagation_expected": [],
+        "propagation_observed": []
+      },
+      {
+        "id": "F04-transport",
+        "source": "pruebas_funcionales_logs/casos/F04_transporte_dato_alterado.log",
+        "universe": [
+          5,
+          6,
+          7
+        ],
+        "predicted_exact": 1,
+        "predicted_adjudicated": 1,
+        "expected_positives": 1,
+        "false_positives": [],
+        "partial_matches": [],
+        "omissions": [],
+        "outside_universe": [],
+        "truncated": [],
+        "explicit_negatives": [],
+        "unrelated_expected_in_window": [],
+        "unrelated_observed_in_window": [],
+        "unrelated_observed_in_run": [],
+        "only_related_across_window": [],
+        "propagation_expected": [
+          [
+            5,
+            6
+          ]
+        ],
+        "propagation_observed": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "AXI4-repeated-id",
+        "source": "semana_1/fuentes/burst_read_test_seed1_questa_FAIL.log",
+        "universe": [
+          147,
+          148,
+          149,
+          150,
+          169
+        ],
+        "predicted_exact": 1,
+        "predicted_adjudicated": 1,
+        "expected_positives": 1,
+        "false_positives": [],
+        "partial_matches": [],
+        "omissions": [],
+        "outside_universe": [
+          [
+            "message_component_time",
+            [
+              160,
+              169
+            ]
+          ]
+        ],
+        "truncated": [],
+        "explicit_negatives": [
+          [
+            147,
+            169
+          ],
+          [
+            148,
+            169
+          ],
+          [
+            149,
+            169
+          ],
+          [
+            150,
+            169
+          ]
+        ],
+        "unrelated_expected_in_window": [
+          169
+        ],
+        "unrelated_observed_in_window": [
+          169
+        ],
+        "unrelated_observed_in_run": [
+          32
+        ],
+        "only_related_across_window": [
+          169
+        ],
+        "propagation_expected": [],
+        "propagation_observed": []
+      }
+    ]
+  },
+  "week_1": [
+    {
+      "id": "C01",
+      "source": "fuentes_logs_revision/muestras/uvm_test_run_test.log",
+      "expected": "NOT_OBSERVABLE",
+      "observed": "NOT_OBSERVABLE",
+      "annotated_events": 4,
+      "global_correct": true,
+      "groups": {
+        "relations": [
+          {
+            "id": "G01",
+            "manual_type": "entorno_DPI",
+            "manual_evidence": "L143 y L146 identifican limitaciones de DPI.",
+            "mapping": [
+              {
+                "id": "E01",
+                "annotated_interval": [
+                  143,
+                  143
+                ],
+                "indexed_interval": [
+                  143,
+                  143
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E03",
+                "annotated_interval": [
+                  146,
+                  146
+                ],
+                "indexed_interval": [
+                  146,
+                  146
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [
+              "E01",
+              "E03"
+            ],
+            "comparison": "omitted",
+            "exact_groups": [],
+            "partial_groups": []
+          },
+          {
+            "id": "G02",
+            "manual_type": "mismo_test",
+            "manual_evidence": "L144 y L147 nombran simple_test.",
+            "mapping": [
+              {
+                "id": "E02",
+                "annotated_interval": [
+                  144,
+                  144
+                ],
+                "indexed_interval": [
+                  144,
+                  144
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E04",
+                "annotated_interval": [
+                  147,
+                  147
+                ],
+                "indexed_interval": [
+                  147,
+                  147
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [],
+            "comparison": "no_eligible_anchor",
+            "exact_groups": [],
+            "partial_groups": []
+          }
+        ],
+        "proposals": [],
+        "proposals_outside_manual_coverage": []
+      }
+    },
+    {
+      "id": "C02",
+      "source": "fuentes_logs_revision/muestras/uvm_scoreboard_monitor_agent_env.log",
+      "expected": "NOT_OBSERVABLE",
+      "observed": "NOT_OBSERVABLE",
+      "annotated_events": 4,
+      "global_correct": true,
+      "groups": {
+        "relations": [
+          {
+            "id": "G01",
+            "manual_type": "estimulo_comprobacion",
+            "manual_evidence": "L227 y L228: orden observado y valor 2 compartido.",
+            "mapping": [
+              {
+                "id": "E03",
+                "annotated_interval": [
+                  227,
+                  227
+                ],
+                "indexed_interval": [
+                  227,
+                  227
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E04",
+                "annotated_interval": [
+                  228,
+                  228
+                ],
+                "indexed_interval": [
+                  228,
+                  228
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [],
+            "comparison": "no_eligible_anchor",
+            "exact_groups": [],
+            "partial_groups": []
+          }
+        ],
+        "proposals": [],
+        "proposals_outside_manual_coverage": []
+      }
+    },
+    {
+      "id": "C03",
+      "source": "semana_1/fuentes/burst_read_test_seed1_questa_FAIL.log",
+      "expected": "NOT_OBSERVABLE",
+      "observed": "NOT_OBSERVABLE",
+      "annotated_events": 7,
+      "global_correct": true,
+      "groups": {
+        "relations": [
+          {
+            "id": "G01",
+            "manual_type": "incidente_scoreboard",
+            "manual_evidence": "Mismo tiempo de los cuatro bytes, componente y origen; direcciones contiguas; E05/E06 declaran un beat incorrecto.",
+            "mapping": [
+              {
+                "id": "E01",
+                "annotated_interval": [
+                  147,
+                  147
+                ],
+                "indexed_interval": [
+                  147,
+                  147
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E02",
+                "annotated_interval": [
+                  148,
+                  148
+                ],
+                "indexed_interval": [
+                  148,
+                  148
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E03",
+                "annotated_interval": [
+                  149,
+                  149
+                ],
+                "indexed_interval": [
+                  149,
+                  149
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E04",
+                "annotated_interval": [
+                  150,
+                  150
+                ],
+                "indexed_interval": [
+                  150,
+                  150
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E05",
+                "annotated_interval": [
+                  160,
+                  168
+                ],
+                "indexed_interval": [
+                  160,
+                  168
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E06",
+                "annotated_interval": [
+                  169,
+                  169
+                ],
+                "indexed_interval": [
+                  169,
+                  169
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [
+              "E01",
+              "E02",
+              "E03",
+              "E04",
+              "E05",
+              "E06"
+            ],
+            "comparison": "partial_members",
+            "exact_groups": [],
+            "partial_groups": [
+              {
+                "type": "message_component_time",
+                "lines": [
+                  147,
+                  148,
+                  149,
+                  150
+                ],
+                "member_total": 4,
+                "outside_annotated_events": 0
+              },
+              {
+                "type": "message_component_time",
+                "lines": [
+                  160,
+                  169
+                ],
+                "member_total": 2,
+                "outside_annotated_events": 0
+              }
+            ]
+          }
+        ],
+        "proposals": [
+          {
+            "type": "message_component_time",
+            "lines": [
+              147,
+              148,
+              149,
+              150
+            ],
+            "member_total": 4,
+            "outside_annotated_events": 0
+          },
+          {
+            "type": "message_component_time",
+            "lines": [
+              160,
+              169
+            ],
+            "member_total": 2,
+            "outside_annotated_events": 0
+          }
+        ],
+        "proposals_outside_manual_coverage": []
+      }
+    },
+    {
+      "id": "C04",
+      "source": "semana_1/fuentes/burst_read_test_seed1_questa.log",
+      "expected": "NOT_OBSERVABLE",
+      "observed": "NOT_OBSERVABLE",
+      "annotated_events": 3,
+      "global_correct": true,
+      "groups": {
+        "relations": [
+          {
+            "id": "G01",
+            "manual_type": "resumen_y_resultado",
+            "manual_evidence": "L156–167: estadísticas y mensajes de éxito al mismo tiempo literal.",
+            "mapping": [
+              {
+                "id": "E01",
+                "annotated_interval": [
+                  156,
+                  164
+                ],
+                "indexed_interval": [
+                  156,
+                  164
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E02",
+                "annotated_interval": [
+                  165,
+                  165
+                ],
+                "indexed_interval": [
+                  165,
+                  165
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E03",
+                "annotated_interval": [
+                  166,
+                  167
+                ],
+                "indexed_interval": [
+                  166,
+                  167
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [],
+            "comparison": "no_eligible_anchor",
+            "exact_groups": [],
+            "partial_groups": []
+          }
+        ],
+        "proposals": [],
+        "proposals_outside_manual_coverage": []
+      }
+    },
+    {
+      "id": "C05",
+      "source": "semana_1/fuentes/riscv_uvm_run.log",
+      "expected": "NOT_OBSERVABLE",
+      "observed": "NOT_OBSERVABLE",
+      "annotated_events": 6,
+      "global_correct": true,
+      "groups": {
+        "relations": [
+          {
+            "id": "G01",
+            "manual_type": "carga_mismo_archivo",
+            "manual_evidence": "L74–79: mismo archivo de memoria y contexto de carga de secuencia.",
+            "mapping": [
+              {
+                "id": "E01",
+                "annotated_interval": [
+                  74,
+                  74
+                ],
+                "indexed_interval": [
+                  74,
+                  74
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E02",
+                "annotated_interval": [
+                  75,
+                  77
+                ],
+                "indexed_interval": [
+                  75,
+                  77
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E03a",
+                "annotated_interval": [
+                  78,
+                  78
+                ],
+                "indexed_interval": [
+                  78,
+                  78
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E03b",
+                "annotated_interval": [
+                  79,
+                  79
+                ],
+                "indexed_interval": [
+                  79,
+                  79
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [
+              "E02"
+            ],
+            "comparison": "omitted",
+            "exact_groups": [],
+            "partial_groups": []
+          },
+          {
+            "id": "G02",
+            "manual_type": "misma_observacion_ecall",
+            "manual_evidence": "L2651 y L2652 citan PC 0x80000a08 y finalización/detención.",
+            "mapping": [
+              {
+                "id": "E04a",
+                "annotated_interval": [
+                  2651,
+                  2651
+                ],
+                "indexed_interval": [
+                  2651,
+                  2651
+                ],
+                "mapping": "exact_interval"
+              },
+              {
+                "id": "E04b",
+                "annotated_interval": [
+                  2652,
+                  2652
+                ],
+                "indexed_interval": [
+                  2652,
+                  2652
+                ],
+                "mapping": "exact_interval"
+              }
+            ],
+            "eligible_anchors": [],
+            "comparison": "no_eligible_anchor",
+            "exact_groups": [],
+            "partial_groups": []
+          }
+        ],
+        "proposals": [],
+        "proposals_outside_manual_coverage": []
+      }
+    }
+  ],
+  "vivado": [
+    {
+      "dataset": "uvm_projects_vivado",
+      "source": "uvm_projects/results/2026-11-12_17-29-05/AkarshSri34__Adder-Verification-using-UVM/xsim.log",
+      "sha256": "5900926175c0b0a57f525a3b9accf2cf143c1dbd5fbb86206fda980bbba75286",
+      "status": "verified",
+      "capture_status": "partial",
+      "observed": "NOT_OBSERVABLE",
+      "groups": 0,
+      "unrelated": 7,
+      "uvm_error_lines_checked": [
+        51,
+        54,
+        57,
+        60,
+        63,
+        66,
+        69
+      ]
+    },
+    {
+      "dataset": "uvm_projects_vivado_variants",
+      "source": "uvm_projects_2/results/2026-11-13_07-46-57_variants/AkarshSri34__Adder-Verification-using-UVM__test__low/xsim.log",
+      "sha256": "b8c8723ae8a06dad348390d521e034347bf308c2bb20fc0721c0dab9d6d9bf1d",
+      "status": "verified",
+      "capture_status": "partial",
+      "observed": "NOT_OBSERVABLE",
+      "groups": 0,
+      "unrelated": 7,
+      "uvm_error_lines_checked": [
+        52,
+        55,
+        58,
+        61,
+        64,
+        67,
+        70
+      ]
+    }
+  ]
+}
