@@ -1,0 +1,150 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 12:07:46 2026
+# Process ID         : 792
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/raysalemi__uvmprimer__23_UVM_Sequences_top
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\raysalemi__uvmprimer__23_UVM_Sequences_top__parallel_test__high\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/raysalemi__uvmprimer__23_UVM_Sequences_top__parallel_test__high/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/raysalemi__uvmprimer__23_UVM_Sequences_top\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 25264 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=parallel_test -testplusarg UVM_VERBOSITY=UVM_HIGH -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test parallel_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 50000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 24  B: 00  op: rst_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(35) @ 71000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI]  Fib(01) = 00
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(36) @ 71000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI]  Fib(02) = 01
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 90000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 57  B: 29  op: xor_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 100000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 57  B: 29   op: xor_op = 007e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 110000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 57  B: 29   op: xor_op = 0000 ==>  Actual result: 007e/Predicted result: 007e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 130000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 00  B: 01  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 140000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(03) = 01
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 150000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 00  B: 01   op: add_op = 0000 ==>  Actual result: 0001/Predicted result: 0001
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 170000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 3a  B: 9c  op: xor_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 180000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 3a  B: 9c   op: xor_op = 00a6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 190000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 3a  B: 9c   op: xor_op = 0000 ==>  Actual result: 00a6/Predicted result: 00a6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 210000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 01  B: 01  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 220000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(04) = 02
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 230000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 01  B: 01   op: add_op = 0000 ==>  Actual result: 0002/Predicted result: 0002
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 250000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 11  B: 93  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 320000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 11  B: 93   op: mul_op = 09c3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 330000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 11  B: 93   op: mul_op = 0000 ==>  Actual result: 09c3/Predicted result: 09c3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 350000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 01  B: 02  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 360000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(05) = 03
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 370000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 01  B: 02   op: add_op = 0000 ==>  Actual result: 0003/Predicted result: 0003
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 390000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: a4  B: cf  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 460000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: a4  B: cf   op: mul_op = 849c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 470000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: a4  B: cf   op: mul_op = 0000 ==>  Actual result: 849c/Predicted result: 849c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 490000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 02  B: 03  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 500000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(06) = 05
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 510000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 02  B: 03   op: add_op = 0000 ==>  Actual result: 0005/Predicted result: 0005
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 530000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 30  B: 98  op: no_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 531000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 30  B: 98   op: no_op = 0005
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 550000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 03  B: 05  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 560000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(07) = 08
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 570000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 03  B: 05   op: add_op = 0000 ==>  Actual result: 0008/Predicted result: 0008
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 590000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 83  B: b1  op: no_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 591000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 83  B: b1   op: no_op = 0008
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 610000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 05  B: 08  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 620000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(08) = 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 630000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 05  B: 08   op: add_op = 0000 ==>  Actual result: 000d/Predicted result: 000d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 650000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: c1  B: 52  op: and_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 660000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: c1  B: 52   op: and_op = 0040
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 670000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: c1  B: 52   op: and_op = 0000 ==>  Actual result: 0040/Predicted result: 0040
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 690000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 08  B: 0d  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 700000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(09) = 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 710000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 08  B: 0d   op: add_op = 0000 ==>  Actual result: 0015/Predicted result: 0015
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 730000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: e0  B: 57  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 800000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: e0  B: 57   op: mul_op = 4c20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 810000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: e0  B: 57   op: mul_op = 0000 ==>  Actual result: 4c20/Predicted result: 4c20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 830000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 0d  B: 15  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 840000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(10) = 34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 850000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 0d  B: 15   op: add_op = 0000 ==>  Actual result: 0022/Predicted result: 0022
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 870000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: ec  B: da  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 940000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: ec  B: da   op: mul_op = c8f8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 950000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: ec  B: da   op: mul_op = 0000 ==>  Actual result: c8f8/Predicted result: c8f8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 970000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 15  B: 22  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 980000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(11) = 55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 990000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 15  B: 22   op: add_op = 0000 ==>  Actual result: 0037/Predicted result: 0037
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 990000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 81  B: 00  op: rst_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 1011000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: bd  B: b7   op: rst_op = 0037
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1030000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 22  B: 37  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 1040000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(12) = 89
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1050000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 22  B: 37   op: add_op = 0000 ==>  Actual result: 0059/Predicted result: 0059
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1070000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 7e  B: fc  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 1140000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 7e  B: fc   op: mul_op = 7c08
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1150000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 7e  B: fc   op: mul_op = 0000 ==>  Actual result: 7c08/Predicted result: 7c08
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1170000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 37  B: 59  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 1180000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(13) = 144
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1190000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 37  B: 59   op: add_op = 0000 ==>  Actual result: 0090/Predicted result: 0090
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1210000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 26  B: d0  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 1280000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 26  B: d0   op: mul_op = 1ee0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1290000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 26  B: d0   op: mul_op = 0000 ==>  Actual result: 1ee0/Predicted result: 1ee0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1310000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 59  B: 90  op: add_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/fibonacci_sequence.svh(46) @ 1320000: uvm_test_top.env_h.sequencer_h@@fibonacci [FIBONACCI] Fib(14) = 233
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1330000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 59  B: 90   op: add_op = 0000 ==>  Actual result: 00e9/Predicted result: 00e9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1350000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 9d  B: f8  op: xor_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 1360000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 9d  B: f8   op: xor_op = 0065
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/scoreboard.svh(66) @ 1370000: uvm_test_top.env_h.scoreboard [SELF CHECKER] PASS: A: 9d  B: f8   op: xor_op = 0000 ==>  Actual result: 0065/Predicted result: 0065
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/command_monitor.svh(41) @ 1390000: uvm_test_top.env_h.command_monitor_h [COMMAND MONITOR] MONITOR: A: 17  B: b5  op: mul_op
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/raysalemi__uvmprimer/23_UVM_Sequences/tb_classes/short_random_sequence.svh(34) @ 1460000: uvm_test_top.env_h.sequencer_h@@short_random [SHORT RANDOM] random command: A: 17  B: b5   op: mul_op = 1043
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 1460000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 1460000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   82
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COMMAND MONITOR]    27
+[FIBONACCI]    14
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SELF CHECKER]    22
+[SHORT RANDOM]    14
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 1460 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 12:07:51 2026...

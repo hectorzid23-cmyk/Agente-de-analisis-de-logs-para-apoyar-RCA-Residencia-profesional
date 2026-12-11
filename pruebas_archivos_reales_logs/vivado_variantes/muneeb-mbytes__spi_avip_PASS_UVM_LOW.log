@@ -1,0 +1,116 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 11:39:54 2026
+# Process ID         : 43412
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/muneeb-mbytes__spi_avip
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\muneeb-mbytes__spi_avip__base_test__low\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/muneeb-mbytes__spi_avip__base_test__low/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/muneeb-mbytes__spi_avip\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 24568 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=base_test -testplusarg UVM_VERBOSITY=UVM_LOW -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test base_test...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/muneeb-mbytes__spi_avip/src/hvl_top/env/env.sv(60) @ 0: uvm_test_top.env [uvm_test_top.env] ENV: build_phase
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/muneeb-mbytes__spi_avip/src/hvl_top/slave/slave_agent.sv(65) @ 0: uvm_test_top.env.slave_agent_h[0] [slave_agent] The slave_agent_config.slave_id = 0
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+-------------------------------------------------------------------
+Name                          Type                      Size  Value
+-------------------------------------------------------------------
+uvm_test_top                  base_test                 -     @344 
+  env                         env                       -     @372 
+    master_agent              master_agent              -     @384 
+      master_driver_proxy     master_driver_proxy       -     @550 
+        rsp_port              uvm_analysis_port         -     @569 
+        seq_item_port         uvm_seq_item_pull_port    -     @559 
+      master_monitor_proxy    master_monitor_proxy      -     @716 
+      master_sequencer        master_sequencer          -     @579 
+        rsp_export            uvm_analysis_export       -     @588 
+        seq_item_export       uvm_seq_item_pull_imp     -     @706 
+        arbitration_queue     array                     0     -    
+        lock_queue            array                     0     -    
+        num_last_reqs         integral                  32    'd1  
+        num_last_rsps         integral                  32    'd1  
+    master_virtual_sequencer  master_virtual_sequencer  -     @402 
+    slave_agent_h[0]          slave_agent               -     @393 
+      s_sqr_h                 slave_sequencer           -     @763 
+        rsp_export            uvm_analysis_export       -     @772 
+        seq_item_export       uvm_seq_item_pull_imp     -     @890 
+        arbitration_queue     array                     0     -    
+        lock_queue            array                     0     -    
+        num_last_reqs         integral                  32    'd1  
+        num_last_rsps         integral                  32    'd1  
+      sdrv_proxy_h            slave_driver_proxy        -     @734 
+        rsp_port              uvm_analysis_port         -     @753 
+        seq_item_port         uvm_seq_item_pull_port    -     @743 
+      smon_proxy_h            slave_monitor_proxy       -     @900 
+    slave_virtual_sequencer   slave_virtual_sequencer   -     @411 
+      rsp_export              uvm_analysis_export       -     @420 
+      seq_item_export         uvm_seq_item_pull_imp     -     @538 
+      arbitration_queue       array                     0     -    
+      lock_queue              array                     0     -    
+      num_last_reqs           integral                  32    'd1  
+      num_last_rsps           integral                  32    'd1  
+-------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/muneeb-mbytes__spi_avip/src/hvl_top/slave/slave_monitor_proxy.sv(54) @ 0: uvm_test_top.env.slave_agent_h[0].smon_proxy_h [slave_monitor_proxy] Inside the slave_monitor_proxy
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/muneeb-mbytes__spi_avip/src/hvl_top/slave/slave_driver_proxy.sv(55) @ 0: uvm_test_top.env.slave_agent_h[0].sdrv_proxy_h [slave_driver_proxy] Inside the slave_driver_proxy
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 0: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    9
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[slave_agent]     1
+[slave_driver_proxy]     1
+[slave_monitor_proxy]     1
+[uvm_test_top.env]     1
+
+$finish called at time : 0 fs : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 11:39:58 2026...

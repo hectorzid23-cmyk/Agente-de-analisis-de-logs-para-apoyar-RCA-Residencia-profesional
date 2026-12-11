@@ -1,0 +1,214 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 12:18:39 2026
+# Process ID         : 50536
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/zhajio1988__uvm_candy_lover__src_tutorial_7_and_8
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\zhajio1988__uvm_candy_lover__src_tutorial_7_and_8\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/zhajio1988__uvm_candy_lover__src_tutorial_7_and_8/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/zhajio1988__uvm_candy_lover__src_tutorial_7_and_8\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 22806 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=jelly_bean_recipe_test -testplusarg UVM_VERBOSITY=UVM_MEDIUM -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test jelly_bean_recipe_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(232) @ 0: reporter@@jb_vseq [jb_vseq] 
+-------------------------------------------------------------------------------------------
+Name                           Type                                Size  Value             
+-------------------------------------------------------------------------------------------
+jb_vseq                        jelly_bean_recipe_virtual_sequence  -     @935              
+  recipe                       recipe_e                            2     LEMON_MERINGUE_PIE
+  jb_seq1                      same_flavored_jelly_beans_sequence  -     @941              
+    num_jelly_beans            integral                            32    'h2               
+    flavor                     jelly_bean_transaction::flavor_e    3     LEMON             
+    req                        object                              -     <null>            
+    rsp                        object                              -     <null>            
+  jb_seq2                      same_flavored_jelly_beans_sequence  -     @947              
+    num_jelly_beans            integral                            32    'h2               
+    flavor                     jelly_bean_transaction::flavor_e    3     COCONUT           
+    req                        object                              -     <null>            
+    rsp                        object                              -     <null>            
+  depth                        int                                 32    'd1               
+  parent sequence (name)       string                              0     ""                
+  parent sequence (full name)  string                              0     ""                
+  sequencer                    string                              0     ""                
+  req                          object                              -     <null>            
+  rsp                          object                              -     <null>            
+-------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(171) @ 10000: uvm_test_top.jb_env.jb_agent1.jb_seqr@@jb_vseq.jb_seq1 [jb_seq1] 
+--------------------------------------------------------------------------------------------------
+Name                           Type                    Size  Value                                
+--------------------------------------------------------------------------------------------------
+jb_tx                          jelly_bean_transaction  -     @963                                 
+  flavor                       flavor_e                3     LEMON                                
+  color                        color_e                 2     YELLOW                               
+  sugar_free                   integral                1     'h0                                  
+  sour                         integral                1     'h0                                  
+  taste                        taste_e                 2     UNKNOWN_TASTE                        
+  begin_time                   time                    64    10000                                
+  depth                        int                     32    'd3                                  
+  parent sequence (name)       string                  7     jb_seq1                              
+  parent sequence (full name)  string                  15    jb_vseq.jb_seq1                      
+  sequencer                    string                  37    uvm_test_top.jb_env.jb_agent1.jb_seqr
+--------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(171) @ 10000: uvm_test_top.jb_env.jb_agent2.jb_seqr@@jb_vseq.jb_seq2 [jb_seq2] 
+--------------------------------------------------------------------------------------------------
+Name                           Type                    Size  Value                                
+--------------------------------------------------------------------------------------------------
+jb_tx                          jelly_bean_transaction  -     @967                                 
+  flavor                       flavor_e                3     CHOCOLATE                            
+  color                        color_e                 2     GREEN                                
+  sugar_free                   integral                1     'h1                                  
+  sour                         integral                1     'h0                                  
+  taste                        taste_e                 2     UNKNOWN_TASTE                        
+  begin_time                   time                    64    10000                                
+  depth                        int                     32    'd3                                  
+  parent sequence (name)       string                  7     jb_seq2                              
+  parent sequence (full name)  string                  15    jb_vseq.jb_seq2                      
+  sequencer                    string                  37    uvm_test_top.jb_env.jb_agent2.jb_seqr
+--------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(171) @ 30000: uvm_test_top.jb_env.jb_agent1.jb_seqr@@jb_vseq.jb_seq1 [jb_seq1] 
+--------------------------------------------------------------------------------------------------
+Name                           Type                    Size  Value                                
+--------------------------------------------------------------------------------------------------
+jb_tx                          jelly_bean_transaction  -     @981                                 
+  flavor                       flavor_e                3     APPLE                                
+  color                        color_e                 2     RED                                  
+  sugar_free                   integral                1     'h0                                  
+  sour                         integral                1     'h0                                  
+  taste                        taste_e                 2     UNKNOWN_TASTE                        
+  begin_time                   time                    64    30000                                
+  depth                        int                     32    'd3                                  
+  parent sequence (name)       string                  7     jb_seq1                              
+  parent sequence (full name)  string                  15    jb_vseq.jb_seq1                      
+  sequencer                    string                  37    uvm_test_top.jb_env.jb_agent1.jb_seqr
+--------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(171) @ 30000: uvm_test_top.jb_env.jb_agent2.jb_seqr@@jb_vseq.jb_seq2 [jb_seq2] 
+--------------------------------------------------------------------------------------------------
+Name                           Type                    Size  Value                                
+--------------------------------------------------------------------------------------------------
+jb_tx                          jelly_bean_transaction  -     @976                                 
+  flavor                       flavor_e                3     COCONUT                              
+  color                        color_e                 2     WHITE                                
+  sugar_free                   integral                1     'h0                                  
+  sour                         integral                1     'h1                                  
+  taste                        taste_e                 2     UNKNOWN_TASTE                        
+  begin_time                   time                    64    30000                                
+  depth                        int                     32    'd3                                  
+  parent sequence (name)       string                  7     jb_seq2                              
+  parent sequence (full name)  string                  15    jb_vseq.jb_seq2                      
+  sequencer                    string                  37    uvm_test_top.jb_env.jb_agent2.jb_seqr
+--------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(476) @ 40000: uvm_test_top.jb_env.jb_sb2 [jb_sb2] You have a good sense of taste.
+-----------------------------------------------------
+Name          Type                    Size  Value    
+-----------------------------------------------------
+jb_tx         jelly_bean_transaction  -     @985     
+  flavor      flavor_e                3     CHOCOLATE
+  color       color_e                 2     GREEN    
+  sugar_free  integral                1     'h1      
+  sour        integral                1     'h0      
+  taste       taste_e                 2     YUMMY    
+-----------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(476) @ 40000: uvm_test_top.jb_env.jb_sb1 [jb_sb1] You have a good sense of taste.
+--------------------------------------------------
+Name          Type                    Size  Value 
+--------------------------------------------------
+jb_tx         jelly_bean_transaction  -     @989  
+  flavor      flavor_e                3     LEMON 
+  color       color_e                 2     YELLOW
+  sugar_free  integral                1     'h0   
+  sour        integral                1     'h0   
+  taste       taste_e                 2     YUMMY 
+--------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(476) @ 60000: uvm_test_top.jb_env.jb_sb2 [jb_sb2] You have a good sense of taste.
+---------------------------------------------------
+Name          Type                    Size  Value  
+---------------------------------------------------
+jb_tx         jelly_bean_transaction  -     @1007  
+  flavor      flavor_e                3     COCONUT
+  color       color_e                 2     WHITE  
+  sugar_free  integral                1     'h0    
+  sour        integral                1     'h1    
+  taste       taste_e                 2     YUMMY  
+---------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/zhajio1988__uvm_candy_lover/src/tutorial_7_and_8.sv(476) @ 60000: uvm_test_top.jb_env.jb_sb1 [jb_sb1] You have a good sense of taste.
+-------------------------------------------------
+Name          Type                    Size  Value
+-------------------------------------------------
+jb_tx         jelly_bean_transaction  -     @1011
+  flavor      flavor_e                3     APPLE
+  color       color_e                 2     RED  
+  sugar_free  integral                1     'h0  
+  sour        integral                1     'h0  
+  taste       taste_e                 2     YUMMY
+-------------------------------------------------
+
+=== TEST PASSED (jb_sb1) ===
+=== TEST PASSED (jb_sb2) ===
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 140000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   13
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[jb_sb1]     2
+[jb_sb2]     2
+[jb_seq1]     2
+[jb_seq2]     2
+[jb_vseq]     1
+
+$finish called at time : 140 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 12:18:43 2026...

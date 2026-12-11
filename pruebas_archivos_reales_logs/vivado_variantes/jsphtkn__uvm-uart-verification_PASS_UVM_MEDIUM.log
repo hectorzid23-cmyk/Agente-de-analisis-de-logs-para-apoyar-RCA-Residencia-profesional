@@ -1,0 +1,378 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 11:10:52 2026
+# Process ID         : 44328
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/jsphtkn__uvm-uart-verification
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\jsphtkn__uvm-uart-verification\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/jsphtkn__uvm-uart-verification/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/jsphtkn__uvm-uart-verification\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 22351 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=uart_test -testplusarg UVM_VERBOSITY=UVM_MEDIUM -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+------------------------------------------------
+TB_TOP: Running with CLKS_PER_BIT = 868
+------------------------------------------------
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test uart_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_test.sv(24) @ 0: uvm_test_top [TEST] Starting Sequence...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 105000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 115000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 115000: uvm_test_top.env.scb [SCB] Queue Push: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 82625000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 82625000: uvm_test_top.env.scb [SCB] PASS! Matched 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 86925000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 86935000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 86935000: uvm_test_top.env.scb [SCB] Queue Push: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 169445000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 169445000: uvm_test_top.env.scb [SCB] PASS! Matched 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 173745000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 173755000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 173755000: uvm_test_top.env.scb [SCB] Queue Push: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 256265000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 256265000: uvm_test_top.env.scb [SCB] PASS! Matched 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 260565000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 260575000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 260575000: uvm_test_top.env.scb [SCB] Queue Push: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 343085000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 343085000: uvm_test_top.env.scb [SCB] PASS! Matched 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 347385000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 347395000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 347395000: uvm_test_top.env.scb [SCB] Queue Push: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 429905000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 429905000: uvm_test_top.env.scb [SCB] PASS! Matched 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 434205000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 434215000: uvm_test_top.env.agnt.umon [MON] Sampled TX: ff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 434215000: uvm_test_top.env.scb [SCB] Queue Push: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 516725000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 516725000: uvm_test_top.env.scb [SCB] PASS! Matched 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 521055000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 521065000: uvm_test_top.env.agnt.umon [MON] Sampled TX: ff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 521065000: uvm_test_top.env.scb [SCB] Queue Push: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 603575000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 603575000: uvm_test_top.env.scb [SCB] PASS! Matched 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 608045000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 608055000: uvm_test_top.env.agnt.umon [MON] Sampled TX: ff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 608055000: uvm_test_top.env.scb [SCB] Queue Push: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 690565000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 690565000: uvm_test_top.env.scb [SCB] PASS! Matched 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 694885000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 694895000: uvm_test_top.env.agnt.umon [MON] Sampled TX: ff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 694895000: uvm_test_top.env.scb [SCB] Queue Push: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 777405000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 777405000: uvm_test_top.env.scb [SCB] PASS! Matched 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 781885000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 781895000: uvm_test_top.env.agnt.umon [MON] Sampled TX: ff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 781895000: uvm_test_top.env.scb [SCB] Queue Push: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 864405000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 864405000: uvm_test_top.env.scb [SCB] PASS! Matched 0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 868725000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x4d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 868735000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 4d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 868735000: uvm_test_top.env.scb [SCB] Queue Push: 0x4d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 951245000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x4d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 951245000: uvm_test_top.env.scb [SCB] PASS! Matched 0x4d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 955655000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 955665000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 955665000: uvm_test_top.env.scb [SCB] Queue Push: 0x85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1038175000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1038175000: uvm_test_top.env.scb [SCB] PASS! Matched 0x85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1042475000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x78
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1042485000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 78
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1042485000: uvm_test_top.env.scb [SCB] Queue Push: 0x78
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1124995000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x78
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1124995000: uvm_test_top.env.scb [SCB] PASS! Matched 0x78
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1139295000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xbc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1139305000: uvm_test_top.env.agnt.umon [MON] Sampled TX: bc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1139305000: uvm_test_top.env.scb [SCB] Queue Push: 0xbc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1221815000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xbc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1221815000: uvm_test_top.env.scb [SCB] PASS! Matched 0xbc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1226115000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1226125000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1226125000: uvm_test_top.env.scb [SCB] Queue Push: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1308635000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1308635000: uvm_test_top.env.scb [SCB] PASS! Matched 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1312935000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1312945000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1312945000: uvm_test_top.env.scb [SCB] Queue Push: 0x21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1395455000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1395455000: uvm_test_top.env.scb [SCB] PASS! Matched 0x21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1399865000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x7d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1399875000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 7d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1399875000: uvm_test_top.env.scb [SCB] Queue Push: 0x7d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1482385000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x7d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1482385000: uvm_test_top.env.scb [SCB] PASS! Matched 0x7d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1486685000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1486695000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1486695000: uvm_test_top.env.scb [SCB] Queue Push: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1569205000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1569205000: uvm_test_top.env.scb [SCB] PASS! Matched 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1573505000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1573515000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1573515000: uvm_test_top.env.scb [SCB] Queue Push: 0x28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1656025000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1656025000: uvm_test_top.env.scb [SCB] PASS! Matched 0x28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1660325000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x2e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1660335000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 2e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1660335000: uvm_test_top.env.scb [SCB] Queue Push: 0x2e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1742845000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x2e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1742845000: uvm_test_top.env.scb [SCB] PASS! Matched 0x2e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1747145000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1747155000: uvm_test_top.env.agnt.umon [MON] Sampled TX: a3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1747155000: uvm_test_top.env.scb [SCB] Queue Push: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1829665000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1829665000: uvm_test_top.env.scb [SCB] PASS! Matched 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1834155000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xf3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1834165000: uvm_test_top.env.agnt.umon [MON] Sampled TX: f3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1834165000: uvm_test_top.env.scb [SCB] Queue Push: 0xf3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 1916675000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xf3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 1916675000: uvm_test_top.env.scb [SCB] PASS! Matched 0xf3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 1920975000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xd6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 1920985000: uvm_test_top.env.agnt.umon [MON] Sampled TX: d6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 1920985000: uvm_test_top.env.scb [SCB] Queue Push: 0xd6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2003495000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xd6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2003495000: uvm_test_top.env.scb [SCB] PASS! Matched 0xd6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2007795000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2007805000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2007805000: uvm_test_top.env.scb [SCB] Queue Push: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2090315000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2090315000: uvm_test_top.env.scb [SCB] PASS! Matched 0x37
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2104615000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2104625000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2104625000: uvm_test_top.env.scb [SCB] Queue Push: 0x34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2187135000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2187135000: uvm_test_top.env.scb [SCB] PASS! Matched 0x34
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2191435000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x86
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2191445000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 86
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2191445000: uvm_test_top.env.scb [SCB] Queue Push: 0x86
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2273955000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x86
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2273955000: uvm_test_top.env.scb [SCB] PASS! Matched 0x86
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2278255000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x43
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2278265000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 43
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2278265000: uvm_test_top.env.scb [SCB] Queue Push: 0x43
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2360775000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x43
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2360775000: uvm_test_top.env.scb [SCB] PASS! Matched 0x43
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2365075000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x39
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2365085000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 39
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2365085000: uvm_test_top.env.scb [SCB] Queue Push: 0x39
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2447595000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x39
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2447595000: uvm_test_top.env.scb [SCB] PASS! Matched 0x39
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2451895000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xc5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2451905000: uvm_test_top.env.agnt.umon [MON] Sampled TX: c5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2451905000: uvm_test_top.env.scb [SCB] Queue Push: 0xc5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2534415000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xc5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2534415000: uvm_test_top.env.scb [SCB] PASS! Matched 0xc5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2538715000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x98
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2538725000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 98
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2538725000: uvm_test_top.env.scb [SCB] Queue Push: 0x98
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2621235000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x98
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2621235000: uvm_test_top.env.scb [SCB] PASS! Matched 0x98
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2625535000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xfa
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2625545000: uvm_test_top.env.agnt.umon [MON] Sampled TX: fa
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2625545000: uvm_test_top.env.scb [SCB] Queue Push: 0xfa
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2708055000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xfa
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2708055000: uvm_test_top.env.scb [SCB] PASS! Matched 0xfa
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2712395000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2712405000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2712405000: uvm_test_top.env.scb [SCB] Queue Push: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2794915000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2794915000: uvm_test_top.env.scb [SCB] PASS! Matched 0x99
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2799215000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xf7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2799225000: uvm_test_top.env.agnt.umon [MON] Sampled TX: f7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2799225000: uvm_test_top.env.scb [SCB] Queue Push: 0xf7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2881735000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xf7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2881735000: uvm_test_top.env.scb [SCB] PASS! Matched 0xf7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2886035000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x7c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2886045000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 7c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2886045000: uvm_test_top.env.scb [SCB] Queue Push: 0x7c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 2968555000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x7c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 2968555000: uvm_test_top.env.scb [SCB] PASS! Matched 0x7c
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 2972855000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x6d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 2972865000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 6d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 2972865000: uvm_test_top.env.scb [SCB] Queue Push: 0x6d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3055375000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x6d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3055375000: uvm_test_top.env.scb [SCB] PASS! Matched 0x6d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3059675000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x83
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3059685000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 83
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3059685000: uvm_test_top.env.scb [SCB] Queue Push: 0x83
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3142195000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x83
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3142195000: uvm_test_top.env.scb [SCB] PASS! Matched 0x83
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3156495000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xe3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3156505000: uvm_test_top.env.agnt.umon [MON] Sampled TX: e3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3156505000: uvm_test_top.env.scb [SCB] Queue Push: 0xe3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3239015000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xe3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3239015000: uvm_test_top.env.scb [SCB] PASS! Matched 0xe3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3243375000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xa6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3243385000: uvm_test_top.env.agnt.umon [MON] Sampled TX: a6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3243385000: uvm_test_top.env.scb [SCB] Queue Push: 0xa6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3325895000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xa6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3325895000: uvm_test_top.env.scb [SCB] PASS! Matched 0xa6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3340195000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x53
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3340205000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 53
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3340205000: uvm_test_top.env.scb [SCB] Queue Push: 0x53
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3422715000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x53
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3422715000: uvm_test_top.env.scb [SCB] PASS! Matched 0x53
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3427015000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3427025000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3427025000: uvm_test_top.env.scb [SCB] Queue Push: 0x55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3509535000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3509535000: uvm_test_top.env.scb [SCB] PASS! Matched 0x55
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3513835000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xb9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3513845000: uvm_test_top.env.agnt.umon [MON] Sampled TX: b9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3513845000: uvm_test_top.env.scb [SCB] Queue Push: 0xb9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3596355000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xb9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3596355000: uvm_test_top.env.scb [SCB] PASS! Matched 0xb9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3600655000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x31
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3600665000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 31
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3600665000: uvm_test_top.env.scb [SCB] Queue Push: 0x31
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3683175000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x31
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3683175000: uvm_test_top.env.scb [SCB] PASS! Matched 0x31
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3687475000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xf8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3687485000: uvm_test_top.env.agnt.umon [MON] Sampled TX: f8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3687485000: uvm_test_top.env.scb [SCB] Queue Push: 0xf8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3769995000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xf8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3769995000: uvm_test_top.env.scb [SCB] PASS! Matched 0xf8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3774295000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xc4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3774305000: uvm_test_top.env.agnt.umon [MON] Sampled TX: c4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3774305000: uvm_test_top.env.scb [SCB] Queue Push: 0xc4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3856815000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xc4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3856815000: uvm_test_top.env.scb [SCB] PASS! Matched 0xc4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3861115000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xf
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3861125000: uvm_test_top.env.agnt.umon [MON] Sampled TX: f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3861125000: uvm_test_top.env.scb [SCB] Queue Push: 0xf
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 3943635000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xf
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 3943635000: uvm_test_top.env.scb [SCB] PASS! Matched 0xf
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 3947935000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x2d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 3947945000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 2d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 3947945000: uvm_test_top.env.scb [SCB] Queue Push: 0x2d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4030455000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x2d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4030455000: uvm_test_top.env.scb [SCB] PASS! Matched 0x2d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4044755000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x8f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4044765000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 8f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4044765000: uvm_test_top.env.scb [SCB] Queue Push: 0x8f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4127275000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x8f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4127275000: uvm_test_top.env.scb [SCB] PASS! Matched 0x8f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4131575000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xd3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4131585000: uvm_test_top.env.agnt.umon [MON] Sampled TX: d3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4131585000: uvm_test_top.env.scb [SCB] Queue Push: 0xd3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4214095000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xd3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4214095000: uvm_test_top.env.scb [SCB] PASS! Matched 0xd3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4218395000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xde
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4218405000: uvm_test_top.env.agnt.umon [MON] Sampled TX: de
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4218405000: uvm_test_top.env.scb [SCB] Queue Push: 0xde
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4300915000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xde
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4300915000: uvm_test_top.env.scb [SCB] PASS! Matched 0xde
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4305295000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xc9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4305305000: uvm_test_top.env.agnt.umon [MON] Sampled TX: c9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4305305000: uvm_test_top.env.scb [SCB] Queue Push: 0xc9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4387815000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xc9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4387815000: uvm_test_top.env.scb [SCB] PASS! Matched 0xc9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4392115000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xc8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4392125000: uvm_test_top.env.agnt.umon [MON] Sampled TX: c8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4392125000: uvm_test_top.env.scb [SCB] Queue Push: 0xc8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4474635000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xc8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4474635000: uvm_test_top.env.scb [SCB] PASS! Matched 0xc8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4478935000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x9f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4478945000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 9f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4478945000: uvm_test_top.env.scb [SCB] Queue Push: 0x9f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4561455000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x9f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4561455000: uvm_test_top.env.scb [SCB] PASS! Matched 0x9f
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4565755000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xb3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4565765000: uvm_test_top.env.agnt.umon [MON] Sampled TX: b3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4565765000: uvm_test_top.env.scb [SCB] Queue Push: 0xb3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4648275000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xb3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4648275000: uvm_test_top.env.scb [SCB] PASS! Matched 0xb3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4652575000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xfc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4652585000: uvm_test_top.env.agnt.umon [MON] Sampled TX: fc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4652585000: uvm_test_top.env.scb [SCB] Queue Push: 0xfc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4735095000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xfc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4735095000: uvm_test_top.env.scb [SCB] PASS! Matched 0xfc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4739475000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4739485000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4739485000: uvm_test_top.env.scb [SCB] Queue Push: 0x18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4821995000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4821995000: uvm_test_top.env.scb [SCB] PASS! Matched 0x18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4836295000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x82
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4836305000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 82
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4836305000: uvm_test_top.env.scb [SCB] Queue Push: 0x82
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 4918815000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x82
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 4918815000: uvm_test_top.env.scb [SCB] PASS! Matched 0x82
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 4923115000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 4923125000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 4923125000: uvm_test_top.env.scb [SCB] Queue Push: 0x25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 5005635000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 5005635000: uvm_test_top.env.scb [SCB] PASS! Matched 0x25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 5009935000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 5009945000: uvm_test_top.env.agnt.umon [MON] Sampled TX: a3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 5009945000: uvm_test_top.env.scb [SCB] Queue Push: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 5092455000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 5092455000: uvm_test_top.env.scb [SCB] PASS! Matched 0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 5096755000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x1a
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 5096765000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 1a
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 5096765000: uvm_test_top.env.scb [SCB] Queue Push: 0x1a
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 5179275000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x1a
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 5179275000: uvm_test_top.env.scb [SCB] PASS! Matched 0x1a
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_driver.sv(35) @ 5183575000: uvm_test_top.env.agnt.udrv [UART_DRV] Transmitting byte: 0x9d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(37) @ 5183585000: uvm_test_top.env.agnt.umon [MON] Sampled TX: 9d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(36) @ 5183585000: uvm_test_top.env.scb [SCB] Queue Push: 0x9d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_monitor.sv(56) @ 5266095000: uvm_test_top.env.agnt.umon [MON] Sampled RX: 0x9d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_scoreboard.sv(57) @ 5266095000: uvm_test_top.env.scb [SCB] PASS! Matched 0x9d
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/jsphtkn__uvm-uart-verification/tb/uvm/uart_test.sv(28) @ 5270405000: uvm_test_top [TEST] Sequence Finished.
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 5272405000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 5272405000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  307
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[MON]   120
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SCB]   120
+[TEST]     2
+[TEST_DONE]     1
+[UART_DRV]    60
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 5272405 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 11:10:58 2026...

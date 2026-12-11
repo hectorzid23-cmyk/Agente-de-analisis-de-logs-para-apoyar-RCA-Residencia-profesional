@@ -1,0 +1,340 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:14:13 2026
+# Process ID         : 48052
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/albchi__UvmPcieTlpNoAgent
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/albchi__UvmPcieTlpNoAgent/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/albchi__UvmPcieTlpNoAgent\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 23574 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+Start of simulation!
+UVM_INFO @ 0: reporter [RNTST] Running test pcie_tlp_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 0: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @549      
+  addr          integral         32    'hae74771c
+  data          integral         32    'h88044cff
+  requester_id  integral         16    'h28eb    
+  tag           integral         10    'd480     
+  tlp_type      string           6     CFG_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 0: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @549                          
+  begin_time                   time             64    0                             
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hae74771c                    
+  data                         integral         32    'h88044cff                    
+  requester_id                 integral         16    'h28eb                        
+  tag                          integral         10    'd480                         
+  tlp_type                     string           6     CFG_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 123000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @583      
+  addr          integral         32    'hf75927c0
+  data          integral         32    'h135cffde
+  requester_id  integral         16    'hb126    
+  tag           integral         10    'd356     
+  tlp_type      string           6     CFG_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 123000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @583                          
+  begin_time                   time             64    123000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hf75927c0                    
+  data                         integral         32    'h135cffde                    
+  requester_id                 integral         16    'hb126                        
+  tag                          integral         10    'd356                         
+  tlp_type                     string           6     CFG_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 246000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @591      
+  addr          integral         32    'hfcdc03ac
+  data          integral         32    'hd3056852
+  requester_id  integral         16    'h6bff    
+  tag           integral         10    'd22      
+  tlp_type      string           6     MEM_WR    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 246000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @591                          
+  begin_time                   time             64    246000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hfcdc03ac                    
+  data                         integral         32    'hd3056852                    
+  requester_id                 integral         16    'h6bff                        
+  tag                          integral         10    'd22                          
+  tlp_type                     string           6     MEM_WR                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 369000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @599      
+  addr          integral         32    'hbe0cac18
+  data          integral         32    'he541bf3e
+  requester_id  integral         16    'h57e3    
+  tag           integral         10    967       
+  tlp_type      string           6     MEM_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 369000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @599                          
+  begin_time                   time             64    369000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hbe0cac18                    
+  data                         integral         32    'he541bf3e                    
+  requester_id                 integral         16    'h57e3                        
+  tag                          integral         10    967                           
+  tlp_type                     string           6     MEM_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 492000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @607      
+  addr          integral         32    'h2c2675a4
+  data          integral         32    'h18b1cc45
+  requester_id  integral         16    'hf129    
+  tag           integral         10    898       
+  tlp_type      string           6     MEM_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 492000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @607                          
+  begin_time                   time             64    492000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'h2c2675a4                    
+  data                         integral         32    'h18b1cc45                    
+  requester_id                 integral         16    'hf129                        
+  tag                          integral         10    898                           
+  tlp_type                     string           6     MEM_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 615000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @615      
+  addr          integral         32    'hee19b1d8
+  data          integral         32    'h2ebc36b6
+  requester_id  integral         16    'h15ef    
+  tag           integral         10    'd121     
+  tlp_type      string           6     CFG_WR    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 615000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @615                          
+  begin_time                   time             64    615000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hee19b1d8                    
+  data                         integral         32    'h2ebc36b6                    
+  requester_id                 integral         16    'h15ef                        
+  tag                          integral         10    'd121                         
+  tlp_type                     string           6     CFG_WR                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 738000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @623      
+  addr          integral         32    'h262152c4
+  data          integral         32    'he582603b
+  requester_id  integral         16    'hb6cf    
+  tag           integral         10    'd269     
+  tlp_type      string           6     CFG_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 738000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @623                          
+  begin_time                   time             64    738000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'h262152c4                    
+  data                         integral         32    'he582603b                    
+  requester_id                 integral         16    'hb6cf                        
+  tag                          integral         10    'd269                         
+  tlp_type                     string           6     CFG_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 861000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @631      
+  addr          integral         32    'hd09f9c88
+  data          integral         32    'hd92c8444
+  requester_id  integral         16    'h735e    
+  tag           integral         10    954       
+  tlp_type      string           6     CFG_RD    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 861000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @631                          
+  begin_time                   time             64    861000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'hd09f9c88                    
+  data                         integral         32    'hd92c8444                    
+  requester_id                 integral         16    'h735e                        
+  tag                          integral         10    954                           
+  tlp_type                     string           6     CFG_RD                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 984000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @639      
+  addr          integral         32    'he572d9e4
+  data          integral         32    'h8366ba69
+  requester_id  integral         16    'h9450    
+  tag           integral         10    769       
+  tlp_type      string           6     CFG_WR    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 984000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @639                          
+  begin_time                   time             64    984000                        
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'he572d9e4                    
+  data                         integral         32    'h8366ba69                    
+  requester_id                 integral         16    'h9450                        
+  tag                          integral         10    769                           
+  tlp_type                     string           6     CFG_WR                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(58) @ 1107000: uvm_test_top.env.sequencer@@seq [PCIE_TLP_SEQ] Generated TLP: -------------------------------------------------
+Name            Type             Size  Value     
+-------------------------------------------------
+pkt             pcie_tlp_packet  -     @647      
+  addr          integral         32    'ha01f3c4 
+  data          integral         32    'hf3decc63
+  requester_id  integral         16    'h8efe    
+  tag           integral         10    'd381     
+  tlp_type      string           6     MEM_WR    
+-------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/albchi__UvmPcieTlpNoAgent/gen_pcie_tlp.sv(79) @ 1107000: uvm_test_top.env.driver [PCIE_TLP_DRV] Driving TLP: ------------------------------------------------------------------------------------
+Name                           Type             Size  Value                         
+------------------------------------------------------------------------------------
+pkt                            pcie_tlp_packet  -     @647                          
+  begin_time                   time             64    1107000                       
+  depth                        int              32    'd2                           
+  parent sequence (name)       string           3     seq                           
+  parent sequence (full name)  string           30    uvm_test_top.env.sequencer.seq
+  sequencer                    string           26    uvm_test_top.env.sequencer    
+  addr                         integral         32    'ha01f3c4                     
+  data                         integral         32    'hf3decc63                    
+  requester_id                 integral         16    'h8efe                        
+  tag                          integral         10    'd381                         
+  tlp_type                     string           6     MEM_WR                        
+------------------------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 1230000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 1230000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   24
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PCIE_TLP_DRV]    10
+[PCIE_TLP_SEQ]    10
+[RNTST]     1
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 1230 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:14:18 2026...

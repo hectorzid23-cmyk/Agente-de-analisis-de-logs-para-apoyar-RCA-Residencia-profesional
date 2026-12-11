@@ -36,15 +36,24 @@ def _parser():
         "signals": "Busca referencias de señal por evento o ruta.",
         "correlate": "Contrasta publicaciones del monitor con recepciones del scoreboard.",
         "group": "Agrupa eventos con evidencia compartida.",
+        "compare": "Compara los eventos de dos corridas.",
+        "suggest": "Sugiere qué registrar para investigar un evento.",
     }
     for name, description in queries.items():
         command = commands.add_parser(name, parents=[common], help=description)
-        command.add_argument("run_id")
-        if name in {"summary", "count", "search", "correlate", "group"}:
+        if name == "compare":
+            command.add_argument("base_run_id")
+            command.add_argument("new_run_id")
+        else:
+            command.add_argument("run_id")
+        if name in {"summary", "count", "search", "correlate", "group", "compare"}:
             _add_filters(command)
-        if name in {"search", "signals", "correlate", "group"}:
+        if name in {"search", "signals", "correlate", "group", "compare"}:
             command.add_argument("--limit", type=int, default=20)
             command.add_argument("--cursor")
+        if name == "suggest":
+            command.add_argument("event_id")
+            command.add_argument("--question", required=True, help="Pregunta sobre el evento.")
         if name == "context":
             command.add_argument("event_id")
             command.add_argument("--before", type=int, default=5)
@@ -74,6 +83,14 @@ def _execute(args):
 
         query = correlate_monitor_scoreboard if args.command == "correlate" else group_related_events
         return query(args.run_id, filters, storage=args.storage, limit=args.limit, cursor=args.cursor)
+
+    if args.command in {"compare", "suggest"}:
+        from semana_6.consultas import compare_runs, suggest_instrumentation
+
+        if args.command == "compare":
+            return compare_runs(args.base_run_id, args.new_run_id, filters, storage=args.storage,
+                                limit=args.limit, cursor=args.cursor)
+        return suggest_instrumentation(args.run_id, args.event_id, args.question, storage=args.storage)
 
     index = RunIndex(args.run_id, storage=args.storage)
     if args.command == "summary":
@@ -208,11 +225,47 @@ def _show_groups(data):
         print(_visible(f"  {_location(ref)}"))
 
 
+def _show_comparison(data):
+    for key, label in (("base", "Base"), ("new", "Nueva")):
+        run = data[key]
+        print(_visible(f"{label} {run['run_id']} · test {run['test_name']} · semilla {run['seed']}"))
+        _show_result(run["functional_result"])
+        correlation = run["correlation"]
+        print(_visible(f"Correlación {correlation['status']} · {correlation['reason']}"))
+        _show_counts(run["counts"])
+    deltas = data["count_deltas"]
+    print(f"Cambio de eventos (nueva menos base) {deltas['total_matches']:+d}")
+    for field, title in (("by_severity", "Por severidad"), ("by_type", "Por tipo")):
+        print(title + " " + ", ".join(f"{k} {v:+d}" for k, v in deltas[field].items()))
+    print("Clasificación " + ", ".join(f"{k} {v}" for k, v in data["counts"].items()))
+    for record in data["records"]:
+        print(_visible(f"  {record['status']} · {record['reason']}"))
+        for side, label in (("before", "Base"), ("after", "Nueva")):
+            if record[side]:
+                print(f"  {label} ({record[side + '_total']})")
+                _show_events(record[side])
+        for change in record["differences"]:
+            print(_visible(f"    {change['field']} · {change['before']} → {change['after']}"))
+
+
+def _show_suggestions(data):
+    _show_events([data["event"]])
+    print(_visible(f"Pregunta · {data['question']}"))
+    print(_visible(f"Correlación {data['correlation']['status']} · {data['correlation']['reason']}"))
+    for item in data["suggestions"]:
+        print(_visible(f"[{item['code']}] {item['instrumentation_point']}"))
+        print(_visible(f"  Evidencia faltante · {item['missing_evidence']}"))
+        print(_visible(f"  Acción · {item['recommendation']}"))
+        print(_visible(f"  Justificación · {item['justification']}"))
+        for ref in item["evidence"]:
+            print(_visible(f"  {_location(ref)}"))
+
+
 def _human(response, command):
     print(f"Estado {response['status']}")
-    if response["run_id"]:
+    if command != "compare" and response["run_id"]:
         print(f"Corrida {response['run_id']}")
-    if response["test_name"] is not None:
+    if command != "compare" and response["test_name"] is not None:
         print(_visible(f"Test {response['test_name']}"))
     for item in response["warnings"]:
         print(_visible(f"Advertencia [{item['code']}] {item['message']}"))
@@ -238,8 +291,12 @@ def _human(response, command):
         _show_signals(data["occurrences"])
     elif command == "correlate":
         _show_correlation(data)
-    else:
+    elif command == "group":
         _show_groups(data)
+    elif command == "compare":
+        _show_comparison(data)
+    elif command == "suggest":
+        _show_suggestions(data)
     if data.get("next_cursor"):
         print(f"Cursor siguiente {data['next_cursor']}")
 

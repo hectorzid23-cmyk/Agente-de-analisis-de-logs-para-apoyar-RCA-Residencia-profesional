@@ -1,0 +1,149 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 17:50:33 2026
+# Process ID         : 21392
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Hithaishisr__Router-1x3
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Hithaishisr__Router-1x3/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Hithaishisr__Router-1x3\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 21512 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=test_payload_lt_14 -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test test_payload_lt_14...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 test_payload_lt_14          -     @351 
+  envh                       router_env                  -     @377 
+    ragt_toph                rd_agent_top                -     @535 
+      ragnth[0]              rd_agent                    -     @557 
+        drvh                 rd_driver                   -     @611 
+          rsp_port           uvm_analysis_port           -     @630 
+          seq_item_port      uvm_seq_item_pull_port      -     @620 
+        monh                 rd_monitor                  -     @592 
+          rmon2sb_port       uvm_analysis_port           -     @601 
+        seqrh                rd_sequencer                -     @640 
+          rsp_export         uvm_analysis_export         -     @649 
+          seq_item_export    uvm_seq_item_pull_imp       -     @767 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+      ragnth[1]              rd_agent                    -     @570 
+        drvh                 rd_driver                   -     @803 
+          rsp_port           uvm_analysis_port           -     @822 
+          seq_item_port      uvm_seq_item_pull_port      -     @812 
+        monh                 rd_monitor                  -     @784 
+          rmon2sb_port       uvm_analysis_port           -     @793 
+        seqrh                rd_sequencer                -     @832 
+          rsp_export         uvm_analysis_export         -     @841 
+          seq_item_export    uvm_seq_item_pull_imp       -     @959 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+      ragnth[2]              rd_agent                    -     @580 
+        drvh                 rd_driver                   -     @995 
+          rsp_port           uvm_analysis_port           -     @1014
+          seq_item_port      uvm_seq_item_pull_port      -     @1004
+        monh                 rd_monitor                  -     @976 
+          rmon2sb_port       uvm_analysis_port           -     @985 
+        seqrh                rd_sequencer                -     @1024
+          rsp_export         uvm_analysis_export         -     @1033
+          seq_item_export    uvm_seq_item_pull_imp       -     @1151
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sbh                      router_sb                   -     @545 
+      r_fifo_h[0]            uvm_tlm_analysis_fifo #(T)  -     @1226
+        analysis_export      uvm_analysis_imp            -     @1275
+        get_ap               uvm_analysis_port           -     @1265
+        get_peek_export      uvm_get_peek_imp            -     @1245
+        put_ap               uvm_analysis_port           -     @1255
+        put_export           uvm_put_imp                 -     @1235
+      r_fifo_h[1]            uvm_tlm_analysis_fifo #(T)  -     @1285
+        analysis_export      uvm_analysis_imp            -     @1334
+        get_ap               uvm_analysis_port           -     @1324
+        get_peek_export      uvm_get_peek_imp            -     @1304
+        put_ap               uvm_analysis_port           -     @1314
+        put_export           uvm_put_imp                 -     @1294
+      r_fifo_h[2]            uvm_tlm_analysis_fifo #(T)  -     @1344
+        analysis_export      uvm_analysis_imp            -     @1393
+        get_ap               uvm_analysis_port           -     @1383
+        get_peek_export      uvm_get_peek_imp            -     @1363
+        put_ap               uvm_analysis_port           -     @1373
+        put_export           uvm_put_imp                 -     @1353
+      w_fifo_h[0]            uvm_tlm_analysis_fifo #(T)  -     @1167
+        analysis_export      uvm_analysis_imp            -     @1216
+        get_ap               uvm_analysis_port           -     @1206
+        get_peek_export      uvm_get_peek_imp            -     @1186
+        put_ap               uvm_analysis_port           -     @1196
+        put_export           uvm_put_imp                 -     @1176
+    vseqrh                   v_sequencer                 -     @387 
+      rsp_export             uvm_analysis_export         -     @396 
+      seq_item_export        uvm_seq_item_pull_imp       -     @514 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+    wagt_toph                wr_agent_top                -     @524 
+      wagnth[0]              wr_agent                    -     @1410
+        drvh                 wr_driver                   -     @1444
+          rsp_port           uvm_analysis_port           -     @1463
+          seq_item_port      uvm_seq_item_pull_port      -     @1453
+        monh                 wr_monitor                  -     @1425
+          wmon2sb_port       uvm_analysis_port           -     @1434
+        seqrh                wr_sequencer                -     @1473
+          rsp_export         uvm_analysis_export         -     @1482
+          seq_item_export    uvm_seq_item_pull_imp       -     @1600
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+FATAL_ERROR: Vivado Simulator kernel has discovered an exceptional condition from which it cannot recover. Process will terminate. For technical support on this issue, please open a WebCase with this project attached at http://www.xilinx.com/support.
+Time: 0 ps  Iteration: 44  Process: /router_pkg/test_payload_lt_14::run_phase
+  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Hithaishisr__Router-1x3/test/router_test_lib.sv
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 17:50:40 2026...

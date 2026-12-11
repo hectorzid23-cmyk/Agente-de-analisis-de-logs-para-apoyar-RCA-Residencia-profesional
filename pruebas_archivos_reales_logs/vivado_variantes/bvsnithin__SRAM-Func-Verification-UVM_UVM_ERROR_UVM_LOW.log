@@ -1,0 +1,125 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 10:40:18 2026
+# Process ID         : 53012
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/bvsnithin__SRAM-Func-Verification-UVM
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\bvsnithin__SRAM-Func-Verification-UVM__all_byte_offsets_test__low\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/bvsnithin__SRAM-Func-Verification-UVM__all_byte_offsets_test__low/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/bvsnithin__SRAM-Func-Verification-UVM\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 23680 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=all_byte_offsets_test -testplusarg UVM_VERBOSITY=UVM_LOW -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test all_byte_offsets_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+----------------------------------------------------------------
+Name                         Type                    Size  Value
+----------------------------------------------------------------
+uvm_test_top                 all_byte_offsets_test   -     @341 
+  env                        sram_env                -     @354 
+    agent                    ahb_agent               -     @363 
+      driver                 ahb_driver              -     @429 
+        rsp_port             uvm_analysis_port       -     @448 
+        seq_item_port        uvm_seq_item_pull_port  -     @438 
+      monitor                ahb_monitor             -     @410 
+        item_collected_port  uvm_analysis_port       -     @419 
+      sequencer              uvm_sequencer           -     @458 
+        rsp_export           uvm_analysis_export     -     @467 
+        seq_item_export      uvm_seq_item_pull_imp   -     @585 
+        arbitration_queue    array                   0     -    
+        lock_queue           array                   0     -    
+        num_last_reqs        integral                32    'd1  
+        num_last_rsps        integral                32    'd1  
+    coverage                 ahb_sram_coverage       -     @391 
+      analysis_imp           uvm_analysis_imp        -     @400 
+    scoreboard               sram_scoreboard         -     @372 
+      item_collected_imp     uvm_analysis_imp        -     @381 
+----------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+
+Time: 25 ns Started: 25 ns Scope: /top/p_if File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/interfaces/ahb_if.sv Line:87
+Error: ASSERT FAIL: invalid htrans value
+Time: 25 ns  Iteration: 3  Process: /top/p_if//top/p_if  Scope: top.p_if  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/interfaces/ahb_if.sv Line: 88
+
+Time: 35 ns Started: 35 ns Scope: /top/p_if File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/interfaces/ahb_if.sv Line:87
+Error: ASSERT FAIL: invalid htrans value
+Time: 35 ns  Iteration: 4  Process: /top/p_if//top/p_if  Scope: top.p_if  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/interfaces/ahb_if.sv Line: 88
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(52) @ 45000: uvm_test_top.env.agent.driver [DRV_WRITE] Driving Write | Addr: 0x2000 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(46) @ 55000: uvm_test_top.env.agent.monitor [MON_WRITE] Collected Write | Addr: 0x2000 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(52) @ 75000: uvm_test_top.env.agent.driver [DRV_WRITE] Driving Write | Addr: 0x2001 | Data: 0x22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(46) @ 85000: uvm_test_top.env.agent.monitor [MON_WRITE] Collected Write | Addr: 0x2001 | Data: 0x22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(52) @ 105000: uvm_test_top.env.agent.driver [DRV_WRITE] Driving Write | Addr: 0x2002 | Data: 0x33
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(46) @ 115000: uvm_test_top.env.agent.monitor [MON_WRITE] Collected Write | Addr: 0x2002 | Data: 0x33
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(52) @ 135000: uvm_test_top.env.agent.driver [DRV_WRITE] Driving Write | Addr: 0x2003 | Data: 0x44
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(46) @ 145000: uvm_test_top.env.agent.monitor [MON_WRITE] Collected Write | Addr: 0x2003 | Data: 0x44
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(65) @ 175000: uvm_test_top.env.agent.driver [DRV_READ] Driving Read | Addr: 0x2000 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(53) @ 185000: uvm_test_top.env.agent.monitor [MON_READ] Collected Read | Addr: 0x2000 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(65) @ 205000: uvm_test_top.env.agent.driver [DRV_READ] Driving Read | Addr: 0x2001 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(53) @ 215000: uvm_test_top.env.agent.monitor [MON_READ] Collected Read | Addr: 0x2001 | Data: 0x11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/env/sram_scoreboard.sv(58) @ 215000: uvm_test_top.env.scoreboard [SCB_MISMATCH] Addr: 0x2001 | Expected Byte: 0x22 | Actual Byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(65) @ 235000: uvm_test_top.env.agent.driver [DRV_READ] Driving Read | Addr: 0x2002 | Data: 0x11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_monitor.sv(53) @ 245000: uvm_test_top.env.agent.monitor [MON_READ] Collected Read | Addr: 0x2002 | Data: 0x11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/env/sram_scoreboard.sv(58) @ 245000: uvm_test_top.env.scoreboard [SCB_MISMATCH] Addr: 0x2002 | Expected Byte: 0x33 | Actual Byte: 0x0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/bvsnithin__SRAM-Func-Verification-UVM/tb/agents/ahb_driver.sv(65) @ 265000: uvm_test_top.env.agent.driver [DRV_READ] Driving Read | Addr: 0x2003 | Data: 0x11
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 265000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 265000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   21
+UVM_WARNING :    0
+UVM_ERROR :    2
+UVM_FATAL :    0
+** Report counts by id
+[DRV_READ]     4
+[DRV_WRITE]     4
+[MON_READ]     3
+[MON_WRITE]     4
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SCB_MISMATCH]     2
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+
+$finish called at time : 265 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:40:23 2026...

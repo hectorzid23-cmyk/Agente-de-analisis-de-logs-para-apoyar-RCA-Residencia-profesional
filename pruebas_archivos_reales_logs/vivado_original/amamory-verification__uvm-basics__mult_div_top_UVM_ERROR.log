@@ -1,0 +1,87 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:15:53 2026
+# Process ID         : 25932
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/amamory-verification__uvm-basics__mult_div_top
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/amamory-verification__uvm-basics__mult_div_top/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/amamory-verification__uvm-basics__mult_div_top\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 22684 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=smoke_test -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test smoke_test...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/smoke_test.sv(12) @ 0: uvm_test_top [msg] Building Environment DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(13) @ 0: uvm_test_top.env [msg] Building ENV
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(17) @ 0: uvm_test_top.env [msg] ENV Done !
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(16) @ 0: uvm_test_top.env.agent [msg] Building Agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(22) @ 0: uvm_test_top.env.agent [msg] Building Agent DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_driver.sv(12) @ 0: uvm_test_top.env.agent.driver [msg] Building DRIVER
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_driver.sv(17) @ 0: uvm_test_top.env.agent.driver [msg] DRIVER Done!!!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_monitor.sv(13) @ 0: uvm_test_top.env.agent.monitor [msg] Building MONITOR
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_monitor.sv(18) @ 0: uvm_test_top.env.agent.monitor [msg] MONITOR Done !!!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(26) @ 0: uvm_test_top.env.agent [msg] Connecting Agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(31) @ 0: uvm_test_top.env.agent [msg] Connecting Agent DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(21) @ 0: uvm_test_top.env [msg] Connecting ENV
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(24) @ 0: uvm_test_top.env [msg] Connecting ENV Done !
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(21) @ 740000: uvm_test_top.env.scoreboard [SELF CHECKER] FAIL: 1127150163 x -1579119264 = -3061168551952029216 (actual); -1779904535814040032 (expected)
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(21) @ 2140000: uvm_test_top.env.scoreboard [SELF CHECKER] FAIL: -1203975952 x 1072921254 = -3316390308907625376 (actual); -1291771388205683808 (expected)
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(21) @ 2840000: uvm_test_top.env.scoreboard [SELF CHECKER] FAIL: -1387618411 x 1577478143 = -4586279320162920555 (actual); -2188937714176890773 (expected)
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 3540000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 3540000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   18
+UVM_WARNING :    0
+UVM_ERROR :    3
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SELF CHECKER]     3
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[msg]    13
+
+$finish called at time : 3540 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:16:20 2026...

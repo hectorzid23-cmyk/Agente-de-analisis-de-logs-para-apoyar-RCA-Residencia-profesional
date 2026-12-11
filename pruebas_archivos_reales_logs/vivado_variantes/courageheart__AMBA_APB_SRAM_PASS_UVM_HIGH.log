@@ -1,0 +1,1661 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 10:58:47 2026
+# Process ID         : 19388
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/courageheart__AMBA_APB_SRAM
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\courageheart__AMBA_APB_SRAM__apb_rand_reg_write_read_te__high\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/courageheart__AMBA_APB_SRAM__apb_rand_reg_write_read_te__high/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/courageheart__AMBA_APB_SRAM\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 23176 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=apb_rand_reg_write_read_test -testplusarg UVM_VERBOSITY=UVM_HIGH -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+wait_cyc_limit:1
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test apb_rand_reg_write_read_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 55000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @668                                                   
+  ADDR                         integral      16    'h0                                                    
+  DATA                         integral      16    'hf380                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    25000000000                                            
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 95000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @716                                                   
+  ADDR                         integral      16    'h1                                                    
+  DATA                         integral      16    'h4ac4                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    65000000000                                            
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 135000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @738                                                   
+  ADDR                         integral      16    'h2                                                    
+  DATA                         integral      16    'h9094                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    105000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 175000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @760                                                   
+  ADDR                         integral      16    'h3                                                    
+  DATA                         integral      16    'hb1ca                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    145000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 215000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @782                                                   
+  ADDR                         integral      16    'h4                                                    
+  DATA                         integral      16    'hcdd3                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    185000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 255000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @804                                                   
+  ADDR                         integral      16    'h5                                                    
+  DATA                         integral      16    'hd56f                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    225000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 295000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @826                                                   
+  ADDR                         integral      16    'h6                                                    
+  DATA                         integral      16    'hd431                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    265000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 335000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @848                                                   
+  ADDR                         integral      16    'h7                                                    
+  DATA                         integral      16    'ha9b2                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    305000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 375000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @870                                                   
+  ADDR                         integral      16    'h8                                                    
+  DATA                         integral      16    'h4ad4                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    345000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 415000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @892                                                   
+  ADDR                         integral      16    'h9                                                    
+  DATA                         integral      16    'h649e                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    385000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 455000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @914                                                   
+  ADDR                         integral      16    'ha                                                    
+  DATA                         integral      16    'h6a29                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    425000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 495000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @936                                                   
+  ADDR                         integral      16    'hb                                                    
+  DATA                         integral      16    'hc1fd                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    465000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 535000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @958                                                   
+  ADDR                         integral      16    'hc                                                    
+  DATA                         integral      16    'h8e00                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    505000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 575000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @980                                                   
+  ADDR                         integral      16    'hd                                                    
+  DATA                         integral      16    'hd4cd                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    545000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 615000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1002                                                  
+  ADDR                         integral      16    'he                                                    
+  DATA                         integral      16    'h358a                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    585000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 655000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1024                                                  
+  ADDR                         integral      16    'hf                                                    
+  DATA                         integral      16    'h111d                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    625000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 695000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1046                                                  
+  ADDR                         integral      16    'h10                                                   
+  DATA                         integral      16    'h2133                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    665000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 735000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1068                                                  
+  ADDR                         integral      16    'h11                                                   
+  DATA                         integral      16    'hbc7a                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    705000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 775000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1090                                                  
+  ADDR                         integral      16    'h12                                                   
+  DATA                         integral      16    'h43cc                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    745000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 815000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1112                                                  
+  ADDR                         integral      16    'h13                                                   
+  DATA                         integral      16    'h1b2f                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    785000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 855000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1134                                                  
+  ADDR                         integral      16    'h14                                                   
+  DATA                         integral      16    'h7ad3                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    825000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 895000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1156                                                  
+  ADDR                         integral      16    'h15                                                   
+  DATA                         integral      16    'h1fa7                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    865000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 935000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1178                                                  
+  ADDR                         integral      16    'h16                                                   
+  DATA                         integral      16    'h965                                                  
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    905000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 975000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1200                                                  
+  ADDR                         integral      16    'h17                                                   
+  DATA                         integral      16    'h248f                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    945000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1015000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1222                                                  
+  ADDR                         integral      16    'h18                                                   
+  DATA                         integral      16    'h7678                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    985000000000                                           
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1055000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1244                                                  
+  ADDR                         integral      16    'h19                                                   
+  DATA                         integral      16    'h43a0                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1025000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1095000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1266                                                  
+  ADDR                         integral      16    'h1a                                                   
+  DATA                         integral      16    'he2da                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1065000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1135000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1288                                                  
+  ADDR                         integral      16    'h1b                                                   
+  DATA                         integral      16    'h4b1                                                  
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1105000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1175000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1310                                                  
+  ADDR                         integral      16    'h1c                                                   
+  DATA                         integral      16    'h105f                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1145000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1215000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1332                                                  
+  ADDR                         integral      16    'h1d                                                   
+  DATA                         integral      16    'h3ce3                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1185000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1255000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1354                                                  
+  ADDR                         integral      16    'h1e                                                   
+  DATA                         integral      16    'hb147                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1225000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1295000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1376                                                  
+  ADDR                         integral      16    'h1f                                                   
+  DATA                         integral      16    'h13a8                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1265000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1335000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1398                                                  
+  ADDR                         integral      16    'h20                                                   
+  DATA                         integral      16    'h8ad1                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1305000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1375000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1420                                                  
+  ADDR                         integral      16    'h21                                                   
+  DATA                         integral      16    'h7c0a                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1345000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1415000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1442                                                  
+  ADDR                         integral      16    'h22                                                   
+  DATA                         integral      16    'h5969                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1385000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1455000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1464                                                  
+  ADDR                         integral      16    'h23                                                   
+  DATA                         integral      16    'hfea7                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1425000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1495000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1486                                                  
+  ADDR                         integral      16    'h24                                                   
+  DATA                         integral      16    'h441e                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1465000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1535000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1508                                                  
+  ADDR                         integral      16    'h25                                                   
+  DATA                         integral      16    'h20f3                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1505000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1575000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1530                                                  
+  ADDR                         integral      16    'h26                                                   
+  DATA                         integral      16    'had9                                                  
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1545000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1615000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1552                                                  
+  ADDR                         integral      16    'h27                                                   
+  DATA                         integral      16    'h825b                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1585000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1655000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1574                                                  
+  ADDR                         integral      16    'h28                                                   
+  DATA                         integral      16    'h9ab4                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1625000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1695000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1596                                                  
+  ADDR                         integral      16    'h29                                                   
+  DATA                         integral      16    'hed4b                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1665000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1735000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1618                                                  
+  ADDR                         integral      16    'h2a                                                   
+  DATA                         integral      16    'h2697                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1705000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1775000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1640                                                  
+  ADDR                         integral      16    'h2b                                                   
+  DATA                         integral      16    'hf57a                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1745000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1815000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1662                                                  
+  ADDR                         integral      16    'h2c                                                   
+  DATA                         integral      16    'h76c1                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1785000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1855000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1684                                                  
+  ADDR                         integral      16    'h2d                                                   
+  DATA                         integral      16    'h67d1                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1825000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1895000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1706                                                  
+  ADDR                         integral      16    'h2e                                                   
+  DATA                         integral      16    'hb621                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1865000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1935000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1728                                                  
+  ADDR                         integral      16    'h2f                                                   
+  DATA                         integral      16    'hc2d1                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1905000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 1975000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1750                                                  
+  ADDR                         integral      16    'h30                                                   
+  DATA                         integral      16    'h6d8                                                  
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1945000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2015000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1772                                                  
+  ADDR                         integral      16    'h31                                                   
+  DATA                         integral      16    'h2e63                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    1985000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2055000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1794                                                  
+  ADDR                         integral      16    'h32                                                   
+  DATA                         integral      16    'h4f1c                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2025000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2095000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1816                                                  
+  ADDR                         integral      16    'h33                                                   
+  DATA                         integral      16    'hb101                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2065000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2135000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1838                                                  
+  ADDR                         integral      16    'h34                                                   
+  DATA                         integral      16    'h1c9a                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2105000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2175000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1860                                                  
+  ADDR                         integral      16    'h35                                                   
+  DATA                         integral      16    'hd9e5                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2145000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2215000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1882                                                  
+  ADDR                         integral      16    'h36                                                   
+  DATA                         integral      16    'h3491                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2185000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2255000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1904                                                  
+  ADDR                         integral      16    'h37                                                   
+  DATA                         integral      16    'hc251                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2225000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2295000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1926                                                  
+  ADDR                         integral      16    'h38                                                   
+  DATA                         integral      16    'hce22                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2265000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2335000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1948                                                  
+  ADDR                         integral      16    'h39                                                   
+  DATA                         integral      16    'h5a99                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2305000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2375000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1970                                                  
+  ADDR                         integral      16    'h3a                                                   
+  DATA                         integral      16    'h8af8                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2345000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2415000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @1992                                                  
+  ADDR                         integral      16    'h3b                                                   
+  DATA                         integral      16    'h5498                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2385000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2455000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @2014                                                  
+  ADDR                         integral      16    'h3c                                                   
+  DATA                         integral      16    'h1d23                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2425000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2495000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @2036                                                  
+  ADDR                         integral      16    'h3d                                                   
+  DATA                         integral      16    'h5cb7                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2465000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2535000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @2058                                                  
+  ADDR                         integral      16    'h3e                                                   
+  DATA                         integral      16    'h301b                                                 
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2505000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(56) @ 2575000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from driver: 
+
+----------------------------------------------------------------------------------------------------------
+Name                           Type          Size  Value                                                  
+----------------------------------------------------------------------------------------------------------
+item                           apb_seq_item  -     @2080                                                  
+  ADDR                         integral      16    'h3f                                                   
+  DATA                         integral      16    'h21b                                                  
+  op_type                      op_type_e     32    WRITE                                                  
+  begin_time                   time          64    2545000000000                                          
+  depth                        int           32    'd2                                                    
+  parent sequence (name)       string        6     wr_seq                                                 
+  parent sequence (full name)  string        55    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr.wr_seq
+  sequencer                    string        48    uvm_test_top.apb_env.apb_mstr_agnt.apb_mstr_seqr       
+----------------------------------------------------------------------------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2615000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2108 
+  ADDR     integral      16    'h0   
+  DATA     integral      16    'hf380
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2645000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2130 
+  ADDR     integral      16    'h1   
+  DATA     integral      16    'h4ac4
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2675000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2152 
+  ADDR     integral      16    'h2   
+  DATA     integral      16    'h9094
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2705000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2174 
+  ADDR     integral      16    'h3   
+  DATA     integral      16    'hb1ca
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2735000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2196 
+  ADDR     integral      16    'h4   
+  DATA     integral      16    'hcdd3
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2765000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2218 
+  ADDR     integral      16    'h5   
+  DATA     integral      16    'hd56f
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2795000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2240 
+  ADDR     integral      16    'h6   
+  DATA     integral      16    'hd431
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2825000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2262 
+  ADDR     integral      16    'h7   
+  DATA     integral      16    'ha9b2
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2855000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2284 
+  ADDR     integral      16    'h8   
+  DATA     integral      16    'h4ad4
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2885000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2306 
+  ADDR     integral      16    'h9   
+  DATA     integral      16    'h649e
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2915000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2328 
+  ADDR     integral      16    'ha   
+  DATA     integral      16    'h6a29
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2945000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2350 
+  ADDR     integral      16    'hb   
+  DATA     integral      16    'hc1fd
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 2975000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2372 
+  ADDR     integral      16    'hc   
+  DATA     integral      16    'h8e00
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3005000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2394 
+  ADDR     integral      16    'hd   
+  DATA     integral      16    'hd4cd
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3035000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2416 
+  ADDR     integral      16    'he   
+  DATA     integral      16    'h358a
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3065000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2438 
+  ADDR     integral      16    'hf   
+  DATA     integral      16    'h111d
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3095000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2460 
+  ADDR     integral      16    'h10  
+  DATA     integral      16    'h2133
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3125000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2482 
+  ADDR     integral      16    'h11  
+  DATA     integral      16    'hbc7a
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3155000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2504 
+  ADDR     integral      16    'h12  
+  DATA     integral      16    'h43cc
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3185000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2526 
+  ADDR     integral      16    'h13  
+  DATA     integral      16    'h1b2f
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3215000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2548 
+  ADDR     integral      16    'h14  
+  DATA     integral      16    'h7ad3
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3245000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2570 
+  ADDR     integral      16    'h15  
+  DATA     integral      16    'h1fa7
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3275000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+------------------------------------
+Name       Type          Size  Value
+------------------------------------
+item       apb_seq_item  -     @2592
+  ADDR     integral      16    'h16 
+  DATA     integral      16    'h965
+  op_type  op_type_e     32    READ 
+------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3305000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2614 
+  ADDR     integral      16    'h17  
+  DATA     integral      16    'h248f
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3335000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2636 
+  ADDR     integral      16    'h18  
+  DATA     integral      16    'h7678
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3365000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2658 
+  ADDR     integral      16    'h19  
+  DATA     integral      16    'h43a0
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3395000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2680 
+  ADDR     integral      16    'h1a  
+  DATA     integral      16    'he2da
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3425000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+------------------------------------
+Name       Type          Size  Value
+------------------------------------
+item       apb_seq_item  -     @2702
+  ADDR     integral      16    'h1b 
+  DATA     integral      16    'h4b1
+  op_type  op_type_e     32    READ 
+------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3455000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2724 
+  ADDR     integral      16    'h1c  
+  DATA     integral      16    'h105f
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3485000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2746 
+  ADDR     integral      16    'h1d  
+  DATA     integral      16    'h3ce3
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3515000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2768 
+  ADDR     integral      16    'h1e  
+  DATA     integral      16    'hb147
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3545000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2790 
+  ADDR     integral      16    'h1f  
+  DATA     integral      16    'h13a8
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3575000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2812 
+  ADDR     integral      16    'h20  
+  DATA     integral      16    'h8ad1
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3605000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2834 
+  ADDR     integral      16    'h21  
+  DATA     integral      16    'h7c0a
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3635000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2856 
+  ADDR     integral      16    'h22  
+  DATA     integral      16    'h5969
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3665000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2878 
+  ADDR     integral      16    'h23  
+  DATA     integral      16    'hfea7
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3695000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2900 
+  ADDR     integral      16    'h24  
+  DATA     integral      16    'h441e
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3725000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2922 
+  ADDR     integral      16    'h25  
+  DATA     integral      16    'h20f3
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3755000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+------------------------------------
+Name       Type          Size  Value
+------------------------------------
+item       apb_seq_item  -     @2944
+  ADDR     integral      16    'h26 
+  DATA     integral      16    'had9
+  op_type  op_type_e     32    READ 
+------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3785000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2966 
+  ADDR     integral      16    'h27  
+  DATA     integral      16    'h825b
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3815000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @2988 
+  ADDR     integral      16    'h28  
+  DATA     integral      16    'h9ab4
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3845000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3010 
+  ADDR     integral      16    'h29  
+  DATA     integral      16    'hed4b
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3875000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3032 
+  ADDR     integral      16    'h2a  
+  DATA     integral      16    'h2697
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3905000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3054 
+  ADDR     integral      16    'h2b  
+  DATA     integral      16    'hf57a
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3935000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3076 
+  ADDR     integral      16    'h2c  
+  DATA     integral      16    'h76c1
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3965000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3098 
+  ADDR     integral      16    'h2d  
+  DATA     integral      16    'h67d1
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 3995000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3120 
+  ADDR     integral      16    'h2e  
+  DATA     integral      16    'hb621
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4025000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3142 
+  ADDR     integral      16    'h2f  
+  DATA     integral      16    'hc2d1
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4055000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+------------------------------------
+Name       Type          Size  Value
+------------------------------------
+item       apb_seq_item  -     @3164
+  ADDR     integral      16    'h30 
+  DATA     integral      16    'h6d8
+  op_type  op_type_e     32    READ 
+------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4085000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3186 
+  ADDR     integral      16    'h31  
+  DATA     integral      16    'h2e63
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4115000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3208 
+  ADDR     integral      16    'h32  
+  DATA     integral      16    'h4f1c
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4145000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3230 
+  ADDR     integral      16    'h33  
+  DATA     integral      16    'hb101
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4175000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3252 
+  ADDR     integral      16    'h34  
+  DATA     integral      16    'h1c9a
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4205000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3274 
+  ADDR     integral      16    'h35  
+  DATA     integral      16    'hd9e5
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4235000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3296 
+  ADDR     integral      16    'h36  
+  DATA     integral      16    'h3491
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4265000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3318 
+  ADDR     integral      16    'h37  
+  DATA     integral      16    'hc251
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4295000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3340 
+  ADDR     integral      16    'h38  
+  DATA     integral      16    'hce22
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4325000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3362 
+  ADDR     integral      16    'h39  
+  DATA     integral      16    'h5a99
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4355000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3384 
+  ADDR     integral      16    'h3a  
+  DATA     integral      16    'h8af8
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4385000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3406 
+  ADDR     integral      16    'h3b  
+  DATA     integral      16    'h5498
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4415000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3428 
+  ADDR     integral      16    'h3c  
+  DATA     integral      16    'h1d23
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4445000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3450 
+  ADDR     integral      16    'h3d  
+  DATA     integral      16    'h5cb7
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/courageheart__AMBA_APB_SRAM/tb/env/apb_mstr_env/apb_scoreboard.sv(66) @ 4475000000000: uvm_test_top.apb_env.apb_scb [SCB] Seq_item written from monitor: 
+
+-------------------------------------
+Name       Type          Size  Value 
+-------------------------------------
+item       apb_seq_item  -     @3472 
+  ADDR     integral      16    'h3e  
+  DATA     integral      16    'h301b
+  op_type  op_type_e     32    READ  
+-------------------------------------
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 4495000000000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 4495000000000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  132
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SCB]   127
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 4495 ms : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:58:55 2026...

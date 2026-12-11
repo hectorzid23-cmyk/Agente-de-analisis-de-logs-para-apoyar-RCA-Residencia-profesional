@@ -1,0 +1,57 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:11:52 2026
+# Process ID         : 41192
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/ahmd-kamel__AES-Encryption-Standard
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/ahmd-kamel__AES-Encryption-Standard/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/ahmd-kamel__AES-Encryption-Standard\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 20163 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test aes_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+[SCB-RESET]
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+ERROR: An unexpected error occured while processing system command 'python3 reference_model.py' in file C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/ahmd-kamel__AES-Encryption-Standard/UVM/AES_scoreboard.svh at line 50
+WARNING: file output.txt could not be opened
+Error: Unable to open output.txt
+$finish called at time : 25 ns : File "C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/ahmd-kamel__AES-Encryption-Standard/UVM/AES_scoreboard.svh" Line 56
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:11:59 2026...

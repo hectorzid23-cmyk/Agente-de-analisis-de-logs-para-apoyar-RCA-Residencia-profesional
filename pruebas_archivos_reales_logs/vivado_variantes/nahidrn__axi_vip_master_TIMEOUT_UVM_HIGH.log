@@ -1,0 +1,197 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 11:55:20 2026
+# Process ID         : 43336
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/nahidrn__axi_vip_master
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\nahidrn__axi_vip_master__axi_Test__high\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/nahidrn__axi_vip_master__axi_Test__high/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/nahidrn__axi_vip_master\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 27378 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=axi_Test -testplusarg UVM_VERBOSITY=UVM_HIGH -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+HR:: In Top Registering Interface
+HR:: In top Running test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test axi_Test...
+HR:: AXI Test is Here
+m wr seq
+In Scoreboard Constructor
+inside axi m seqncr
+inside m driver construct
+inside m driver build phase
+In Scoreboard build phase
+inside master driver connect phase
+In Scoreboard Connect phase
+Inside env connect phaser
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+inside m driver run phase
+seq_item class defn
+------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                   
+------------------------------------------------------------------------------------------------
+req                            uvm_sequence_item  -     @756                                    
+  AWBURST                      integral           2     'hX                                     
+  AWSIZE                       integral           3     'hX                                     
+  AWLEN                        integral           4     'hx                                     
+  AWADDR                       integral           32    'hxxxxxxxx                              
+  AWID                         integral           4     'hx                                     
+  RW                           integral           1     'h1                                     
+  WSTRB                        integral           4     'hx                                     
+  WDATA                        integral           8     'hxx                                    
+  BID                          integral           4     'hx                                     
+  BRESP                        integral           2     'hX                                     
+  ARBURST                      integral           2     'hX                                     
+  ARSIZE                       integral           3     'hX                                     
+  ARLEN                        integral           4     'hx                                     
+  ARADDR                       integral           32    'hxxxxxxxx                              
+  ARID                         integral           4     'hx                                     
+  RRESP                        integral           2     'hX                                     
+  RDATA                        integral           8     'hxx                                    
+  RID                          integral           4     'hx                                     
+  depth                        int                32    'd2                                     
+  parent sequence (name)       string             11    seq_m_write                             
+  parent sequence (full name)  string             40    uvm_test_top.env.agent_m.seq.seq_m_write
+  sequencer                    string             28    uvm_test_top.env.agent_m.seq            
+------------------------------------------------------------------------------------------------
+m wr seq created with awvalid =x, awaddr =          x
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/nahidrn__axi_vip_master/agent/axi_m_seq.sv Line: 41 : randomize failed to meet constraint.
+UVM_WARNING C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/nahidrn__axi_vip_master/top/../agent/axi_m_seq.sv(41) @ 0: uvm_test_top.env.agent_m.seq@@seq_m_write [RNDFLD] Randomization failed in uvm_rand_send_with action
+inside m driver run 3057969934
+scoreboard package of driver start
+------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                   
+------------------------------------------------------------------------------------------------
+req                            uvm_sequence_item  -     @756                                    
+  AWBURST                      integral           2     'h2                                     
+  AWSIZE                       integral           3     'h4                                     
+  AWLEN                        integral           4     'h7                                     
+  AWADDR                       integral           32    'hb644eb0e                              
+  AWID                         integral           4     'ha                                     
+  RW                           integral           1     'h1                                     
+  WSTRB                        integral           4     'h5                                     
+  WDATA                        integral           8     'h1e                                    
+  BID                          integral           4     'hx                                     
+  BRESP                        integral           2     'hX                                     
+  ARBURST                      integral           2     'h2                                     
+  ARSIZE                       integral           3     'h4                                     
+  ARLEN                        integral           4     'h7                                     
+  ARADDR                       integral           32    'hb644eb0e                              
+  ARID                         integral           4     'h4                                     
+  RRESP                        integral           2     'hX                                     
+  RDATA                        integral           8     'h1e                                    
+  RID                          integral           4     'hb                                     
+  begin_time                   time               64    0                                       
+  depth                        int                32    'd2                                     
+  parent sequence (name)       string             11    seq_m_write                             
+  parent sequence (full name)  string             40    uvm_test_top.env.agent_m.seq.seq_m_write
+  sequencer                    string             28    uvm_test_top.env.agent_m.seq            
+------------------------------------------------------------------------------------------------
+scoreboard package of driver print ended
+m wr seq sent
+inside master driver run end
+seq_item class defn
+------------------------------------------------------------------------------------------------
+Name                           Type               Size  Value                                   
+------------------------------------------------------------------------------------------------
+req                            uvm_sequence_item  -     @790                                    
+  AWBURST                      integral           2     'hX                                     
+  AWSIZE                       integral           3     'hX                                     
+  AWLEN                        integral           4     'hx                                     
+  AWADDR                       integral           32    'hxxxxxxxx                              
+  AWID                         integral           4     'hx                                     
+  RW                           integral           1     'h1                                     
+  WSTRB                        integral           4     'hx                                     
+  WDATA                        integral           8     'hxx                                    
+  BID                          integral           4     'hx                                     
+  BRESP                        integral           2     'hX                                     
+  ARBURST                      integral           2     'hX                                     
+  ARSIZE                       integral           3     'hX                                     
+  ARLEN                        integral           4     'hx                                     
+  ARADDR                       integral           32    'hxxxxxxxx                              
+  ARID                         integral           4     'hx                                     
+  RRESP                        integral           2     'hX                                     
+  RDATA                        integral           8     'hxx                                    
+  RID                          integral           4     'hx                                     
+  depth                        int                32    'd2                                     
+  parent sequence (name)       string             11    seq_m_write                             
+  parent sequence (full name)  string             40    uvm_test_top.env.agent_m.seq.seq_m_write
+  sequencer                    string             28    uvm_test_top.env.agent_m.seq            
+------------------------------------------------------------------------------------------------
+m wr seq created with awvalid =x, awaddr =          x
+In forever
+w_tx.ARID = x
+w_tx.ARID = x
+w_tx.ARADDR =3057969934
+FLAG
+--------------------------------------------------------
+Name                 Type               Size  Value     
+--------------------------------------------------------
+axi_m_Sequence_Item  uvm_sequence_item  -     @563      
+  AWBURST            integral           2     'h0       
+  AWSIZE             integral           3     'h4       
+  AWLEN              integral           4     'h0       
+  AWADDR             integral           32    'hb644eb0e
+  AWID               integral           4     'hx       
+  RW                 integral           1     'h1       
+  WSTRB              integral           4     'h5       
+  WDATA              integral           8     'h1e      
+  BID                integral           4     'hx       
+  BRESP              integral           2     'hX       
+  ARBURST            integral           2     'h0       
+  ARSIZE             integral           3     'h4       
+  ARLEN              integral           4     'h0       
+  ARADDR             integral           32    'hb644eb0e
+  ARID               integral           4     'ha       
+  RRESP              integral           2     'h0       
+  RDATA              integral           8     'h1e      
+  RID                integral           4     'ha       
+--------------------------------------------------------
+mon2sb_port's package write complete
+In Scoreboard:  30
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/nahidrn__axi_vip_master/top/../env/axi_sb.sv(82) @ 85000: uvm_test_top.env.scoreboard [compare] Test: OK!
+-------------------------------------------------
+------ INFO : TEST CASE DATA PASSED ------------------
+-------------------------------------------------
+In Scoreboard Compare
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/nahidrn__axi_vip_master/top/../env/axi_sb.sv(95) @ 85000: uvm_test_top.env.scoreboard [compare] Test: OK!
+---------------------------------------------------------
+------ INFO : TEST CASE ADDRESS PASSED ------------------
+---------------------------------------------------------
+In Scoreboard: 3057969934
+In Scoreboard Run phase

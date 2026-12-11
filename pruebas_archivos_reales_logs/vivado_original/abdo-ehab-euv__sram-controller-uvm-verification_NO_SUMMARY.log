@@ -1,0 +1,145 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:07:30 2026
+# Process ID         : 31588
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/abdo-ehab-euv__sram-controller-uvm-verification
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/abdo-ehab-euv__sram-controller-uvm-verification/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/abdo-ehab-euv__sram-controller-uvm-verification\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 21703 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test mem_base_test...
+ERROR: Could not open vcd file waveform.vcd. A VCD file by name waveform.vcd has already been opened. Only one VCD file is allowed to be open.
+=============================================
+  SIMULATION START : Memory Controller TB
+=============================================
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_base_test.sv(36) @ 0: uvm_test_top [TEST] === Starting directed sequence ===
+[500000] Reset released. ready=0
+--- Running directed tests ---
+PASS T1_basic_write_read
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 851000: uvm_test_top.env.sb [SB] PASS read_chk1_addr0 expected=0xff actual=0xff
+PASS T2_all_addresses_addr0
+PASS T2_all_addresses_addr1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 2651000: uvm_test_top.env.sb [SB] PASS read_chk2_addr0 expected=0xa0 actual=0xa0
+PASS T2_all_addresses_addr2
+PASS T2_all_addresses_addr3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 2851000: uvm_test_top.env.sb [SB] PASS read_chk3_addr1 expected=0xa1 actual=0xa1
+PASS T2_all_addresses_addr4
+PASS T2_all_addresses_addr5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 3051000: uvm_test_top.env.sb [SB] PASS read_chk4_addr2 expected=0xa2 actual=0xa2
+PASS T2_all_addresses_addr6
+PASS T2_all_addresses_addr7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 3251000: uvm_test_top.env.sb [SB] PASS read_chk5_addr3 expected=0xa3 actual=0xa3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 3451000: uvm_test_top.env.sb [SB] PASS read_chk6_addr4 expected=0xa4 actual=0xa4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 3651000: uvm_test_top.env.sb [SB] PASS read_chk7_addr5 expected=0xa5 actual=0xa5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 3851000: uvm_test_top.env.sb [SB] PASS read_chk8_addr6 expected=0xa6 actual=0xa6
+PASS T3_overwrite_addr3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 4051000: uvm_test_top.env.sb [SB] PASS read_chk9_addr7 expected=0xa7 actual=0xa7
+PASS T4_reset_clears_addr2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 4851000: uvm_test_top.env.sb [SB] PASS read_chk10_addr3 expected=0x33 actual=0x33
+PASS T4_reset_clears_addr5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 5251000: uvm_test_top.env.sb [SB] PASS read_chk11_addr0 expected=0x00 actual=0x00
+PASS T5_read_after_reset_addr0
+PASS T5_read_after_reset_addr1
+PASS T5_read_after_reset_addr2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 5651000: uvm_test_top.env.sb [SB] PASS read_chk12_addr1 expected=0x00 actual=0x00
+PASS T5_read_after_reset_addr3
+PASS T5_read_after_reset_addr4
+PASS T5_read_after_reset_addr5
+PASS T5_read_after_reset_addr6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 6051000: uvm_test_top.env.sb [SB] PASS read_chk13_addr2 expected=0x00 actual=0x00
+PASS T5_read_after_reset_addr7
+--- Running constrained-random test (50 ops) ---
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 6451000: uvm_test_top.env.sb [SB] PASS read_chk14_addr3 expected=0x00 actual=0x00
+PASS TR_random_op2_read_addr2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 6851000: uvm_test_top.env.sb [SB] PASS read_chk15_addr4 expected=0x00 actual=0x00
+PASS TR_random_op4_read_addr2
+PASS TR_random_op5_read_addr2
+PASS TR_random_op6_read_addr1
+PASS TR_random_op7_read_addr4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 7251000: uvm_test_top.env.sb [SB] PASS read_chk16_addr5 expected=0x00 actual=0x00
+PASS TR_random_op8_read_addr1
+PASS TR_random_op9_read_addr2
+PASS TR_random_op10_read_addr4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 7651000: uvm_test_top.env.sb [SB] PASS read_chk17_addr6 expected=0x00 actual=0x00
+PASS TR_random_op12_read_addr7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 8051000: uvm_test_top.env.sb [SB] PASS read_chk18_addr7 expected=0x00 actual=0x00
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 8451000: uvm_test_top.env.sb [SB] PASS read_chk19_addr0 expected=0xff actual=0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 8851000: uvm_test_top.env.sb [SB] PASS read_chk20_addr1 expected=0xff actual=0xff
+PASS TR_random_op18_read_addr7
+PASS TR_random_op19_read_addr4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 9251000: uvm_test_top.env.sb [SB] PASS read_chk21_addr2 expected=0xff actual=0xff
+PASS TR_random_op21_read_addr2
+PASS TR_random_op22_read_addr5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 9651000: uvm_test_top.env.sb [SB] PASS read_chk22_addr3 expected=0xff actual=0xff
+PASS TR_random_op25_read_addr7
+PASS TR_random_op26_read_addr7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 10051000: uvm_test_top.env.sb [SB] PASS read_chk23_addr4 expected=0xff actual=0xff
+PASS TR_random_op28_read_addr0
+PASS TR_random_op29_read_addr3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 10451000: uvm_test_top.env.sb [SB] PASS read_chk24_addr5 expected=0xff actual=0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 10851000: uvm_test_top.env.sb [SB] PASS read_chk25_addr6 expected=0xff actual=0xff
+PASS TR_random_op32_read_addr4
+PASS TR_random_op33_read_addr0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 11251000: uvm_test_top.env.sb [SB] PASS read_chk26_addr7 expected=0xff actual=0xff
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_base_test.sv(41) @ 11300000: uvm_test_top [TEST] === Starting sequential sub-sequence ===
+PASS TR_random_op35_read_addr1
+PASS TR_random_op36_read_addr5
+PASS TR_random_op38_read_addr5
+PASS TR_random_op39_read_addr4
+PASS TR_random_op40_read_addr6
+PASS TR_random_op41_read_addr1
+PASS TR_random_op42_read_addr7
+PASS TR_random_op47_read_addr5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 13051000: uvm_test_top.env.sb [SB] PASS read_chk27_addr0 expected=0x10 actual=0x10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/uvm/mem_scoreboard.sv(81) @ 13251000: uvm_test_top.env.sb [SB] PASS read_chk28_addr1 expected=0x11 actual=0x11
+PASS TR_random_op49_read_addr1
+=============================================
+  TEST SUMMARY
+  PASSED : 48
+  FAILED : 0
+  TOTAL  : 48
+=============================================
+  SIMULATION END
+=============================================
+$finish called at time : 13301 ns : File "C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/abdo-ehab-euv__sram-controller-uvm-verification/tb/simple/tb_top.sv" Line 115
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:07:36 2026...

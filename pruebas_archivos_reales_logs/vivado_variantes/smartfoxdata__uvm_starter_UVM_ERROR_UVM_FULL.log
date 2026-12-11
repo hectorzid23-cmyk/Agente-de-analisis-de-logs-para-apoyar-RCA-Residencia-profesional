@@ -1,0 +1,79 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 12:08:10 2026
+# Process ID         : 50876
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/smartfoxdata__uvm_starter
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\smartfoxdata__uvm_starter__starter_any_test__full\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/smartfoxdata__uvm_starter__starter_any_test__full/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/smartfoxdata__uvm_starter\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 25432 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=starter_any_test -testplusarg UVM_VERBOSITY=UVM_FULL -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test starter_any_test...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/smartfoxdata__uvm_starter/sv/starter_data_drv.sv(49) @ 0: uvm_test_top.tb.agt_in0.drv [build_phase] starter_data_cfg object is not set. Using default.
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/smartfoxdata__uvm_starter/sv/starter_data_drv.sv(52) @ 0: uvm_test_top.tb.agt_in0.drv [build_phase] idle_cycles_on='b0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/smartfoxdata__uvm_starter/sv/starter_data_drv.sv(49) @ 0: uvm_test_top.tb.agt_in1.drv [build_phase] starter_data_cfg object is not set. Using default.
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/smartfoxdata__uvm_starter/sv/starter_data_drv.sv(52) @ 0: uvm_test_top.tb.agt_in1.drv [build_phase] idle_cycles_on='b0
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.tb.agt_in0.sqr [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.tb.agt_in1.sqr [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.tb.sel_agt.sqr [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.tb.vsqr [PHASESEQ] No default phase sequence for phase 'run'
+UVM_FATAL C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/smartfoxdata__uvm_starter/sv/starter_test_lib.sv(96) @ 0: uvm_test_top [RUNPHASE] no sequence specified
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 0: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   12
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    1
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[PHASESEQ]     4
+[RNTST]     1
+[RUNPHASE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[build_phase]     4
+
+$finish called at time : 0 fs : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18538
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 12:08:16 2026...

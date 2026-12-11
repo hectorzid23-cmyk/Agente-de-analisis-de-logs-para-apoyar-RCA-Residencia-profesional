@@ -1,0 +1,89 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:31:51 2026
+# Process ID         : 47020
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/cyraX-AFK__Synchronous_FIFO
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/cyraX-AFK__Synchronous_FIFO/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/cyraX-AFK__Synchronous_FIFO\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 22185 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=fifo_test -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test fifo_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_test.sv(29) @ 0: uvm_test_top [TEST] Starting FIFO Sanity Test
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_sequence.sv(17) @ 0: uvm_test_top.env.agnt.sqr@@seq [SEQ] Starting Sequence...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 125000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0x8b
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 165000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0x1e
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 185000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0xfd
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 245000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0x65
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 325000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0xbc
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 345000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0x4b
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(43) @ 365000: uvm_test_top.env.sb [SB_MATCH] MATCH! R_DATA: 0x91
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_sequence.sv(32) @ 415000: uvm_test_top.env.agnt.sqr@@seq [SEQ] Sequence Finished!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_test.sv(37) @ 415000: uvm_test_top [TEST] Finished FIFO Sanity Test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 415000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/cyraX-AFK__Synchronous_FIFO/uvm_src/fifo_scoreboard.sv(60) @ 415000: uvm_test_top.env.sb [SB_REPORT] 
+--- SCOREBOARD REPORT ---
+ Matches: 7
+ Mismatches: 0
+-------------------------
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 415000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   17
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SB_MATCH]     7
+[SB_REPORT]     1
+[SEQ]     2
+[TEST]     2
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 415 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:31:57 2026...

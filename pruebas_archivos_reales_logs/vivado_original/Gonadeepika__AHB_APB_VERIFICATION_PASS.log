@@ -1,0 +1,451 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 17:50:33 2026
+# Process ID         : 18624
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Gonadeepika__AHB_APB_VERIFICATION
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Gonadeepika__AHB_APB_VERIFICATION/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Gonadeepika__AHB_APB_VERIFICATION\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 21449 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=inc4_test -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test inc4_test...
+WARNING: A Value '2' is found in bin 'pselx' of Coverpoint 'SEL'. It is invalid and will be ignored.
+WARNING: A Value '4' is found in bin 'pselx' of Coverpoint 'SEL'. It is invalid and will be ignored.
+WARNING: A Value '8' is found in bin 'pselx' of Coverpoint 'SEL'. It is invalid and will be ignored.
+--------source
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+this is running
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 inc4_test                   -     @349 
+  envh                       tb                          -     @371 
+    ahb_top_h[0]*            ahb_top                     -     @385 
+      agnth[0]*              ahb_agt                     -     @672 
+        drvh                 ahb_drv                     -     @702 
+          rsp_port           uvm_analysis_port           -     @721 
+          seq_item_port      uvm_seq_item_pull_port      -     @711 
+        monh                 ahb_mon                     -     @683 
+          monitor_port       uvm_analysis_port           -     @692 
+        seqrh                ahb_seqr                    -     @731 
+          rsp_export         uvm_analysis_export         -     @740 
+          seq_item_export    uvm_seq_item_pull_imp       -     @858 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    apb_top_h[0]*            apb_top                     -     @398 
+      pagnth[0]*             apb_agt                     -     @876 
+        drvh                 apb_drv                     -     @906 
+          rsp_port           uvm_analysis_port           -     @925 
+          seq_item_port      uvm_seq_item_pull_port      -     @915 
+        monh                 apb_mon                     -     @887 
+          monitor_port1      uvm_analysis_port           -     @896 
+        seqrh                apb_seqr                    -     @935 
+          rsp_export         uvm_analysis_export         -     @944 
+          seq_item_export    uvm_seq_item_pull_imp       -     @1062
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb                       scoreboard                  -     @544 
+      ahb_fifo               uvm_tlm_analysis_fifo #(T)  -     @553 
+        analysis_export      uvm_analysis_imp            -     @602 
+        get_ap               uvm_analysis_port           -     @592 
+        get_peek_export      uvm_get_peek_imp            -     @572 
+        put_ap               uvm_analysis_port           -     @582 
+        put_export           uvm_put_imp                 -     @562 
+      apb_fifo               uvm_tlm_analysis_fifo #(T)  -     @612 
+        analysis_export      uvm_analysis_imp            -     @661 
+        get_ap               uvm_analysis_port           -     @651 
+        get_peek_export      uvm_get_peek_imp            -     @631 
+        put_ap               uvm_analysis_port           -     @641 
+        put_export           uvm_put_imp                 -     @621 
+    vseqrh                   virtual_seqr                -     @407 
+      rsp_export             uvm_analysis_export         -     @416 
+      seq_item_export        uvm_seq_item_pull_imp       -     @534 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+--------------------------------------------------------------------
+
+inside DEFAULT state                  10
+                  11 ENTERED:&&
+                  11 ENTERED:&&
+                  11 ENTERED:&&
+this is running
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(39) @ 70000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [AHB_DRIVER] printinf from driver 
+ ----------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                
+----------------------------------------------------------------------------------------------------
+req                            ahb_xtn   -     @1119                                                
+  begin_time                   time      64    70000                                                
+  depth                        int       32    'd2                                                  
+  parent sequence (name)       string    5     inc4h                                                
+  parent sequence (full name)  string    53    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh.inc4h
+  sequencer                    string    47    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh      
+  htrans                       integral  2     2                                                    
+  hwrite                       integral  1     'd0                                                  
+  hready_in                    integral  64    'd1                                                  
+  hburst                       integral  3     'd3                                                  
+  hwdata                       integral  32    3726862058                                           
+  hrdata                       integral  32    'd324400457                                          
+  hresp                        integral  2     'd1                                                  
+  hsize                        integral  3     'd0                                                  
+  haddr                        integral  32    'h800000fd                                           
+----------------------------------------------------------------------------------------------------
+
+                  71 ENTERED:&&
+                  90 ENTERED:&&
+                  90 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(39) @ 90000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [AHB_DRIVER] printinf from driver 
+ ----------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                
+----------------------------------------------------------------------------------------------------
+req                            ahb_xtn   -     @1119                                                
+  begin_time                   time      64    90000                                                
+  depth                        int       32    'd2                                                  
+  parent sequence (name)       string    5     inc4h                                                
+  parent sequence (full name)  string    53    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh.inc4h
+  sequencer                    string    47    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh      
+  htrans                       integral  2     3                                                    
+  hwrite                       integral  1     'd0                                                  
+  hready_in                    integral  64    'd1                                                  
+  hburst                       integral  3     7                                                    
+  hwdata                       integral  32    4293150910                                           
+  hrdata                       integral  32    3601568166                                           
+  hresp                        integral  2     'd0                                                  
+  hsize                        integral  3     'd0                                                  
+  haddr                        integral  32    'h800000fe                                           
+----------------------------------------------------------------------------------------------------
+
+                 110 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 130000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1115     
+  htrans     integral  2     2         
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd53      
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd0       
+  haddr      integral  32    'h800000fd
+---------------------------------------
+
+                 130 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(39) @ 130000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [AHB_DRIVER] printinf from driver 
+ ----------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                
+----------------------------------------------------------------------------------------------------
+req                            ahb_xtn   -     @1119                                                
+  begin_time                   time      64    130000                                               
+  depth                        int       32    'd2                                                  
+  parent sequence (name)       string    5     inc4h                                                
+  parent sequence (full name)  string    53    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh.inc4h
+  sequencer                    string    47    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh      
+  htrans                       integral  2     3                                                    
+  hwrite                       integral  1     'd0                                                  
+  hready_in                    integral  64    'd1                                                  
+  hburst                       integral  3     4                                                    
+  hwdata                       integral  32    2709437350                                           
+  hrdata                       integral  32    2685633994                                           
+  hresp                        integral  2     'd0                                                  
+  hsize                        integral  3     'd0                                                  
+  haddr                        integral  32    'h800000ff                                           
+----------------------------------------------------------------------------------------------------
+
+this is running
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/apb_mon.sv(54) @ 150000: uvm_test_top.envh.apb_top_h[0]*.pagnth[0]*.monh [UVM_MON] printf from monitor 
+ --------------------------------------
+Name       Type      Size  Value      
+--------------------------------------
+data_sent  apb_xtn   -     @1109      
+  paddr    integral  32    'h800000fd 
+  penable  integral  64    'd0        
+  pwrite   integral  64    'd0        
+  pwdata   integral  32    'dx        
+  prdata   integral  32    'd303379748
+  pselx    integral  4     'd1        
+--------------------------------------
+
+                 150 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/scoreboard.sv(207) @ 150000: uvm_test_top.envh.sb [scoreboard] 2'b01 is successfull
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 170000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1179     
+  htrans     integral  2     3         
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd94      
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd0       
+  haddr      integral  32    'h800000fe
+---------------------------------------
+
+                 170 ENTERED:&&
+                 170 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(39) @ 170000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [AHB_DRIVER] printinf from driver 
+ ----------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                
+----------------------------------------------------------------------------------------------------
+req                            ahb_xtn   -     @1119                                                
+  begin_time                   time      64    170000                                               
+  depth                        int       32    'd2                                                  
+  parent sequence (name)       string    5     inc4h                                                
+  parent sequence (full name)  string    53    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh.inc4h
+  sequencer                    string    47    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh      
+  htrans                       integral  2     3                                                    
+  hwrite                       integral  1     'd0                                                  
+  hready_in                    integral  64    'd1                                                  
+  hburst                       integral  3     7                                                    
+  hwdata                       integral  32    3421521270                                           
+  hrdata                       integral  32    3017958147                                           
+  hresp                        integral  2     'd1                                                  
+  hsize                        integral  3     'd0                                                  
+  haddr                        integral  32    'h80000100                                           
+----------------------------------------------------------------------------------------------------
+
+this is running
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/apb_mon.sv(54) @ 190000: uvm_test_top.envh.apb_top_h[0]*.pagnth[0]*.monh [UVM_MON] printf from monitor 
+ -------------------------------------
+Name       Type      Size  Value     
+-------------------------------------
+data_sent  apb_xtn   -     @1187     
+  paddr    integral  32    'h800000fd
+  penable  integral  64    'd0       
+  pwrite   integral  64    'd0       
+  pwdata   integral  32    'dx       
+  prdata   integral  32    3230228097
+  pselx    integral  4     'd1       
+-------------------------------------
+
+                 190 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/scoreboard.sv(216) @ 190000: uvm_test_top.envh.sb [scoreboard] 2'b10 is not successfull
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 210000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1195     
+  htrans     integral  2     3         
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd132     
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd0       
+  haddr      integral  32    'h800000ff
+---------------------------------------
+
+                 210 ENTERED:&&
+                 210 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(39) @ 210000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [AHB_DRIVER] printinf from driver 
+ ----------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                
+----------------------------------------------------------------------------------------------------
+req                            ahb_xtn   -     @1119                                                
+  begin_time                   time      64    210000                                               
+  depth                        int       32    'd2                                                  
+  parent sequence (name)       string    5     inc4h                                                
+  parent sequence (full name)  string    53    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh.inc4h
+  sequencer                    string    47    uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.seqrh      
+  htrans                       integral  2     'd0                                                  
+  hwrite                       integral  1     'd0                                                  
+  hready_in                    integral  64    'd1                                                  
+  hburst                       integral  3     'd2                                                  
+  hwdata                       integral  32    3013386628                                           
+  hrdata                       integral  32    3150149722                                           
+  hresp                        integral  2     'd0                                                  
+  hsize                        integral  3     'd1                                                  
+  haddr                        integral  32    'h8000014c                                           
+----------------------------------------------------------------------------------------------------
+
+this is running
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/apb_mon.sv(54) @ 230000: uvm_test_top.envh.apb_top_h[0]*.pagnth[0]*.monh [UVM_MON] printf from monitor 
+ -------------------------------------
+Name       Type      Size  Value     
+-------------------------------------
+data_sent  apb_xtn   -     @1203     
+  paddr    integral  32    'h800000fe
+  penable  integral  64    'd0       
+  pwrite   integral  64    'd0       
+  pwdata   integral  32    'dx       
+  prdata   integral  32    2223298057
+  pselx    integral  4     'd1       
+-------------------------------------
+
+                 230 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/scoreboard.sv(223) @ 230000: uvm_test_top.envh.sb [scoreboard] 2'b11 is successfull
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 250000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1211     
+  htrans     integral  2     3         
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd177     
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd0       
+  haddr      integral  32    'h80000100
+---------------------------------------
+
+                 250 ENTERED:&&
+this is running
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/apb_mon.sv(54) @ 270000: uvm_test_top.envh.apb_top_h[0]*.pagnth[0]*.monh [UVM_MON] printf from monitor 
+ -------------------------------------
+Name       Type      Size  Value     
+-------------------------------------
+data_sent  apb_xtn   -     @1219     
+  paddr    integral  32    'h800000ff
+  penable  integral  64    'd0       
+  pwrite   integral  64    'd0       
+  pwdata   integral  32    'dx       
+  prdata   integral  32    2985317987
+  pselx    integral  4     'd1       
+-------------------------------------
+
+                 270 ENTERED:&&
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/scoreboard.sv(201) @ 270000: uvm_test_top.envh.sb [scoreboard] 2'b00 is not successfull
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 290000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1227     
+  htrans     integral  2     'd0       
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd0       
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd1       
+  haddr      integral  32    'h8000014c
+---------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 310000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1243     
+  htrans     integral  2     'd0       
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd0       
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd1       
+  haddr      integral  32    'h8000014c
+---------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 330000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1249     
+  htrans     integral  2     'd0       
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd0       
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd1       
+  haddr      integral  32    'h8000014c
+---------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 350000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_mon.sv(70) @ 350000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.monh [AHB_MONITOR] printinf from driver 
+ ---------------------------------------
+Name         Type      Size  Value     
+---------------------------------------
+data_sent    ahb_xtn   -     @1255     
+  htrans     integral  2     'd0       
+  hwrite     integral  1     'd0       
+  hready_in  integral  64    'd0       
+  hburst     integral  3     'd0       
+  hwdata     integral  32    'd0       
+  hrdata     integral  32    'd0       
+  hresp      integral  2     'd0       
+  hsize      integral  3     'd1       
+  haddr      integral  32    'h8000014c
+---------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/ahb_drv.sv(60) @ 350000: uvm_test_top.envh.ahb_top_h[0]*.agnth[0]*.drvh [ahb_drv] Report:ahb driver sent 5 transcations
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Gonadeepika__AHB_APB_VERIFICATION/apb_mon.sv(63) @ 350000: uvm_test_top.envh.apb_top_h[0]*.pagnth[0]*.monh [apb_mon] Report:apb driver sent 4 transcations
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 350000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   29
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[AHB_DRIVER]     5
+[AHB_MONITOR]     8
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[UVM_MON]     4
+[ahb_drv]     1
+[apb_mon]     1
+[scoreboard]     4
+
+$finish called at time : 350 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 17:50:41 2026...

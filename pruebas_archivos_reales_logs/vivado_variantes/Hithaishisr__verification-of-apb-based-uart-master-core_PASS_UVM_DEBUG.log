@@ -1,0 +1,292 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 08:25:04 2026
+# Process ID         : 52740
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/Hithaishisr__verification-of-apb-based-uart-master-core
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\Hithaishisr__verification-of-apb-based-uart-master-core__full_duplex_test__dbg\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/Hithaishisr__verification-of-apb-based-uart-master-core__full_duplex_test__dbg/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/Hithaishisr__verification-of-apb-based-uart-master-core\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 21835 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=full_duplex_test -testplusarg UVM_VERBOSITY=UVM_DEBUG -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test full_duplex_test...
+WARNING: Out of bounds value range in bin 'Paddr' for Coverpoint 'PADDR' is converted to nearest valid bounded range of [0:0].
+WARNING: Out of bounds value range in bin 'Pwdata' for Coverpoint 'PWDATA' is converted to nearest valid bounded range of [0:0].
+WARNING: Out of bounds value range in bin 'Prdata' for Coverpoint 'PRDATA' is converted to nearest valid bounded range of [0:0].
+WARNING: Out of bounds value range in bin 'Paddr' for Coverpoint 'PADDR' is converted to nearest valid bounded range of [0:0].
+WARNING: Out of bounds value range in bin 'Pwdata' for Coverpoint 'PWDATA' is converted to nearest valid bounded range of [0:0].
+WARNING: Out of bounds value range in bin 'Prdata' for Coverpoint 'PRDATA' is converted to nearest valid bounded range of [0:0].
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 full_duplex_test            -     @345 
+  envh                       uart_env                    -     @367 
+    agt_toph                 uart_agt_top                -     @516 
+      agth[0]                uart_agent                  -     @658 
+        drvh                 uart_driver                 -     @835 
+          rsp_port           uvm_analysis_port           -     @854 
+          seq_item_port      uvm_seq_item_pull_port      -     @844 
+        monh                 uart_monitor                -     @679 
+          mon_analysis_port  uvm_analysis_port           -     @688 
+        seqrh                uart_sequencer              -     @698 
+          rsp_export         uvm_analysis_export         -     @707 
+          seq_item_export    uvm_seq_item_pull_imp       -     @825 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+      agth[1]                uart_agent                  -     @668 
+        drvh                 uart_driver                 -     @1033
+          rsp_port           uvm_analysis_port           -     @1052
+          seq_item_port      uvm_seq_item_pull_port      -     @1042
+        monh                 uart_monitor                -     @877 
+          mon_analysis_port  uvm_analysis_port           -     @886 
+        seqrh                uart_sequencer              -     @896 
+          rsp_export         uvm_analysis_export         -     @905 
+          seq_item_export    uvm_seq_item_pull_imp       -     @1023
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sbh                      uart_sb                     -     @525 
+      sb_tlm_port[0]         uvm_tlm_analysis_fifo #(T)  -     @534 
+        analysis_export      uvm_analysis_imp            -     @583 
+        get_ap               uvm_analysis_port           -     @573 
+        get_peek_export      uvm_get_peek_imp            -     @553 
+        put_ap               uvm_analysis_port           -     @563 
+        put_export           uvm_put_imp                 -     @543 
+      sb_tlm_port[1]         uvm_tlm_analysis_fifo #(T)  -     @593 
+        analysis_export      uvm_analysis_imp            -     @642 
+        get_ap               uvm_analysis_port           -     @632 
+        get_peek_export      uvm_get_peek_imp            -     @612 
+        put_ap               uvm_analysis_port           -     @622 
+        put_export           uvm_put_imp                 -     @602 
+    vseqrh                   v_sequencer                 -     @377 
+      rsp_export             uvm_analysis_export         -     @386 
+      seq_item_export        uvm_seq_item_pull_imp       -     @504 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_reset' (id=185) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.reset' (id=194) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_reset' (id=203) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_configure' (id=212) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.configure' (id=221) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_configure' (id=230) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_main' (id=239) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.main' (id=248) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_main' (id=257) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.pre_shutdown' (id=266) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 0: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.shutdown' (id=275) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default phase sequence for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default phase sequence for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.envh.vseqrh [PHASESEQ] No default phase sequence for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19948) @ 87205000: reporter [TEST_DONE] All end-of-test objections have been dropped. Calling stop tasks
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 87205000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15411) @ 87205000: reporter [PH/TRC/EXE/ALLDROP] Phase 'common.run' (id=160) PHASE EXIT ALL_DROPPED
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 87205000: reporter [PH_READY_TO_END] Phase 'common.run' (id=160) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(15423) @ 87205000: reporter [PH_READY_TO_END] Phase 'uvm.uvm_sched.post_shutdown' (id=284) PHASE READY TO END
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.agt_toph.agth[0].seqrh [PHASESEQ] No default sequence to kill for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.agt_toph.agth[1].seqrh [PHASESEQ] No default sequence to kill for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 87205000: uvm_test_top.envh.vseqrh [PHASESEQ] No default sequence to kill for phase 'run'
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/Hithaishisr__verification-of-apb-based-uart-master-core/tb/uart_sb.sv(119) @ 87205000: uvm_test_top.envh.sbh [UART_SB] UART_MONITOR[0]
+----------------------------------
+Name       Type        Size  Value
+----------------------------------
+th         uart_trans  -     @866 
+  PRESETN  integral    1     'b1  
+  PADDR    integral    32    'h0  
+  PWDATA   integral    32    'h0  
+  PRDATA   integral    32    'h65 
+  PWRITE   integral    1     'h0  
+  PENABLE  integral    1     'b1  
+  PSEL     integral    1     'h1  
+  PREADY   integral    1     'h1  
+  PSLVERR  integral    1     'h0  
+  BAUD_O   integral    1     'h0  
+  IRQ      integral    1     'h1  
+  THR[0]   integral    8     'h2c 
+  RBR[0]   integral    8     'h65 
+  IER      integral    8     'h5  
+  IIR      integral    8     'hc4 
+  FCR      integral    8     'h6  
+  LCR      integral    8     'h3  
+  MCR      integral    8     'hxx 
+  LSR      integral    8     'hxx 
+  MSR      integral    8     'hxx 
+  DIV1     integral    8     'h0  
+  DIV2     integral    8     'h1b 
+----------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/Hithaishisr__verification-of-apb-based-uart-master-core/tb/uart_sb.sv(120) @ 87205000: uvm_test_top.envh.sbh [UART_SB] UART_MONITOR[1]
+----------------------------------
+Name       Type        Size  Value
+----------------------------------
+th         uart_trans  -     @1064
+  PRESETN  integral    1     'b1  
+  PADDR    integral    32    'h0  
+  PWDATA   integral    32    'h0  
+  PRDATA   integral    32    'h2c 
+  PWRITE   integral    1     'h0  
+  PENABLE  integral    1     'b1  
+  PSEL     integral    1     'h1  
+  PREADY   integral    1     'h1  
+  PSLVERR  integral    1     'h0  
+  BAUD_O   integral    1     'h0  
+  IRQ      integral    1     'h1  
+  THR[0]   integral    8     'h65 
+  RBR[0]   integral    8     'h2c 
+  IER      integral    8     'h5  
+  IIR      integral    8     'hc4 
+  FCR      integral    8     'h6  
+  LCR      integral    8     'h3  
+  MCR      integral    8     'hxx 
+  LSR      integral    8     'hxx 
+  MSR      integral    8     'hxx 
+  DIV1     integral    8     'h0  
+  DIV2     integral    8     'h36 
+----------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/Hithaishisr__verification-of-apb-based-uart-master-core/tb/uart_sb.sv(125) @ 87205000: uvm_test_top.envh.sbh [UART_SB] Full-Duplex test passed
+
+------------ Scoreboard Report ------------
+Number of pass transactions	: 1
+Number of fail transactions	: 0
+-------------------------------------------
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 87205000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  102
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[PH/TRC/EXE/ALLDROP]     1
+[PHASESEQ]    78
+[PH_READY_TO_END]    13
+[RNTST]     1
+[TEST_DONE]     2
+[UART_SB]     3
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+
+$finish called at time : 87205 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 08:25:13 2026...

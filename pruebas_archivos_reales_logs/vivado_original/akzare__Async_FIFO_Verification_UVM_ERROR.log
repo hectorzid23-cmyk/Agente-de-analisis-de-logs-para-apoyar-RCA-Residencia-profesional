@@ -1,0 +1,221 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:11:54 2026
+# Process ID         : 43044
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/akzare__Async_FIFO_Verification
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/akzare__Async_FIFO_Verification/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/akzare__Async_FIFO_Verification\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 19915 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test full_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+                   0ns : bfm::Asserting reset on both read/write sides
+                   0ns : random_sequence::iter#  0
+                 245ns : bfm::Done asserting reset on both read/write sides
+                 260ns : bfm::Pushing 30 to FIFO
+                 260ns : driver::push::iter#  0   wdata 30
+                 260ns : random_sequence::iter#  1
+                 270ns : bfm::Monitoring wdata = 30
+                 280ns : bfm::Pushing 1b to FIFO
+                 280ns : driver::push::iter#  1   wdata 1b
+                 280ns : random_sequence::iter#  2
+                 290ns : bfm::Monitoring wdata = 1b
+                 300ns : bfm::Pushing be to FIFO
+                 300ns : driver::push::iter#  2   wdata be
+                 300ns : random_sequence::iter#  3
+                 310ns : bfm::Monitoring wdata = be
+                 320ns : bfm::Pushing 8a to FIFO
+                 320ns : driver::push::iter#  3   wdata 8a
+                 320ns : random_sequence::iter#  4
+                 330ns : bfm::Monitoring wdata = 8a
+                 340ns : bfm::Pushing 0c to FIFO
+                 340ns : driver::push::iter#  4   wdata 0c
+                 340ns : random_sequence::iter#  5
+                 350ns : bfm::Monitoring wdata = 0c
+                 360ns : bfm::Pushing 69 to FIFO
+                 360ns : driver::push::iter#  5   wdata 69
+                 360ns : random_sequence::iter#  6
+                 370ns : bfm::Monitoring wdata = 69
+                 380ns : bfm::Pushing 99 to FIFO
+                 380ns : driver::push::iter#  6   wdata 99
+                 380ns : random_sequence::iter#  7
+                 390ns : bfm::Monitoring wdata = 99
+                 400ns : bfm::Pushing c6 to FIFO
+                 400ns : driver::push::iter#  7   wdata c6
+                 400ns : random_sequence::iter#  8
+                 410ns : bfm::Monitoring wdata = c6
+                 420ns : bfm::Pushing b6 to FIFO
+                 420ns : driver::push::iter#  8   wdata b6
+                 420ns : random_sequence::iter#  9
+                 430ns : bfm::Monitoring wdata = b6
+                 440ns : bfm::Pushing b5 to FIFO
+                 440ns : driver::push::iter#  9   wdata b5
+                 440ns : random_sequence::iter# 10
+                 450ns : bfm::Monitoring wdata = b5
+                 460ns : bfm::Pushing 71 to FIFO
+                 460ns : driver::push::iter# 10   wdata 71
+                 460ns : random_sequence::iter# 11
+                 470ns : bfm::Monitoring wdata = 71
+                 480ns : bfm::Pushing 0c to FIFO
+                 480ns : driver::push::iter# 11   wdata 0c
+                 480ns : random_sequence::iter# 12
+                 490ns : bfm::Monitoring wdata = 0c
+                 500ns : bfm::Pushing 90 to FIFO
+                 500ns : driver::push::iter# 12   wdata 90
+                 500ns : random_sequence::iter# 13
+                 510ns : bfm::Monitoring wdata = 90
+                 520ns : bfm::Pushing 0a to FIFO
+                 520ns : driver::push::iter# 13   wdata 0a
+                 520ns : random_sequence::iter# 14
+                 530ns : bfm::Monitoring wdata = 0a
+                 540ns : bfm::Pushing 46 to FIFO
+                 540ns : driver::push::iter# 14   wdata 46
+                 540ns : random_sequence::iter# 15
+                 550ns : bfm::Monitoring wdata = 46
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 560000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 30 ==>  Actual rdata: xx/expected rdata: 30
+                 560ns : bfm::Monitoring rdata = xx
+                 560ns : bfm::Pushing 63 to FIFO
+                 560ns : driver::push::iter# 15   wdata 63
+                 560ns : random_sequence::iter# 16
+                 570ns : bfm::Monitoring wdata = 63
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 630000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 1b ==>  Actual rdata: 30/expected rdata: 1b
+                 630ns : bfm::Monitoring rdata = 30
+                 660ns : bfm::Pushing 6f to FIFO
+                 660ns : driver::push::iter# 16   wdata 6f
+                 660ns : random_sequence::iter# 17
+                 670ns : bfm::Monitoring wdata = 6f
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 700000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: be ==>  Actual rdata: 1b/expected rdata: be
+                 700ns : bfm::Monitoring rdata = 1b
+                 720ns : bfm::Pushing 4c to FIFO
+                 720ns : driver::push::iter# 17   wdata 4c
+                 720ns : random_sequence::iter# 18
+                 730ns : bfm::Monitoring wdata = 4c
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 770000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 8a ==>  Actual rdata: be/expected rdata: 8a
+                 770ns : bfm::Monitoring rdata = be
+                 800ns : bfm::Pushing ef to FIFO
+                 800ns : driver::push::iter# 18   wdata ef
+                 800ns : random_sequence::iter# 19
+                 810ns : bfm::Monitoring wdata = ef
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 840000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 0c ==>  Actual rdata: 8a/expected rdata: 0c
+                 840ns : bfm::Monitoring rdata = 8a
+                 860ns : bfm::Pushing a7 to FIFO
+                 860ns : driver::push::iter# 19   wdata a7
+                 860ns : random_sequence::iter# 20
+                 870ns : bfm::Monitoring wdata = a7
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 910000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 69 ==>  Actual rdata: 0c/expected rdata: 69
+                 910ns : bfm::Monitoring rdata = 0c
+                 940ns : bfm::Pushing 28 to FIFO
+                 940ns : driver::push::iter# 20   wdata 28
+                 940ns : random_sequence::iter# 21
+                 950ns : bfm::Monitoring wdata = 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 980000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 99 ==>  Actual rdata: 69/expected rdata: 99
+                 980ns : bfm::Monitoring rdata = 69
+                1000ns : bfm::Pushing 92 to FIFO
+                1000ns : driver::push::iter# 21   wdata 92
+                1000ns : random_sequence::iter# 22
+                1010ns : bfm::Monitoring wdata = 92
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1050000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: c6 ==>  Actual rdata: 99/expected rdata: c6
+                1050ns : bfm::Monitoring rdata = 99
+                1080ns : bfm::Pushing ce to FIFO
+                1080ns : driver::push::iter# 22   wdata ce
+                1080ns : random_sequence::iter# 23
+                1090ns : bfm::Monitoring wdata = ce
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1120000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: b6 ==>  Actual rdata: c6/expected rdata: b6
+                1120ns : bfm::Monitoring rdata = c6
+                1140ns : bfm::Pushing 09 to FIFO
+                1150ns : bfm::Monitoring wdata = 09
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1190000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: b5 ==>  Actual rdata: b6/expected rdata: b5
+                1190ns : bfm::Monitoring rdata = b6
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1260000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 71 ==>  Actual rdata: b5/expected rdata: 71
+                1260ns : bfm::Monitoring rdata = b5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1330000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 0c ==>  Actual rdata: 71/expected rdata: 0c
+                1330ns : bfm::Monitoring rdata = 71
+                1350ns : driver::push::iter# 23   wdata 09
+                1350ns : random_sequence::iter# 24
+                1360ns : bfm::Pushing 13 to FIFO
+                1370ns : bfm::Monitoring wdata = 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1400000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 90 ==>  Actual rdata: 0c/expected rdata: 90
+                1400ns : bfm::Monitoring rdata = 0c
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1470000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 0a ==>  Actual rdata: 90/expected rdata: 0a
+                1470ns : bfm::Monitoring rdata = 90
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1540000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 46 ==>  Actual rdata: 0a/expected rdata: 46
+                1540ns : bfm::Monitoring rdata = 0a
+                1570ns : driver::push::iter# 24   wdata 13
+                1570ns : random_sequence::iter# 25
+                1580ns : bfm::Pushing 09 to FIFO
+                1580ns : driver::push::iter#  0   wdata 09
+                1580ns : random_sequence::iter# 26
+                1590ns : bfm::Monitoring wdata = 09
+                1600ns : bfm::Pushing ba to FIFO
+                1600ns : driver::push::iter#  1   wdata ba
+                1600ns : random_sequence::iter# 27
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/akzare__Async_FIFO_Verification/tb/UVM/tb_classes/scoreboard.svh(79) @ 1610000: uvm_test_top.env_h.scoreboard [SCOREBOARD SELF CHECKER] FAIL: wdata: 63 ==>  Actual rdata: 46/expected rdata: 63
+                1610ns : bfm::Monitoring rdata = 46
+                1610ns : bfm::Monitoring wdata = ba
+                1620ns : bfm::Pushing 6a to FIFO
+                1620ns : driver::push::iter#  2   wdata 6a
+                1620ns : random_sequence::iter# 28
+                1630ns : bfm::Monitoring wdata = 6a
+                1640ns : bfm::Pushing fc to FIFO
+                1640ns : driver::push::iter#  3   wdata fc
+                1640ns : random_sequence::iter# 29
+                1650ns : bfm::Monitoring wdata = fc
+                1660ns : bfm::Pushing 55 to FIFO
+                1660ns : driver::push::iter#  4   wdata 55
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 1660000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 1660000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    4
+UVM_WARNING :    0
+UVM_ERROR :   16
+UVM_FATAL :    0
+** Report counts by id
+[RNTST]     1
+[SCOREBOARD SELF CHECKER]    16
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 1660 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:12:00 2026...

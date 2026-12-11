@@ -1,0 +1,162 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:07:31 2026
+# Process ID         : 45088
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Yashas2801__UART-Verification-using-UVM
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Yashas2801__UART-Verification-using-UVM/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Yashas2801__UART-Verification-using-UVM\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 21597 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=UART_test_base -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+(top.DUT1) UART INFO: Data bus width is 8. No Debug interface.
+
+(top.DUT1) UART INFO: Has baudrate output
+
+(top.DUT2) UART INFO: Data bus width is 8. No Debug interface.
+
+(top.DUT2) UART INFO: Has baudrate output
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test UART_test_base...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/test/test.sv(67) @ 0: uvm_test_top [UART_test_base] In the build phase of test
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/env/env.sv(22) @ 0: uvm_test_top.envh [UART_env] In the build_phase of env
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/agent.sv(21) @ 0: uvm_test_top.envh.agth[0] [UART_agent] In the build_phase of agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(23) @ 0: uvm_test_top.envh.agth[0].drvh [UART_driver] In build_phase of driver
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(25) @ 0: uvm_test_top.envh.agth[0].monh [UART_monitor] In the build phase of monitor
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/agent.sv(21) @ 0: uvm_test_top.envh.agth[1] [UART_agent] In the build_phase of agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(23) @ 0: uvm_test_top.envh.agth[1].drvh [UART_driver] In build_phase of driver
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(25) @ 0: uvm_test_top.envh.agth[1].monh [UART_monitor] In the build phase of monitor
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/env/virtual_sequencer.sv(17) @ 0: uvm_test_top.envh.vseqrh [virtual_sequencer] In the build_phase of v_seqr
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(30) @ 0: uvm_test_top.envh.agth[0].drvh [UART_driver] In the connect phase of driver
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(36) @ 0: uvm_test_top.envh.agth[0].monh [UART_monitor] In the connect phase of monitor
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/agent.sv(36) @ 0: uvm_test_top.envh.agth[0] [UART_agent] In the connect_phase of agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(30) @ 0: uvm_test_top.envh.agth[1].drvh [UART_driver] In the connect phase of driver
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(36) @ 0: uvm_test_top.envh.agth[1].monh [UART_monitor] In the connect phase of monitor
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/agent.sv(36) @ 0: uvm_test_top.envh.agth[1] [UART_agent] In the connect_phase of agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/env/env.sv(47) @ 0: uvm_test_top.envh [UART_env] In the connect phase of env
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/test/test.sv(99) @ 0: uvm_test_top [UART_test_base] In the end_of_elaboration_phase of test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+------------------------------------------------------------------
+Name                       Type                        Size  Value
+------------------------------------------------------------------
+uvm_test_top               UART_test_base              -     @345 
+  envh                     UART_env                    -     @369 
+    agth[0]                UART_agent                  -     @381 
+      drvh                 UART_driver                 -     @573 
+        iir_port           uvm_analysis_port           -     @602 
+        rsp_port           uvm_analysis_port           -     @592 
+        seq_item_port      uvm_seq_item_pull_port      -     @582 
+      monh                 UART_monitor                -     @564 
+        ana_port           uvm_analysis_port           -     @759 
+      seqrh                UART_sequencer              -     @612 
+        rsp_export         uvm_analysis_export         -     @621 
+        seq_item_export    uvm_seq_item_pull_imp       -     @739 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    agth[1]                UART_agent                  -     @394 
+      drvh                 UART_driver                 -     @787 
+        iir_port           uvm_analysis_port           -     @816 
+        rsp_port           uvm_analysis_port           -     @806 
+        seq_item_port      uvm_seq_item_pull_port      -     @796 
+      monh                 UART_monitor                -     @778 
+        ana_port           uvm_analysis_port           -     @973 
+      seqrh                UART_sequencer              -     @826 
+        rsp_export         uvm_analysis_export         -     @835 
+        seq_item_export    uvm_seq_item_pull_imp       -     @953 
+        arbitration_queue  array                       0     -    
+        lock_queue         array                       0     -    
+        num_last_reqs      integral                    32    'd1  
+        num_last_rsps      integral                    32    'd1  
+    sb                     uart_scoreboard             -     @541 
+      fifo_wrh[0]          uvm_tlm_analysis_fifo #(T)  -     @989 
+        analysis_export    uvm_analysis_imp            -     @1038
+        get_ap             uvm_analysis_port           -     @1028
+        get_peek_export    uvm_get_peek_imp            -     @1008
+        put_ap             uvm_analysis_port           -     @1018
+        put_export         uvm_put_imp                 -     @998 
+      fifo_wrh[1]          uvm_tlm_analysis_fifo #(T)  -     @1048
+        analysis_export    uvm_analysis_imp            -     @1097
+        get_ap             uvm_analysis_port           -     @1087
+        get_peek_export    uvm_get_peek_imp            -     @1067
+        put_ap             uvm_analysis_port           -     @1077
+        put_export         uvm_put_imp                 -     @1057
+      iir_export           uvm_analysis_imp            -     @550 
+    vseqrh                 virtual_sequencer           -     @404 
+      rsp_export           uvm_analysis_export         -     @413 
+      seq_item_export      uvm_seq_item_pull_imp       -     @531 
+      arbitration_queue    array                       0     -    
+      lock_queue           array                       0     -    
+      num_last_reqs        integral                    32    'd1  
+      num_last_rsps        integral                    32    'd1  
+------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(47) @ 0: uvm_test_top.envh.agth[1].monh [UART_monitor] Monitor task enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(77) @ 0: uvm_test_top.envh.agth[1].drvh [UART_driver] In the run phase of driver
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/monitor.sv(47) @ 0: uvm_test_top.envh.agth[0].monh [UART_monitor] Monitor task enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Yashas2801__UART-Verification-using-UVM/agent/driver.sv(77) @ 0: uvm_test_top.envh.agth[0].drvh [UART_driver] In the run phase of driver
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 0: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 0: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   27
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[TEST_DONE]     1
+[UART_agent]     4
+[UART_driver]     6
+[UART_env]     2
+[UART_monitor]     6
+[UART_test_base]     2
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+[virtual_sequencer]     1
+
+$finish called at time : 0 fs : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:07:38 2026...

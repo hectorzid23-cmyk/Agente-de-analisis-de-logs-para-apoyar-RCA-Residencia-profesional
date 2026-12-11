@@ -1,0 +1,132 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 18:20:27 2026
+# Process ID         : 40212
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 24939 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=base_test -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test base_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/test/base_test.sv(20) @ 0: uvm_test_top [TEST] Starting base_test
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 55000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000be8 data=0xca585eb2 strb=0x5 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 85000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000be8 data=0xca585eb2 strb=0x5 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 85000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x00000530 data=0xd1fb219b strb=0x3 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 115000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x00000530 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 115000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x00000530 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 115000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x000006f0 data=0x1b718ca9 strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 145000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x000006f0 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 145000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x000006f0 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 145000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x0000024c data=0xff905aaa strb=0x8 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 175000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x0000024c data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 175000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x0000024c expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 175000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000b7c data=0x33356985 strb=0x5 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 205000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000b7c data=0x33356985 strb=0x5 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 205000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x0000099c data=0xcab7e102 strb=0x2 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 235000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x0000099c data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 235000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x0000099c expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 235000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x000006bc data=0xb178d2e9 strb=0xb rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 265000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x000006bc data=0xb178d2e9 strb=0xb rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 265000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000388 data=0xe25f3abf strb=0x7 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 295000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000388 data=0xe25f3abf strb=0x7 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 295000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000d6c data=0x8222f304 strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 325000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000d6c data=0x8222f304 strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 325000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000120 data=0x8e8fe7cc strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 355000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000120 data=0x8e8fe7cc strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 355000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x000004b0 data=0x226e5ab6 strb=0x2 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 385000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x000004b0 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 385000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x000004b0 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 385000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x000001c4 data=0xee658df0 strb=0x8 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 415000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x000001c4 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 415000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x000001c4 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 415000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x00000444 data=0x8245588c strb=0x2 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 445000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x00000444 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 445000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x00000444 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 445000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x00000158 data=0x99ecb20c strb=0x7 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 475000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x00000158 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 475000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x00000158 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 475000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x00000328 data=0xd0efb00e strb=0xc rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 505000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x00000328 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 505000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x00000328 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 505000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000638 data=0xc9531064 strb=0xe rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 535000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000638 data=0xc9531064 strb=0xe rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 535000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000e20 data=0x9d08998a strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 565000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000e20 data=0x9d08998a strb=0xf rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 565000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=READ addr=0x00000210 data=0x8328c295 strb=0xb rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(89) @ 595000: uvm_test_top.env.agent.monitor [MONITOR] Read observed: type=READ addr=0x00000210 data=0x00000000 strb=0x0 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(79) @ 595000: uvm_test_top.env.scoreboard [SCOREBOARD] Read PASS: addr=0x00000210 expected=0x00000000 actual=0x00000000
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 595000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000718 data=0x059d5288 strb=0xe rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 625000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000718 data=0x059d5288 strb=0xe rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_driver.sv(37) @ 625000: uvm_test_top.env.agent.driver [DRIVER] Driving: type=WRITE addr=0x00000754 data=0xe6f2ab91 strb=0x4 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_monitor.sv(64) @ 655000: uvm_test_top.env.agent.monitor [MONITOR] Write observed: type=WRITE addr=0x00000754 data=0xe6f2ab91 strb=0x4 rdata=0x00000000 resp=0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/test/base_test.sv(28) @ 755000: uvm_test_top [TEST] Completed base_test
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 755000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(90) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD] ========== SCOREBOARD SUMMARY ==========
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(91) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD]   Total Writes: 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(92) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD]   Total Reads:  10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(93) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD]   Pass Count:   20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(94) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD]   Fail Count:   0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(95) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD] =========================================
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/bvsnithin__AXI-Lite-SRAM-Controller-UVM-Verification/tb/agent/axilite_scoreboard.sv(100) @ 755000: uvm_test_top.env.scoreboard [SCOREBOARD] TEST PASSED
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 755000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   64
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[DRIVER]    20
+[MONITOR]    20
+[NO_DPI_TSTNAME]     1
+[RNTST]     1
+[SCOREBOARD]    17
+[TEST]     2
+[TEST_DONE]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+$finish called at time : 755 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 12 18:20:33 2026...

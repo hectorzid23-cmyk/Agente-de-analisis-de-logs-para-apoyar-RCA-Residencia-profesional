@@ -1,0 +1,678 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 11:12:43 2026
+# Process ID         : 31264
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/ivanMilin__UVM-for-ALU
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\ivanMilin__UVM-for-ALU__alu_test_simple__low\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/ivanMilin__UVM-for-ALU__alu_test_simple__low/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/ivanMilin__UVM-for-ALU\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 20535 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=alu_test_simple -testplusarg UVM_VERBOSITY=UVM_LOW -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test alu_test_simple...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               alu_test_simple         -     @342 
+  env                      alu_env                 -     @361 
+    agent                  alu_agent               -     @375 
+      drv                  alu_driver              -     @407 
+        rsp_port           uvm_analysis_port       -     @426 
+        seq_item_port      uvm_seq_item_pull_port  -     @416 
+      mon                  alu_monitor             -     @398 
+        monitor_port       uvm_analysis_port       -     @574 
+      seqr                 alu_sequencer           -     @436 
+        rsp_export         uvm_analysis_export     -     @445 
+        seq_item_export    uvm_seq_item_pull_imp   -     @563 
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    scb                    alu_scoreboard          -     @384 
+      scoreboard_port      uvm_analysis_imp        -     @590 
+--------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 13000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 21000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 29000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 37000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 45000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=171
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 53000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 80, EXP= 80
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 61000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 69000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 77000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 13, EXP= 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 85000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 93000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 36, EXP= 36
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 101000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 56, EXP= 56
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 109000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 117000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 125000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 80, EXP= 80
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 133000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 141000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 149000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 157000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=100, EXP=100
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 165000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 173000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 181000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 189000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 197000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 205000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=108, EXP=108
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 213000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=162, EXP=162
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 221000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 229000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 237000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 245000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=190
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 253000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 261000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 269000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 277000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 42, EXP= 42
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 285000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 293000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=117
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 301000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 309000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 317000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 26
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 329000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 341000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 349000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 357000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 33, EXP= 33
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 365000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 373000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 385000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 393000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 405000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 70, EXP= 70
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 413000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 421000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 429000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 437000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 25, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 445000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 453000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 461000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 473000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=150, EXP=150
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 481000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 489000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 497000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 505000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 513000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 521000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 529000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 70, EXP= 70
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 537000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 545000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 561000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 569000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 54, EXP= 54
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 577000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 585000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 593000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 66
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 601000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 609000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=110, EXP=110
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 617000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 625000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 633000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 40
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 641000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=126
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 649000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=152, EXP=152
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 657000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 665000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 673000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 681000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 693000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 701000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 709000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 717000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 40
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 729000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 737000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 745000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 753000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 761000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 60, EXP= 60
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 769000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 29
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 777000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 23, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 785000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 793000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 36, EXP= 36
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 801000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 36, EXP= 36
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 809000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 817000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 825000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 833000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 841000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 853000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 861000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 869000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 877000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 885000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 893000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 901000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=119, EXP=119
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 909000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 917000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=112, EXP=112
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 925000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 50
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 933000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=160, EXP=160
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 941000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 949000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 957000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 965000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 973000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 91, EXP= 91
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 981000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 989000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 997000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1005000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1013000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1021000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 42
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1029000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1037000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1045000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 64
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1053000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=105
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1061000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1069000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1077000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 30, EXP= 30
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1085000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=136
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1093000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1101000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1109000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1117000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=152
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1125000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1133000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1141000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1149000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1157000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1165000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1173000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1181000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1189000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1201000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 60, EXP= 60
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1209000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1221000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1229000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1237000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 11, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1245000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1253000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1261000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=160, EXP=160
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1269000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1277000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 76, EXP= 76
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1285000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 80, EXP= 80
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1293000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1301000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=140, EXP=140
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1309000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1317000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1325000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=102
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1333000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1341000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 80
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1353000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1361000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1369000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1377000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1385000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1393000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=200, EXP=200
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1401000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1409000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 23, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1417000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1425000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 48, EXP= 48
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1433000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1445000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1453000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1461000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1469000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=110, EXP=110
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1477000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1485000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=136
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1493000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1501000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1513000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1521000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1529000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 96
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1537000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1545000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1553000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 30
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1561000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 54, EXP= 54
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1569000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1577000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1585000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 77
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1593000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=119, EXP=119
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1601000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1609000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 91, EXP= 91
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1617000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 24
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1625000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1633000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1641000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1649000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1657000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1665000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 65, EXP= 65
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1673000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1681000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=108, EXP=108
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1689000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=170, EXP=170
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1697000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1705000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1713000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=112
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1721000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1733000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 57, EXP= 57
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1741000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1749000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 36
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1757000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 33, EXP= 33
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1765000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1773000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 96, EXP= 96
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1781000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1789000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1797000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 30, EXP= 30
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1805000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1813000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 84, EXP= 84
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1821000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1829000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1837000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 13, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1845000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=200
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1853000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1861000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1869000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1877000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1885000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=136, EXP=136
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1893000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1901000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1909000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1917000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1925000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1933000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1941000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1949000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1957000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1965000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1973000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 1981000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 1997000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2005000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 11, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2013000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2021000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 88, EXP= 88
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2029000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2037000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2053000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2061000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2069000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 96, EXP= 96
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2077000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2085000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2093000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2101000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2109000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2117000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  0, EXP=  0
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2125000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 30, EXP= 30
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2133000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 50, EXP= 50
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2141000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2149000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=136
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2165000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2177000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2189000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2197000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2205000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2213000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2221000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2229000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2237000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2245000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2253000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2261000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 44, EXP= 44
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2269000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2277000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2285000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2297000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2305000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2313000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=150, EXP=150
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2321000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2329000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2337000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 51, EXP= 51
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2345000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2353000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2361000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2369000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=112, EXP=112
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2377000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2385000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2393000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 96, EXP= 96
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2401000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2409000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2417000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 30, EXP= 30
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2425000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=120
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2433000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2441000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2449000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 44, EXP= 44
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2457000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 44, EXP= 44
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2465000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2473000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2481000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2489000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2497000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2505000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2513000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2521000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2529000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2541000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2549000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 13, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2557000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 40
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2565000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2573000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2581000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2589000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=133
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2597000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2605000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2613000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=120, EXP=120
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2621000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2629000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2637000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2645000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2653000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2661000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=153, EXP=153
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2669000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2677000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2685000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 38, EXP= 38
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2693000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2701000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 52, EXP= 52
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2709000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2717000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 39
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2725000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2733000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2741000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2749000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 64
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2757000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 80, EXP= 80
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2765000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 25, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2773000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2781000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2789000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2797000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 23, EXP= 23
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2805000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=130
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2813000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2821000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2829000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2837000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2845000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2853000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2861000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2869000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2877000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2885000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2893000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2901000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2909000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2917000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2925000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 60, EXP= 60
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2933000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2941000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2953000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2961000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2973000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2981000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 2989000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 2997000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3005000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3013000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3021000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3029000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3037000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 27
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3045000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3053000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3061000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3073000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3085000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3093000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3101000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3109000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3117000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3125000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3133000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3141000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3149000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3157000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3165000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3173000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3181000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=144, EXP=144
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3189000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3197000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 48, EXP= 48
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3205000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3213000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3221000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 75
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3233000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3241000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3249000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=130
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3261000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3269000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3277000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 21
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3285000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3297000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 52, EXP= 52
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3305000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3313000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3321000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 48, EXP= 48
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3329000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3337000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 15
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3345000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3353000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3361000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 11
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3369000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3377000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3385000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3393000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=140
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3401000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 19, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3409000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 25, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3417000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3425000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3433000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3441000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3449000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3457000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3465000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3473000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3481000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3489000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3497000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3505000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3513000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=105
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3521000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3529000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 56, EXP= 56
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3537000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3545000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=117
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3553000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 26
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3561000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3569000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 25
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3577000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 56
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3589000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 80
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3601000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=128, EXP=128
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3609000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=171, EXP=171
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3617000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3625000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3633000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3641000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 55, EXP= 55
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3649000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3657000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3665000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3673000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=144, EXP=144
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3681000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=144, EXP=144
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3689000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3697000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3709000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 27, EXP= 27
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3717000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=104
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3725000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=135
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3733000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3741000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 90, EXP= 90
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3749000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3761000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3769000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3777000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3785000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3793000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3801000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 11, EXP= 11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3809000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3817000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3825000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3833000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  8
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3841000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3849000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3857000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3865000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 68
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3873000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3881000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=144, EXP=144
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3889000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3897000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 44
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3913000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3921000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3929000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  3
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3937000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3945000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3961000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 3969000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 23, EXP= 23
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3977000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=180
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3985000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 95
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 3993000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4001000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4013000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 28, EXP= 28
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4021000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4029000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 22
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4037000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4045000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=102, EXP=102
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4053000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4061000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4069000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 85, EXP= 85
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4077000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 18, EXP= 18
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4085000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=171, EXP=171
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4093000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 90, EXP= 90
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4101000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4109000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4117000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4125000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4133000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4141000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4149000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4157000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=150, EXP=150
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4165000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4173000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4181000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=130, EXP=130
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4189000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 60
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4197000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=140
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4205000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 24, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4213000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 23, EXP= 23
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4221000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  9
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4229000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4237000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 23
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4245000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=105, EXP=105
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4253000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=190, EXP=190
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4261000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 57, EXP= 57
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4269000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4277000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4285000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 19
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4293000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 91, EXP= 91
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4301000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 21, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4309000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4317000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=112, EXP=112
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4325000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4333000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  5, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4341000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 51, EXP= 51
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4349000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4357000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4365000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4373000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4381000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=105
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4389000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4397000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4405000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4413000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4421000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 22, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4429000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4437000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4445000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4453000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 21
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4461000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4469000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4477000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 75
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4485000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4501000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4509000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4517000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4525000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4533000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 22
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4541000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4549000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 26
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4557000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  9, EXP=  9
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4565000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4573000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4581000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4589000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4597000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  7, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4605000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4613000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4621000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 26, EXP= 26
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4629000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4641000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=162, EXP=162
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4649000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4657000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 14, EXP= 14
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4665000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=136, EXP=136
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4673000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 18
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4681000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4693000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4701000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=100
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4709000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 12, EXP= 12
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4717000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 27, EXP= 27
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4725000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4733000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4741000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 13, EXP= 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4749000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4757000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4765000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  8, EXP=  8
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4773000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4781000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4789000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 17, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4797000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4805000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 11, EXP= 11
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4813000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4821000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 16, EXP= 16
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4829000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=180, EXP=180
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4837000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 10, EXP= 10
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4845000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 17
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4853000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  3, EXP=  3
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4861000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  7
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4869000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  6, EXP=  6
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4877000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4893000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 15, EXP= 15
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4901000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 20, EXP= 20
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4909000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4917000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  6
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4925000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 65, EXP= 65
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4933000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4941000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 24
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4949000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT= 25, EXP= 25
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4957000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  4, EXP=  4
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4965000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP=  5
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4973000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=162, EXP=162
+UVM_ERROR C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(96) @ 4981000: uvm_test_top.env.scb [COMPARE] Transaction failed! ACT=  0, EXP= 13
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4989000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  2, EXP=  2
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/scoreboard.sv(100) @ 4997000: uvm_test_top.env.scb [COMPARE] Transaction Passed! ACT=  1, EXP=  1
+Sorry! Ran out of clock cycles!
+WARNING: The Functional Coverage Database has not been updated during simulation. Please recheck testbench to confirm that covergroups are being instantiated correctly and rerun simulation.
+$finish called at time : 5 us : File "C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/ivanMilin__UVM-for-ALU/verif/top.sv" Line 60
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 11:12:50 2026...

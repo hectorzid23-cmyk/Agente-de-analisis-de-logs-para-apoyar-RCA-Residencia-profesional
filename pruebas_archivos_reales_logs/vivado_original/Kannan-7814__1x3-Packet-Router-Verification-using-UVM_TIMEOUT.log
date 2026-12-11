@@ -1,0 +1,853 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov 12 17:51:07 2026
+# Process ID         : 26320
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Kannan-7814__1x3-Packet-Router-Verification-using-UVM
+# Command line       : xsim.exe -log xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects/results/2026-11-12_17-29-05/Kannan-7814__1x3-Packet-Router-Verification-using-UVM\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 34203 MB
+# Total Virtual      : 68407 MB
+# Available Virtual  : 22328 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=router_big_pkt_test -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test router_big_pkt_test...
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 router_big_pkt_test         -     @351 
+  router_envh                router_tb                   -     @377 
+    ragt_top[0]*             router_rd_agt_top           -     @404 
+      agnth                  router_rd_agent             -     @579 
+        drvh                 router_rd_driver            -     @609 
+          rsp_port           uvm_analysis_port           -     @628 
+          seq_item_port      uvm_seq_item_pull_port      -     @618 
+        monh                 router_rd_monitor           -     @590 
+          monitor_port       uvm_analysis_port           -     @599 
+        seqrh                router_rd_sequencer         -     @638 
+          rsp_export         uvm_analysis_export         -     @647 
+          seq_item_export    uvm_seq_item_pull_imp       -     @765 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[1]*             router_rd_agt_top           -     @414 
+      agnth                  router_rd_agent             -     @782 
+        drvh                 router_rd_driver            -     @812 
+          rsp_port           uvm_analysis_port           -     @831 
+          seq_item_port      uvm_seq_item_pull_port      -     @821 
+        monh                 router_rd_monitor           -     @793 
+          monitor_port       uvm_analysis_port           -     @802 
+        seqrh                router_rd_sequencer         -     @841 
+          rsp_export         uvm_analysis_export         -     @850 
+          seq_item_export    uvm_seq_item_pull_imp       -     @968 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[2]*             router_rd_agt_top           -     @424 
+      agnth                  router_rd_agent             -     @985 
+        drvh                 router_rd_driver            -     @1015
+          rsp_port           uvm_analysis_port           -     @1034
+          seq_item_port      uvm_seq_item_pull_port      -     @1024
+        monh                 router_rd_monitor           -     @996 
+          monitor_port       uvm_analysis_port           -     @1005
+        seqrh                router_rd_sequencer         -     @1044
+          rsp_export         uvm_analysis_export         -     @1053
+          seq_item_export    uvm_seq_item_pull_imp       -     @1171
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb                       router_scoreboard           -     @570 
+      fifo_rdh[0]*           uvm_tlm_analysis_fifo #(T)  -     @1248
+        analysis_export      uvm_analysis_imp            -     @1297
+        get_ap               uvm_analysis_port           -     @1287
+        get_peek_export      uvm_get_peek_imp            -     @1267
+        put_ap               uvm_analysis_port           -     @1277
+        put_export           uvm_put_imp                 -     @1257
+      fifo_rdh[1]*           uvm_tlm_analysis_fifo #(T)  -     @1307
+        analysis_export      uvm_analysis_imp            -     @1356
+        get_ap               uvm_analysis_port           -     @1346
+        get_peek_export      uvm_get_peek_imp            -     @1326
+        put_ap               uvm_analysis_port           -     @1336
+        put_export           uvm_put_imp                 -     @1316
+      fifo_rdh[2]*           uvm_tlm_analysis_fifo #(T)  -     @1366
+        analysis_export      uvm_analysis_imp            -     @1415
+        get_ap               uvm_analysis_port           -     @1405
+        get_peek_export      uvm_get_peek_imp            -     @1385
+        put_ap               uvm_analysis_port           -     @1395
+        put_export           uvm_put_imp                 -     @1375
+      fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @1189
+        analysis_export      uvm_analysis_imp            -     @1238
+        get_ap               uvm_analysis_port           -     @1228
+        get_peek_export      uvm_get_peek_imp            -     @1208
+        put_ap               uvm_analysis_port           -     @1218
+        put_export           uvm_put_imp                 -     @1198
+    v_sequencer              router_virtual_sequencer    -     @433 
+      rsp_export             uvm_analysis_export         -     @442 
+      seq_item_export        uvm_seq_item_pull_imp       -     @560 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+    wagt_top                 router_wr_agt_top           -     @391 
+      agnth                  router_wr_agent             -     @1431
+        drvh                 router_wr_driver            -     @1461
+          rsp_port           uvm_analysis_port           -     @1480
+          seq_item_port      uvm_seq_item_pull_port      -     @1470
+        monh                 router_wr_monitor           -     @1442
+          monitor_port       uvm_analysis_port           -     @1451
+        seqrh                router_wr_sequencer         -     @1490
+          rsp_export         uvm_analysis_export         -     @1499
+          seq_item_export    uvm_seq_item_pull_imp       -     @1617
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 router_big_pkt_test         -     @351 
+  router_envh                router_tb                   -     @377 
+    ragt_top[0]*             router_rd_agt_top           -     @404 
+      agnth                  router_rd_agent             -     @579 
+        drvh                 router_rd_driver            -     @609 
+          rsp_port           uvm_analysis_port           -     @628 
+          seq_item_port      uvm_seq_item_pull_port      -     @618 
+        monh                 router_rd_monitor           -     @590 
+          monitor_port       uvm_analysis_port           -     @599 
+        seqrh                router_rd_sequencer         -     @638 
+          rsp_export         uvm_analysis_export         -     @647 
+          seq_item_export    uvm_seq_item_pull_imp       -     @765 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[1]*             router_rd_agt_top           -     @414 
+      agnth                  router_rd_agent             -     @782 
+        drvh                 router_rd_driver            -     @812 
+          rsp_port           uvm_analysis_port           -     @831 
+          seq_item_port      uvm_seq_item_pull_port      -     @821 
+        monh                 router_rd_monitor           -     @793 
+          monitor_port       uvm_analysis_port           -     @802 
+        seqrh                router_rd_sequencer         -     @841 
+          rsp_export         uvm_analysis_export         -     @850 
+          seq_item_export    uvm_seq_item_pull_imp       -     @968 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[2]*             router_rd_agt_top           -     @424 
+      agnth                  router_rd_agent             -     @985 
+        drvh                 router_rd_driver            -     @1015
+          rsp_port           uvm_analysis_port           -     @1034
+          seq_item_port      uvm_seq_item_pull_port      -     @1024
+        monh                 router_rd_monitor           -     @996 
+          monitor_port       uvm_analysis_port           -     @1005
+        seqrh                router_rd_sequencer         -     @1044
+          rsp_export         uvm_analysis_export         -     @1053
+          seq_item_export    uvm_seq_item_pull_imp       -     @1171
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb                       router_scoreboard           -     @570 
+      fifo_rdh[0]*           uvm_tlm_analysis_fifo #(T)  -     @1248
+        analysis_export      uvm_analysis_imp            -     @1297
+        get_ap               uvm_analysis_port           -     @1287
+        get_peek_export      uvm_get_peek_imp            -     @1267
+        put_ap               uvm_analysis_port           -     @1277
+        put_export           uvm_put_imp                 -     @1257
+      fifo_rdh[1]*           uvm_tlm_analysis_fifo #(T)  -     @1307
+        analysis_export      uvm_analysis_imp            -     @1356
+        get_ap               uvm_analysis_port           -     @1346
+        get_peek_export      uvm_get_peek_imp            -     @1326
+        put_ap               uvm_analysis_port           -     @1336
+        put_export           uvm_put_imp                 -     @1316
+      fifo_rdh[2]*           uvm_tlm_analysis_fifo #(T)  -     @1366
+        analysis_export      uvm_analysis_imp            -     @1415
+        get_ap               uvm_analysis_port           -     @1405
+        get_peek_export      uvm_get_peek_imp            -     @1385
+        put_ap               uvm_analysis_port           -     @1395
+        put_export           uvm_put_imp                 -     @1375
+      fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @1189
+        analysis_export      uvm_analysis_imp            -     @1238
+        get_ap               uvm_analysis_port           -     @1228
+        get_peek_export      uvm_get_peek_imp            -     @1208
+        put_ap               uvm_analysis_port           -     @1218
+        put_export           uvm_put_imp                 -     @1198
+    v_sequencer              router_virtual_sequencer    -     @433 
+      rsp_export             uvm_analysis_export         -     @442 
+      seq_item_export        uvm_seq_item_pull_imp       -     @560 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+    wagt_top                 router_wr_agt_top           -     @391 
+      agnth                  router_wr_agent             -     @1431
+        drvh                 router_wr_driver            -     @1461
+          rsp_port           uvm_analysis_port           -     @1480
+          seq_item_port      uvm_seq_item_pull_port      -     @1470
+        monh                 router_wr_monitor           -     @1442
+          monitor_port       uvm_analysis_port           -     @1451
+        seqrh                router_wr_sequencer         -     @1490
+          rsp_export         uvm_analysis_export         -     @1499
+          seq_item_export    uvm_seq_item_pull_imp       -     @1617
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 router_big_pkt_test         -     @351 
+  router_envh                router_tb                   -     @377 
+    ragt_top[0]*             router_rd_agt_top           -     @404 
+      agnth                  router_rd_agent             -     @579 
+        drvh                 router_rd_driver            -     @609 
+          rsp_port           uvm_analysis_port           -     @628 
+          seq_item_port      uvm_seq_item_pull_port      -     @618 
+        monh                 router_rd_monitor           -     @590 
+          monitor_port       uvm_analysis_port           -     @599 
+        seqrh                router_rd_sequencer         -     @638 
+          rsp_export         uvm_analysis_export         -     @647 
+          seq_item_export    uvm_seq_item_pull_imp       -     @765 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[1]*             router_rd_agt_top           -     @414 
+      agnth                  router_rd_agent             -     @782 
+        drvh                 router_rd_driver            -     @812 
+          rsp_port           uvm_analysis_port           -     @831 
+          seq_item_port      uvm_seq_item_pull_port      -     @821 
+        monh                 router_rd_monitor           -     @793 
+          monitor_port       uvm_analysis_port           -     @802 
+        seqrh                router_rd_sequencer         -     @841 
+          rsp_export         uvm_analysis_export         -     @850 
+          seq_item_export    uvm_seq_item_pull_imp       -     @968 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[2]*             router_rd_agt_top           -     @424 
+      agnth                  router_rd_agent             -     @985 
+        drvh                 router_rd_driver            -     @1015
+          rsp_port           uvm_analysis_port           -     @1034
+          seq_item_port      uvm_seq_item_pull_port      -     @1024
+        monh                 router_rd_monitor           -     @996 
+          monitor_port       uvm_analysis_port           -     @1005
+        seqrh                router_rd_sequencer         -     @1044
+          rsp_export         uvm_analysis_export         -     @1053
+          seq_item_export    uvm_seq_item_pull_imp       -     @1171
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb                       router_scoreboard           -     @570 
+      fifo_rdh[0]*           uvm_tlm_analysis_fifo #(T)  -     @1248
+        analysis_export      uvm_analysis_imp            -     @1297
+        get_ap               uvm_analysis_port           -     @1287
+        get_peek_export      uvm_get_peek_imp            -     @1267
+        put_ap               uvm_analysis_port           -     @1277
+        put_export           uvm_put_imp                 -     @1257
+      fifo_rdh[1]*           uvm_tlm_analysis_fifo #(T)  -     @1307
+        analysis_export      uvm_analysis_imp            -     @1356
+        get_ap               uvm_analysis_port           -     @1346
+        get_peek_export      uvm_get_peek_imp            -     @1326
+        put_ap               uvm_analysis_port           -     @1336
+        put_export           uvm_put_imp                 -     @1316
+      fifo_rdh[2]*           uvm_tlm_analysis_fifo #(T)  -     @1366
+        analysis_export      uvm_analysis_imp            -     @1415
+        get_ap               uvm_analysis_port           -     @1405
+        get_peek_export      uvm_get_peek_imp            -     @1385
+        put_ap               uvm_analysis_port           -     @1395
+        put_export           uvm_put_imp                 -     @1375
+      fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @1189
+        analysis_export      uvm_analysis_imp            -     @1238
+        get_ap               uvm_analysis_port           -     @1228
+        get_peek_export      uvm_get_peek_imp            -     @1208
+        put_ap               uvm_analysis_port           -     @1218
+        put_export           uvm_put_imp                 -     @1198
+    v_sequencer              router_virtual_sequencer    -     @433 
+      rsp_export             uvm_analysis_export         -     @442 
+      seq_item_export        uvm_seq_item_pull_imp       -     @560 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+    wagt_top                 router_wr_agt_top           -     @391 
+      agnth                  router_wr_agent             -     @1431
+        drvh                 router_wr_driver            -     @1461
+          rsp_port           uvm_analysis_port           -     @1480
+          seq_item_port      uvm_seq_item_pull_port      -     @1470
+        monh                 router_wr_monitor           -     @1442
+          monitor_port       uvm_analysis_port           -     @1451
+        seqrh                router_wr_sequencer         -     @1490
+          rsp_export         uvm_analysis_export         -     @1499
+          seq_item_export    uvm_seq_item_pull_imp       -     @1617
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------
+Name                         Type                        Size  Value
+--------------------------------------------------------------------
+uvm_test_top                 router_big_pkt_test         -     @351 
+  router_envh                router_tb                   -     @377 
+    ragt_top[0]*             router_rd_agt_top           -     @404 
+      agnth                  router_rd_agent             -     @579 
+        drvh                 router_rd_driver            -     @609 
+          rsp_port           uvm_analysis_port           -     @628 
+          seq_item_port      uvm_seq_item_pull_port      -     @618 
+        monh                 router_rd_monitor           -     @590 
+          monitor_port       uvm_analysis_port           -     @599 
+        seqrh                router_rd_sequencer         -     @638 
+          rsp_export         uvm_analysis_export         -     @647 
+          seq_item_export    uvm_seq_item_pull_imp       -     @765 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[1]*             router_rd_agt_top           -     @414 
+      agnth                  router_rd_agent             -     @782 
+        drvh                 router_rd_driver            -     @812 
+          rsp_port           uvm_analysis_port           -     @831 
+          seq_item_port      uvm_seq_item_pull_port      -     @821 
+        monh                 router_rd_monitor           -     @793 
+          monitor_port       uvm_analysis_port           -     @802 
+        seqrh                router_rd_sequencer         -     @841 
+          rsp_export         uvm_analysis_export         -     @850 
+          seq_item_export    uvm_seq_item_pull_imp       -     @968 
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    ragt_top[2]*             router_rd_agt_top           -     @424 
+      agnth                  router_rd_agent             -     @985 
+        drvh                 router_rd_driver            -     @1015
+          rsp_port           uvm_analysis_port           -     @1034
+          seq_item_port      uvm_seq_item_pull_port      -     @1024
+        monh                 router_rd_monitor           -     @996 
+          monitor_port       uvm_analysis_port           -     @1005
+        seqrh                router_rd_sequencer         -     @1044
+          rsp_export         uvm_analysis_export         -     @1053
+          seq_item_export    uvm_seq_item_pull_imp       -     @1171
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+    sb                       router_scoreboard           -     @570 
+      fifo_rdh[0]*           uvm_tlm_analysis_fifo #(T)  -     @1248
+        analysis_export      uvm_analysis_imp            -     @1297
+        get_ap               uvm_analysis_port           -     @1287
+        get_peek_export      uvm_get_peek_imp            -     @1267
+        put_ap               uvm_analysis_port           -     @1277
+        put_export           uvm_put_imp                 -     @1257
+      fifo_rdh[1]*           uvm_tlm_analysis_fifo #(T)  -     @1307
+        analysis_export      uvm_analysis_imp            -     @1356
+        get_ap               uvm_analysis_port           -     @1346
+        get_peek_export      uvm_get_peek_imp            -     @1326
+        put_ap               uvm_analysis_port           -     @1336
+        put_export           uvm_put_imp                 -     @1316
+      fifo_rdh[2]*           uvm_tlm_analysis_fifo #(T)  -     @1366
+        analysis_export      uvm_analysis_imp            -     @1415
+        get_ap               uvm_analysis_port           -     @1405
+        get_peek_export      uvm_get_peek_imp            -     @1385
+        put_ap               uvm_analysis_port           -     @1395
+        put_export           uvm_put_imp                 -     @1375
+      fifo_wrh               uvm_tlm_analysis_fifo #(T)  -     @1189
+        analysis_export      uvm_analysis_imp            -     @1238
+        get_ap               uvm_analysis_port           -     @1228
+        get_peek_export      uvm_get_peek_imp            -     @1208
+        put_ap               uvm_analysis_port           -     @1218
+        put_export           uvm_put_imp                 -     @1198
+    v_sequencer              router_virtual_sequencer    -     @433 
+      rsp_export             uvm_analysis_export         -     @442 
+      seq_item_export        uvm_seq_item_pull_imp       -     @560 
+      arbitration_queue      array                       0     -    
+      lock_queue             array                       0     -    
+      num_last_reqs          integral                    32    'd1  
+      num_last_rsps          integral                    32    'd1  
+    wagt_top                 router_wr_agt_top           -     @391 
+      agnth                  router_wr_agent             -     @1431
+        drvh                 router_wr_driver            -     @1461
+          rsp_port           uvm_analysis_port           -     @1480
+          seq_item_port      uvm_seq_item_pull_port      -     @1470
+        monh                 router_wr_monitor           -     @1442
+          monitor_port       uvm_analysis_port           -     @1451
+        seqrh                router_wr_sequencer         -     @1490
+          rsp_export         uvm_analysis_export         -     @1499
+          seq_item_export    uvm_seq_item_pull_imp       -     @1617
+          arbitration_queue  array                       0     -    
+          lock_queue         array                       0     -    
+          num_last_reqs      integral                    32    'd1  
+          num_last_rsps      integral                    32    'd1  
+--------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/destination/router_rd_driver.sv(43) @ 0: uvm_test_top.router_envh.ragt_top[0]*.agnth.drvh [ROUTER_RD_DRIVER] Printing from the driver
+ --------------------------------------------------------------------------------------------------------------
+Name                           Type      Size  Value                                                          
+--------------------------------------------------------------------------------------------------------------
+req                            read_xtn  -     @1723                                                          
+  begin_time                   time      64    0                                                              
+  depth                        int       32    'd2                                                            
+  parent sequence (name)       string    13    big_pkt_rxtns                                                  
+  parent sequence (full name)  string    63    uvm_test_top.router_envh.ragt_top[0]*.agnth.seqrh.big_pkt_rxtns
+  sequencer                    string    49    uvm_test_top.router_envh.ragt_top[0]*.agnth.seqrh              
+  Header                       integral  8     'hfc                                                           
+  Payload_data[0]              integral  8     'hb7                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[1]              integral  8     'h24                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[2]              integral  8     'h94                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[3]              integral  8     'hd                                                            
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[4]              integral  8     'hbf                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[5]              integral  8     'h9d                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[6]              integral  8     'h41                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[7]              integral  8     'h76                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[8]              integral  8     'hc2                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[9]              integral  8     'hd6                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[10]             integral  8     'h84                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[11]             integral  8     'h81                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[12]             integral  8     'h73                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[13]             integral  8     'hc5                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[14]             integral  8     'hf8                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[15]             integral  8     'h35                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[16]             integral  8     'h9b                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[17]             integral  8     'h7c                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[18]             integral  8     'hb7                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[19]             integral  8     'hf                                                            
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[20]             integral  8     'h41                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[21]             integral  8     'haf                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[22]             integral  8     'h44                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[23]             integral  8     'hdd                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[24]             integral  8     'h2b                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[25]             integral  8     'hfb                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[26]             integral  8     'hec                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[27]             integral  8     'h6c                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[28]             integral  8     'haa                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[29]             integral  8     'h30                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[30]             integral  8     'h49                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[31]             integral  8     'hd5                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[32]             integral  8     'h2c                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[33]             integral  8     'h35                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[34]             integral  8     'h42                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[35]             integral  8     'hd6                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[36]             integral  8     'h66                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[37]             integral  8     'h8b                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[38]             integral  8     'hac                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[39]             integral  8     'h92                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[40]             integral  8     'hc1                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[41]             integral  8     'hee                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[42]             integral  8     'h68                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[43]             integral  8     'h27                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[44]             integral  8     'h79                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[45]             integral  8     'h14                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[46]             integral  8     'hb9                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[47]             integral  8     'h3a                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[48]             integral  8     'h2                                                            
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[49]             integral  8     'h21                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[50]             integral  8     'h61                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[51]             integral  8     'h7c                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[52]             integral  8     'h36                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[53]             integral  8     'h1a                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[54]             integral  8     'hb6                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[55]             integral  8     'h38                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[56]             integral  8     'h3c                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[57]             integral  8     'h18                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[58]             integral  8     'hb4                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[59]             integral  8     'h72                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[60]             integral  8     'h32                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[61]             integral  8     'h6b                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+  Payload_data[62]             integral  8     'haa                                                           
+  parity                       integral  8     'h0                                                            
+  No_of_cycles                 integral  6     'd13                                                           
+--------------------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/source/router_wr_driver.sv(47) @ 0: uvm_test_top.router_envh.wagt_top.agnth.drvh [ROUTER_WR_DRIVER] Printing from Router driver
+-----------------------------------------------------------------------------------------------------------
+Name                           Type       Size  Value                                                      
+-----------------------------------------------------------------------------------------------------------
+req                            write_xtn  -     @1718                                                      
+  begin_time                   time       64    0                                                          
+  depth                        int        32    'd2                                                        
+  parent sequence (name)       string     13    big_pkt_wxtns                                              
+  parent sequence (full name)  string     59    uvm_test_top.router_envh.wagt_top.agnth.seqrh.big_pkt_wxtns
+  sequencer                    string     45    uvm_test_top.router_envh.wagt_top.agnth.seqrh              
+  header                       integral   8     'he8                                                       
+  payload_data[0]              integral   8     'h88                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[1]              integral   8     'hf                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[2]              integral   8     'hac                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[3]              integral   8     'hb8                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[4]              integral   8     'ha4                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[5]              integral   8     'h9b                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[6]              integral   8     'hd9                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[7]              integral   8     'h2c                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[8]              integral   8     'haa                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[9]              integral   8     'h85                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[10]             integral   8     'he5                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[11]             integral   8     'h4e                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[12]             integral   8     'h20                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[13]             integral   8     'hbe                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[14]             integral   8     'h7b                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[15]             integral   8     'hca                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[16]             integral   8     'h43                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[17]             integral   8     'h60                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[18]             integral   8     'h18                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[19]             integral   8     'h63                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[20]             integral   8     'h1e                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[21]             integral   8     'h93                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[22]             integral   8     'h2d                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[23]             integral   8     'h61                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[24]             integral   8     'hf3                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[25]             integral   8     'h45                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[26]             integral   8     'hc4                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[27]             integral   8     'h11                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[28]             integral   8     'hd9                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[29]             integral   8     'hf1                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[30]             integral   8     'h72                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[31]             integral   8     'hcc                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[32]             integral   8     'h36                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[33]             integral   8     'h36                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[34]             integral   8     'hde                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[35]             integral   8     'hf                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[36]             integral   8     'h27                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[37]             integral   8     'h50                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[38]             integral   8     'hdc                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[39]             integral   8     'h5e                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[40]             integral   8     'h87                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[41]             integral   8     'hba                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[42]             integral   8     'h6d                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[43]             integral   8     'hae                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[44]             integral   8     'ha                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[45]             integral   8     'h49                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[46]             integral   8     'hc                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[47]             integral   8     'h91                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[48]             integral   8     'h3                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[49]             integral   8     'h7a                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[50]             integral   8     'h40                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[51]             integral   8     'he                                                        
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[52]             integral   8     'hc3                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[53]             integral   8     'h4c                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[54]             integral   8     'h9f                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[55]             integral   8     'hc7                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[56]             integral   8     'hc6                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+  payload_data[57]             integral   8     'hdf                                                       
+  parity                       integral   8     'h8b                                                       
+  err                          integral   1     'b0                                                        
+-----------------------------------------------------------------------------------------------------------
+
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(97) @ 10000: uvm_test_top.router_envh.sb [router_scoreboard] Read Data from fifo_rdh[0]
+-------------------------------
+Name      Type      Size  Value
+-------------------------------
+mon_data  read_xtn  -     @1692
+  Header  integral  8     'h0  
+-------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(132) @ 10000: uvm_test_top.router_envh.sb [SB] Header Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(137) @ 10000: uvm_test_top.router_envh.sb [SB] PAYLOAD Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(142) @ 10000: uvm_test_top.router_envh.sb [SB] PARITY Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(106) @ 10000: uvm_test_top.router_envh.sb [router_scoreboard] Read Data from fifo_rdh[1]
+-------------------------------
+Name      Type      Size  Value
+-------------------------------
+mon_data  read_xtn  -     @1686
+  Header  integral  8     'h0  
+-------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(132) @ 10000: uvm_test_top.router_envh.sb [SB] Header Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(137) @ 10000: uvm_test_top.router_envh.sb [SB] PAYLOAD Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(142) @ 10000: uvm_test_top.router_envh.sb [SB] PARITY Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(115) @ 10000: uvm_test_top.router_envh.sb [router_scoreboard] Read Data from fifo_rdh[2]
+-------------------------------
+Name      Type      Size  Value
+-------------------------------
+mon_data  read_xtn  -     @1680
+  Header  integral  8     'h0  
+-------------------------------
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(132) @ 10000: uvm_test_top.router_envh.sb [SB] Header Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(137) @ 10000: uvm_test_top.router_envh.sb [SB] PAYLOAD Matched Successfully
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects/suite/repos/Kannan-7814__1x3-Packet-Router-Verification-using-UVM/tb/router_scoreboard.sv(142) @ 10000: uvm_test_top.router_envh.sb [SB] PARITY Matched Successfully

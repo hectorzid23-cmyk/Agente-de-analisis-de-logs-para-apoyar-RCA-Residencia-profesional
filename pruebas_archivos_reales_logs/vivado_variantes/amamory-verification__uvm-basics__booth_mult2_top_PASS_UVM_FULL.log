@@ -1,0 +1,499 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 13 10:27:37 2026
+# Process ID         : 25172
+# Current directory  : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top
+# Command line       : xsim.exe -log C:\master\Seguimiento_Practicas\HZB\uvm_projects_2\results\2026-11-13_07-46-57_variants\amamory-verification__uvm-basics__booth_mult2_top__neg_test__full\xsim.log -mode tcl -source {xsim.dir/snap/xsim_script.tcl}
+# Log file           : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top__neg_test__full/xsim.log
+# Journal file       : C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/results/2026-11-13_07-46-57_variants/amamory-verification__uvm-basics__booth_mult2_top\xsim.jou
+# Running On         : RSYO
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 2592 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34203 MB
+# Swap memory        : 41757 MB
+# Total Virtual      : 75961 MB
+# Available Virtual  : 24551 MB
+#-----------------------------------------------------------
+source xsim.dir/snap/xsim_script.tcl
+# xsim {snap} -testplusarg UVM_TESTNAME=neg_test -testplusarg UVM_VERBOSITY=UVM_FULL -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test neg_test...
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/neg_test.sv(12) @ 0: uvm_test_top [msg] Building Environment DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(13) @ 0: uvm_test_top.env [msg] Building ENV
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(17) @ 0: uvm_test_top.env [msg] ENV Done !
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(16) @ 0: uvm_test_top.env.agent [msg] Building Agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(22) @ 0: uvm_test_top.env.agent [msg] Building Agent DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_driver.sv(12) @ 0: uvm_test_top.env.agent.driver [msg] Building DRIVER
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_driver.sv(17) @ 0: uvm_test_top.env.agent.driver [msg] DRIVER Done!!!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_monitor.sv(13) @ 0: uvm_test_top.env.agent.monitor [msg] Building MONITOR
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_monitor.sv(18) @ 0: uvm_test_top.env.agent.monitor [msg] MONITOR Done !!!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(26) @ 0: uvm_test_top.env.agent [msg] Connecting Agent
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_agent.sv(31) @ 0: uvm_test_top.env.agent [msg] Connecting Agent DONE!
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(21) @ 0: uvm_test_top.env [msg] Connecting ENV
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_env.sv(24) @ 0: uvm_test_top.env [msg] Connecting ENV Done !
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'pre_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'post_reset'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'pre_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'post_configure'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'pre_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'post_main'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'pre_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24209) @ 0: uvm_test_top.env.agent.sequencer [PHASESEQ] No default phase sequence for phase 'post_shutdown'
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 720000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x -1 = 1 (actual); 1 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 1400000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1 = -1 (actual); -1 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 2080000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1 x -1 = -1 (actual); -1 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 2760000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 0 x -1 = 0 (actual); 0 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 3440000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 0 = 0 (actual); 0 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 4120000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 321086404 = -321086404 (actual); -321086404 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 4800000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1077485023 = -1077485023 (actual); -1077485023 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 5480000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1744351108 = -1744351108 (actual); -1744351108 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 6160000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1248513811 = -1248513811 (actual); -1248513811 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 6840000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 2046675925 = -2046675925 (actual); -2046675925 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 7520000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 782529213 = -782529213 (actual); -782529213 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 8200000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1597898679 = -1597898679 (actual); -1597898679 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 8880000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x -2047708247 = 2047708247 (actual); 2047708247 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 9560000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 1425126140 = -1425126140 (actual); -1425126140 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 10240000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1 x 875851120 = -875851120 (actual); -875851120 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 10920000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 355077830 x -1 = -355077830 (actual); -355077830 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 11600000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1254868672 x -1 = -1254868672 (actual); -1254868672 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 12280000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1430084278 x -1 = 1430084278 (actual); 1430084278 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 12960000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 759696681 x -1 = -759696681 (actual); -759696681 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 13640000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 2136149874 x -1 = -2136149874 (actual); -2136149874 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 14320000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1322304100 x -1 = -1322304100 (actual); -1322304100 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 15000000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1525136625 x -1 = -1525136625 (actual); -1525136625 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 15680000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1842341113 x -1 = -1842341113 (actual); -1842341113 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 16360000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 910331425 x -1 = -910331425 (actual); -910331425 (expected)
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 17040000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1829476300 x -1 = -1829476300 (actual); -1829476300 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 17040 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 17720000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 675240562 x -1939818808 = -1309844342092090096 (actual); -1309844342092090096 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 17720 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 18400000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1446220239 x 1273322789 = -1841505188231726571 (actual); -1841505188231726571 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 18400 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 19080000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1252445869 x -1151627581 = -1442351206449912889 (actual); -1442351206449912889 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 19080 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 19760000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1085226451 x 1549188603 = 1681220449563337953 (actual); 1681220449563337953 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 19760 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 20440000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1085094499 x 1445554099 = 1568562800831801401 (actual); 1568562800831801401 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 20440 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 21120000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1758157288 x -1561597152 = -2745533413708843776 (actual); -2745533413708843776 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 21120 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 21800000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 447841410 x 1619317487 = 725197426615736670 (actual); 725197426615736670 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 21800 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 22480000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1166094629 x -1794474249 = 2092526783637708621 (actual); 2092526783637708621 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 22480 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 23160000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1758173082 x 1594552046 = 2803498485125225772 (actual); 2803498485125225772 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 55 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 23160 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block52_300  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 23840000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 797503216 x -1955386298 = -1559426861177334368 (actual); -1559426861177334368 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 23840 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 24520000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1643354934 x -1457438665 = 2395089021130123110 (actual); 2395089021130123110 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 24520 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 25200000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1934078085 x -1858699788 = -3594870526564945980 (actual); -3594870526564945980 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 25200 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 25880000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1194119053 x -1274390824 = -1521774363906769672 (actual); -1521774363906769672 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 25880 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 26560000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -2106767809 x 1996462534 = -4206082998505768006 (actual); -4206082998505768006 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 26560 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 27240000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1577994607 x -1788309765 = -2821943164815437355 (actual); -2821943164815437355 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 27240 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 27920000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1168222374 x -1158186207 = -1353019040275595418 (actual); -1353019040275595418 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 27920 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 28600000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 640813647 x -1460552207 = -935941786401568929 (actual); -935941786401568929 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 28600 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 29280000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 156110268 x 1790811992 = 279564140008733856 (actual); 279564140008733856 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 29280 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 29960000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1976741709 x 760946252 = 1504194194635624668 (actual); 1504194194635624668 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 62 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 29960 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block59_301  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 30640000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 742869949 x 106298891 = 78966251735926559 (actual); 78966251735926559 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 30640 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 31320000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 328092392 x 326032299 = 106968716848169208 (actual); 106968716848169208 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 31320 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 32000000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1369150798 x 760251561 = 1040899031423895678 (actual); 1040899031423895678 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 32 us  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 32680000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 2011372054 x 662988347 = 1333516233283454738 (actual); 1333516233283454738 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 32680 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 33360000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1263624704 x 1456515473 = 1840488933441044992 (actual); 1840488933441044992 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 33360 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 34040000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1605772492 x 582445283 = -935274613536555236 (actual); -935274613536555236 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 34040 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 34720000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1764556341 x 293188418 = 517347482089658538 (actual); 517347482089658538 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 34720 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 35400000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 274949199 x 539305351 = 148281574273863849 (actual); 148281574273863849 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 35400 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 36080000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1461640352 x 201245828 = 294149022876451456 (actual); 294149022876451456 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 36080 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 36760000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1529659728 x -1932254737 = -2955692255426131536 (actual); -2955692255426131536 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 70 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 36760 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block67_302  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 37440000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1997628549 x -1192227223 = 2381627137559789427 (actual); 2381627137559789427 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 37440 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 38120000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1211091112 x -1204727202 = -1459034406726828624 (actual); -1459034406726828624 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 38120 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 38800000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1687794137 x 1310537246 = 2211917080118926702 (actual); 2211917080118926702 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 38800 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 39480000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1720567613 x 1762484079 = 3032473024755533427 (actual); 3032473024755533427 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 39480 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 40160000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1966750142 x 1204395666 = -2368745347129684572 (actual); -2368745347129684572 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 40160 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 40840000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1366389167 x 767406946 = 1048576537694953982 (actual); 1048576537694953982 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 40840 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 41520000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1878042335 x 218960098 = 411216333719748830 (actual); 411216333719748830 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 41520 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 42200000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 381526267 x 1363022732 = 520028974776101444 (actual); 520028974776101444 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 42200 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 42880000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 2106013882 x -1935756012 = -4076729033436958584 (actual); -4076729033436958584 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 42880 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 43560000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -2139374264 x 537971623 = -1150922645008510472 (actual); -1150922645008510472 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 77 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 43560 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block74_303  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 44240000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1079940281 x 1808452784 = -1953021007728192304 (actual); -1953021007728192304 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 44240 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 44920000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1885134839 x 1154115078 = 2175662541753002442 (actual); 2175662541753002442 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 44920 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 45600000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1791585567 x -1595651940 = 2858746985659549980 (actual); 2858746985659549980 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 45600 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 46280000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1405033437 x 1269009381 = 1783000612171672497 (actual); 1783000612171672497 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 46280 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 46960000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1170738162 x 1705186910 = -1996327388879859420 (actual); -1996327388879859420 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 46960 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 47640000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 635741785 x 1541022160 = 979692178722955600 (actual); 979692178722955600 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 47640 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 48320000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 67326603 x -1074150834 = -72318926762836902 (actual); -72318926762836902 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 48320 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 49000000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1248402118 x 1260543692 = 1573665414924339656 (actual); 1573665414924339656 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 49 us  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 49680000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 566870617 x 74238944 = 42083875990708448 (actual); 42083875990708448 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 49680 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 50360000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 825803766 x 1617290725 = 1335564771421870350 (actual); 1335564771421870350 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 85 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 50360 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block82_304  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 51040000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1474766292 x 1820301119 = 2684518731591080748 (actual); 2684518731591080748 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 51040 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 51720000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 609154834 x 284592979 = 173361188880310486 (actual); 173361188880310486 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 51720 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 52400000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1803922181 x 1587851878 = -2864361222866705918 (actual); -2864361222866705918 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 52400 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 53080000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1444627328 x 1609818528 = 2325587838669533184 (actual); 2325587838669533184 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 53080 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 53760000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1234234303 x 1512194410 = 1866402213626846230 (actual); 1866402213626846230 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 53760 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 54440000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 59274404 x 1554989275 = 92171062502017100 (actual); 92171062502017100 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 54440 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 55120000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1259495713 x 1190196033 = 1499046801193106529 (actual); 1499046801193106529 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 55120 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 55800000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1353932465 x -1967629297 = -2664037184293427105 (actual); -2664037184293427105 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 55800 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 56480000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 246578106 x 1153754749 = 284490660796925394 (actual); 284490660796925394 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 56480 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 57160000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1469134896 x 390980975 = -574403794044603600 (actual); -574403794044603600 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 92 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 57160 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block89_305  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 57840000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1577365724 x 1214863587 = -1916284181469491988 (actual); -1916284181469491988 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 57840 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 58520000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 769803315 x 1213974350 = 934521478954970250 (actual); 934521478954970250 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 58520 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 59200000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1422254134 x -1454579639 = -2068781904799977626 (actual); -2068781904799977626 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 59200 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 59880000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1092379037 x 2103176921 = 2297466379602605077 (actual); 2297466379602605077 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 59880 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 60560000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1591030412 x 1740962011 = 2769923505637678532 (actual); 2769923505637678532 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 60560 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 61240000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1626969199 x -1275404321 = -2075043546538508879 (actual); -2075043546538508879 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 61240 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 61920000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 787065341 x 1996290082 = 1571210734124247962 (actual); 1571210734124247962 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 61920 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 62600000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 2016838156 x 2111625448 = 4258806774706993888 (actual); 4258806774706993888 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 62600 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 63280000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1586544364 x 45096279 = -71547247284821556 (actual); -71547247284821556 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 63280 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 63960000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1462392553 x 588740233 = 860969332390684849 (actual); 860969332390684849 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 99 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 63960 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block96_306  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 64640000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -2120132285 x 1642977359 = -3483329342339935315 (actual); -3483329342339935315 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 64640 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 65320000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 427633420 x 1197999601 = 512304666534265420 (actual); 512304666534265420 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 65320 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 66000000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1871593377 x 2009363331 = -3760711102286258787 (actual); -3760711102286258787 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 66 us  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 66680000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 977674723 x 1136011700 = 1110649924122259100 (actual); 1110649924122259100 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 66680 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 67360000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1337226323 x 1133207232 = 1515354540044367936 (actual); 1515354540044367936 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 67360 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 68040000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 14697100 x -1095437102 = -16099748631804200 (actual); -16099748631804200 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 68040 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 68720000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 216611821 x -1917927331 = -415445731713579751 (actual); -415445731713579751 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 68720 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 69400000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1869180158 x -1989992835 = 3719655121744167930 (actual); 3719655121744167930 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 69400 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 70080000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1394508755 x 1467354361 = -2046238503101930555 (actual); -2046238503101930555 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 70080 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 70760000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1888572005 x 1581918237 = -2987566496597155185 (actual); -2987566496597155185 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 107 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 70760 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block104_307  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 71440000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1457369658 x -1173303260 = -1709936570756485080 (actual); -1709936570756485080 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 71440 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 72120000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 812597854 x 1167865599 = 949005079507824546 (actual); 949005079507824546 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 72120 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 72800000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 2109404376 x 1219421159 = 2572252328981591784 (actual); 2572252328981591784 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 72800 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 73480000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1626780656 x -1102234773 = -1793094207086951088 (actual); -1793094207086951088 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 73480 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 74160000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1613511554 x 1986564392 = -3205344599256985168 (actual); -3205344599256985168 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 74160 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 74840000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1484805839 x 1030035782 = 1529403143492531098 (actual); 1529403143492531098 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 74840 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 75520000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1943473514 x 1984091431 = 3856029145502858534 (actual); 3856029145502858534 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 75520 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 76200000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 872008638 x -1955008402 = -1704784213906576476 (actual); -1704784213906576476 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 76200 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 76880000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 1156322010 x -1120648883 = -1295830968894814830 (actual); -1295830968894814830 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 76880 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 77560000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: -1605414866 x 305599721 = -490614335138852386 (actual); -490614335138852386 (expected)
+WARNING: File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv Line: 114 : randomize failed to meet constraint.
+Error: Assertion violation
+Time: 77560 ns  Iteration: 1  Process: /dut_pkg/mult_neg_seq::body/Block111_308  File: C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_neg_seq.sv
+UVM_INFO C:/master/Seguimiento_Practicas/HZB/uvm_projects_2/suite/repos/amamory-verification__uvm-basics/mult/tb/common/mult_scoreboard.sv(23) @ 78240000: uvm_test_top.env.scoreboard [SELF CHECKER] PASS: 405532126 x 92647582 = 37571570897219332 (actual); 37571570897219332 (expected)
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19948) @ 78240000: reporter [TEST_DONE] All end-of-test objections have been dropped. Calling stop tasks
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(19968) @ 78240000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 78240000: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'post_shutdown'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(24244) @ 78240000: uvm_test_top.env.agent.sequencer [PHASESEQ] No default sequence to kill for phase 'run'
+UVM_INFO C:XilinxVivadÿ‚4.2data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(13673) @ 78240000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  160
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[NO_DPI_TSTNAME]     1
+[PHASESEQ]    26
+[RNTST]     1
+[SELF CHECKER]   115
+[TEST_DONE]     2
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+[msg]    13
+
+$finish called at time : 78240 ns : File "C:\Xilinx\Vivado\2024.2\data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:03 . Memory (MB): peak = 197.832 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 52200 KB (Peak: 52200 KB), Simulation CPU Usage: 93093 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:29:47 2026...
